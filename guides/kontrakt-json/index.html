@@ -1,0 +1,52 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Контракт данных JSON до готовности сервера — Вайбсмена</title>
+<meta name="description" content="Фиксация обязательных и необязательных полей JSON, а также поведения при пустом и некорректном ответе до интеграции интерфейса с сервером.">
+<link rel="canonical" href="https://vibesmena.ru/guides/kontrakt-json/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Контракт данных JSON до готовности сервера">
+<meta property="og:description" content="Фиксация обязательных и необязательных полей JSON, а также поведения при пустом и некорректном ответе до интеграции интерфейса с сервером.">
+<meta property="og:url" content="https://vibesmena.ru/guides/kontrakt-json/"><meta property="og:image" content="https://vibesmena.ru/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Контракт данных JSON до готовности сервера","description":"Фиксация обязательных и необязательных полей JSON, а также поведения при пустом и некорректном ответе до интеграции интерфейса с сервером.","mainEntityOfPage":"https://vibesmena.ru/guides/kontrakt-json/","image":"https://vibesmena.ru/og.png","inLanguage":"ru","author":{"@type":"Organization","name":"Вайбсмена","url":"https://vibesmena.ru/"},"datePublished":"2026-12-20"}</script>
+<link rel="stylesheet" href="../naparnik/guide.css">
+<link rel="stylesheet" href="../practice.css">
+</head>
+<body><header><div class="cover">
+<a class="brand" href="../../"><img src="../../mark-128.webp" width="48" height="48" alt="">Вайбсмена</a>
+<div class="title"><time datetime="2026-12-20">20 декабря 2026 г.</time>
+<h1>Контракт данных JSON до готовности сервера</h1></div>
+<img class="trio" src="../../trio-800.webp" width="800" height="800" alt="">
+</div></header>
+<main class="practice">
+<article><h2>Принцип</h2>
+<p>Когда интерфейс и сервер разрабатываются параллельно без согласованного формата, каждая сторона вводит собственные имена полей и допущения о типах. Интеграция превращается в переделку. Короткий JSON-контракт снимает зависимость: до написания кода стороны фиксируют имена полей, их типы, обязательность и реакцию экрана на пустой ответ или нарушение структуры.</p>
+<h2>Шаги</h2>
+<ol><li>Опишите корневую структуру ответа: один объект или массив объектов, а также формат ошибки.</li><li>Для каждого поля укажите имя, строгий тип данных, обязательность и разрешённые границы значений.</li><li>Явно задайте поведение интерфейса для трёх краевых случаев: отсутствие необязательных полей, пустой массив и нарушение типа.</li><li>Запретите неявное приведение типов на границе приёма: проверяйте тип, конечность чисел и отсутствие пустых обязательных строк.</li><li>Закрепите правило изменения контракта: сначала обновляется согласованная схема, затем меняются сервер и интерфейс.</li></ol>
+<h2>Шаблон контракта с типами полей</h2>
+<p>Скопируйте схему и замените имена полей на нужные вашей задаче, не подставляя реальные пользовательские данные:</p>
+<pre><code>{
+  &quot;id&quot;: &quot;string (обязательное, непустое)&quot;,
+  &quot;title&quot;: &quot;string (обязательное, непустое)&quot;,
+  &quot;count&quot;: &quot;number (обязательное, целое, конечное, &gt;= 0)&quot;,
+  &quot;status&quot;: &quot;enum: ... | ... (обязательное)&quot;,
+  &quot;mediaUrl&quot;: &quot;string | null (необязательное)&quot;,
+  &quot;note&quot;: &quot;string | null (необязательное)&quot;
+}
+
+Пустой список: []
+Ошибка: { &quot;error&quot;: &quot;string (код)&quot;, &quot;message&quot;: &quot;string&quot; }</code></pre>
+<h2>Проверка и роль напарника</h2>
+<p>Разработчик интерфейса готовит четыре набора заглушек строго по схеме — полная запись, запись без необязательных полей, пустой массив и сломанный тип — и проверяет, что экран не выводит undefined, пустые изображения или некорректные значения. Разработчик сервера валидирует реальный ответ обработчика по той же схеме до отправки.</p>
+<h2>Границы</h2>
+<p>Упрощённая текстовая схема помогает быстро согласовать имена и базовые типы, но не заменяет формальную валидацию в коде, описание кодов ответа HTTP, пагинацию и правила авторизации. Согласованный JSON-контракт также не решает гонки параллельной записи и вопросы целостности транзакций на стороне сервера.</p></article>
+<aside><strong>Попробуйте вдвоём</strong><p>В Вайбсмене можно найти напарника для вайбкодинга. Для публикации анкеты и знакомств нужна подписка на канал проекта.</p>
+<a class="cta" href="https://t.me/VibechangeBot">Найти напарника в Telegram →</a></aside>
+<h2>Читайте дальше</h2>
+<a class="more" href="../razdelenie-zadach/">Разделение проекта на двоих и троих без конфликтов</a>
+<a class="more" href="../arhitektura-hraneniya/">Выбор хранения: локальный файл или база данных и сервер</a>
+<a class="more" href="../oshibki-otveta/">Разделение пустого ответа 200, ошибки HTTP и обрыва сети</a>
+<a class="more" href="../">Все материалы</a>
+</main>
+</body></html>

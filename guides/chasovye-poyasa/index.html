@@ -1,0 +1,51 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Даты без времени и моменты в UTC в разных часовых поясах — Вайбсмена</title>
+<meta name="description" content="Как разделить календарную дату без времени и момент UTC, чтобы отображение не сдвигалось на соседние сутки.">
+<link rel="canonical" href="https://vibesmena.ru/guides/chasovye-poyasa/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Даты без времени и моменты в UTC в разных часовых поясах">
+<meta property="og:description" content="Как разделить календарную дату без времени и момент UTC, чтобы отображение не сдвигалось на соседние сутки.">
+<meta property="og:url" content="https://vibesmena.ru/guides/chasovye-poyasa/"><meta property="og:image" content="https://vibesmena.ru/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Даты без времени и моменты в UTC в разных часовых поясах","description":"Как разделить календарную дату без времени и момент UTC, чтобы отображение не сдвигалось на соседние сутки.","mainEntityOfPage":"https://vibesmena.ru/guides/chasovye-poyasa/","image":"https://vibesmena.ru/og.png","inLanguage":"ru","author":{"@type":"Organization","name":"Вайбсмена","url":"https://vibesmena.ru/"},"datePublished":"2026-12-20"}</script>
+<link rel="stylesheet" href="../naparnik/guide.css">
+<link rel="stylesheet" href="../practice.css">
+</head>
+<body><header><div class="cover">
+<a class="brand" href="../../"><img src="../../mark-128.webp" width="48" height="48" alt="">Вайбсмена</a>
+<div class="title"><time datetime="2026-12-20">20 декабря 2026 г.</time>
+<h1>Даты без времени и моменты в UTC в разных часовых поясах</h1></div>
+<img class="trio" src="../../trio-800.webp" width="800" height="800" alt="">
+</div></header>
+<main class="practice">
+<article><h2>Принцип</h2>
+<p>Календарная дата и момент времени — разные типы данных. Если передать строку YYYY-MM-DD в конструктор Date как полночь UTC, часовые пояса западнее Гринвича сдвинут её на предыдущие сутки, а на границе месяца или года изменят также месяц и год.</p>
+<h2>Шаги</h2>
+<ol><li>Храните, передавайте и отображайте даты без времени как чистую строку YYYY-MM-DD без преобразования в объект Date с поясом.</li><li>Храните точные моменты времени в UTC в формате ISO с суффиксом Z.</li><li>Форматируйте моменты UTC в пояс пользователя через Intl.DateTimeFormat с явным именем зоны IANA.</li><li>Сохраняйте идентификатор зоны (например, Europe/Moscow, America/New_York), а не фиксированное числовое смещение.</li><li>При разборе пользовательских дат сверяйте год, месяц и день обратно, так как JavaScript молча нормализует несуществующие даты.</li></ol>
+<h2>Шаблон разделения типов</h2>
+<p>Операции с календарём и с точным моментом должны использовать разные ветки разбора и форматирования.</p>
+<pre><code>// Календарная дата: строка YYYY-MM-DD
+const calendarDate = &quot;YYYY-MM-DD&quot;;
+
+// Точный момент: UTC ISO с суффиксом Z
+const instant = &quot;YYYY-MM-DDTHH:mm:ssZ&quot;;
+new Intl.DateTimeFormat(&quot;ru-RU&quot;, {
+  timeZone: &quot;Europe/Moscow&quot;,
+  dateStyle: &quot;short&quot;,
+  timeStyle: &quot;short&quot;
+}).format(new Date(instant));</code></pre>
+<h2>Проверка и роль напарника</h2>
+<p>Проверяйте вместе границу года, конец месяца и високосный день с разными зонами: вы открываете интерфейс с поясом западнее UTC, напарник — восточнее UTC. Дата без времени должна совпасть посимвольно на обоих экранах, а момент UTC должен сдвинуться ровно на разницу смещений выбранных зон на проверяемую дату.</p>
+<h2>Границы</h2>
+<p>Числовое смещение работает только для конкретного момента и ломается при переходе на летнее или зимнее время в зонах, где оно действует. Для повторяющихся событий нельзя прибавлять фиксированные сутки в UTC: при смене смещения локальное время сдвинется. Такой пересчёт выполняйте в локальной зоне IANA с учётом её правил.</p></article>
+<aside><strong>Попробуйте вдвоём</strong><p>В Вайбсмене можно найти напарника для вайбкодинга. Для публикации анкеты и знакомств нужна подписка на канал проекта.</p>
+<a class="cta" href="https://t.me/VibechangeBot">Найти напарника в Telegram →</a></aside>
+<h2>Читайте дальше</h2>
+<a class="more" href="../chernovik-perenos/">Сохранение черновика и безопасный перенос данных в JSON</a>
+<a class="more" href="../proverka-testa/">Проверка тестов от ИИ намеренной поломкой</a>
+<a class="more" href="../tajmer-v-fone/">Таймер без отставания в фоновой вкладке браузера</a>
+<a class="more" href="../">Все материалы</a>
+</main>
+</body></html>

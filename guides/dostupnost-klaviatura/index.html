@@ -1,0 +1,47 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Проверка навигации без мыши и контраста текста — Вайбсмена</title>
+<meta name="description" content="Сквозной проход интерфейса одной клавиатурой, контроль подписей и фокуса, а также проверка пар цветов по порогам WCAG.">
+<link rel="canonical" href="https://vibesmena.ru/guides/dostupnost-klaviatura/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Проверка навигации без мыши и контраста текста">
+<meta property="og:description" content="Сквозной проход интерфейса одной клавиатурой, контроль подписей и фокуса, а также проверка пар цветов по порогам WCAG.">
+<meta property="og:url" content="https://vibesmena.ru/guides/dostupnost-klaviatura/"><meta property="og:image" content="https://vibesmena.ru/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Проверка навигации без мыши и контраста текста","description":"Сквозной проход интерфейса одной клавиатурой, контроль подписей и фокуса, а также проверка пар цветов по порогам WCAG.","mainEntityOfPage":"https://vibesmena.ru/guides/dostupnost-klaviatura/","image":"https://vibesmena.ru/og.png","inLanguage":"ru","author":{"@type":"Organization","name":"Вайбсмена","url":"https://vibesmena.ru/"},"datePublished":"2026-12-20"}</script>
+<link rel="stylesheet" href="../naparnik/guide.css">
+<link rel="stylesheet" href="../practice.css">
+</head>
+<body><header><div class="cover">
+<a class="brand" href="../../"><img src="../../mark-128.webp" width="48" height="48" alt="">Вайбсмена</a>
+<div class="title"><time datetime="2026-12-20">20 декабря 2026 г.</time>
+<h1>Проверка навигации без мыши и контраста текста</h1></div>
+<img class="trio" src="../../trio-800.webp" width="800" height="800" alt="">
+</div></header>
+<main class="practice">
+<article><h2>Принцип</h2>
+<p>Визуально аккуратный экран остаётся непригодным без мыши, если фокус уходит в скрытый элемент, модальное окно не закрывается по Escape, а текст сливается с фоном. Доступность нельзя оценивать по памяти: поведение клавиатуры проверяют полным проходом по интерактивным элементам, а читаемость — числовым коэффициентом контраста.</p>
+<h2>Шаги</h2>
+<ol><li>Пройдите весь основной сценарий только клавишами Tab и Shift+Tab и убедитесь, что порядок фокуса совпадает с визуальным порядком блоков.</li><li>Проверьте видимую рамку фокуса на каждом интерактивном элементе; не удаляйте outline без равнозначной замены через :focus-visible.</li><li>Активируйте кнопки и переключатели клавишами Enter и Space, закрывайте диалоги по Escape и возвращайте фокус на элемент, открывший окно.</li><li>Свяжите каждое поле формы с явным &lt;label for=&quot;...&quot;&gt;, дублируйте цветовую индикацию текстом или иконкой и отмечайте невалидный ввод атрибутом aria-invalid.</li><li>Измерьте контраст каждой пары текста и фона (обычных подписей, кнопок, плейсхолдеров и сообщений об ошибках) по порогам WCAG, принимая цвета в форматах #RGB и #RRGGBB.</li></ol>
+<h2>Правило</h2>
+<p>Сверяйте пары «текст / фон» с фиксированными порогами и отклоняйте некорректные коды цветов до расчёта.</p>
+<pre><code>Обычный текст (AA):   &gt;= 4.5 : 1
+Крупный текст (AA):   &gt;= 3.0 : 1
+Повышенный (AAA):     &gt;= 7.0 : 1
+Формат ввода цвета:   /^#([0-9a-f]{3}|[0-9a-f]{6})$/i
+Список клавиатуры:    Tab / Shift+Tab, Enter / Space, Escape, возврат фокуса</code></pre>
+<h2>Проверка и роль напарника</h2>
+<p>Отложите мышь и пройдите интерфейс без привычных кликов. Напарник фиксирует каждое место, где фокус исчез, порядок перескочил между колонками, ошибка не получила подпись или диалог не вернул фокус обратно. После исправлений вы вдвоём сверяете контраст обычных и неактивных состояний, включая текст ошибок.</p>
+<h2>Границы</h2>
+<p>Клавиатурный проход и расчёт контраста закрывают базовые барьеры, но не подтверждают полную доступность приложения.</p>
+<blockquote><p>Они не заменяют проверку со скринридером, корректность озвучивания динамических уведомлений (aria-live), семантику таблиц и поддержку системной настройки prefers-reduced-motion.</p></blockquote></article>
+<aside><strong>Попробуйте вдвоём</strong><p>В Вайбсмене можно найти напарника для вайбкодинга. Для публикации анкеты и знакомств нужна подписка на канал проекта.</p>
+<a class="cta" href="https://t.me/VibechangeBot">Найти напарника в Telegram →</a></aside>
+<h2>Читайте дальше</h2>
+<a class="more" href="../mobilnaya-verstka/">Поиск переполнения и проверка вёрстки на ширине 320 px</a>
+<a class="more" href="../test-prototipa/">Проверка прототипа на пользователе без подсказок</a>
+<a class="more" href="../otchet-ob-oshibke/">Описание бага и выбор приоритета до запуска</a>
+<a class="more" href="../">Все материалы</a>
+</main>
+</body></html>

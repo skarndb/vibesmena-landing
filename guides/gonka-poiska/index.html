@@ -1,0 +1,57 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Порядок ответов в живом поиске и отмена устаревших запросов — Вайбсмена</title>
+<meta name="description" content="Как отбрасывать устаревшие ответы при быстром вводе и очистке поля с помощью счётчика запросов и AbortController.">
+<link rel="canonical" href="https://vibesmena.ru/guides/gonka-poiska/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Порядок ответов в живом поиске и отмена устаревших запросов">
+<meta property="og:description" content="Как отбрасывать устаревшие ответы при быстром вводе и очистке поля с помощью счётчика запросов и AbortController.">
+<meta property="og:url" content="https://vibesmena.ru/guides/gonka-poiska/"><meta property="og:image" content="https://vibesmena.ru/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Порядок ответов в живом поиске и отмена устаревших запросов","description":"Как отбрасывать устаревшие ответы при быстром вводе и очистке поля с помощью счётчика запросов и AbortController.","mainEntityOfPage":"https://vibesmena.ru/guides/gonka-poiska/","image":"https://vibesmena.ru/og.png","inLanguage":"ru","author":{"@type":"Organization","name":"Вайбсмена","url":"https://vibesmena.ru/"},"datePublished":"2026-12-20"}</script>
+<link rel="stylesheet" href="../naparnik/guide.css">
+<link rel="stylesheet" href="../practice.css">
+</head>
+<body><header><div class="cover">
+<a class="brand" href="../../"><img src="../../mark-128.webp" width="48" height="48" alt="">Вайбсмена</a>
+<div class="title"><time datetime="2026-12-20">20 декабря 2026 г.</time>
+<h1>Порядок ответов в живом поиске и отмена устаревших запросов</h1></div>
+<img class="trio" src="../../trio-800.webp" width="800" height="800" alt="">
+</div></header>
+<main class="practice">
+<article><h2>Принцип</h2>
+<p>HTTP-ответы не обязаны возвращаться в порядке отправки. Если короткий ранний запрос обрабатывается дольше более свежего, запоздалый ответ перезаписывает экран устаревшим списком. Актуальность вывода должна определяться идентификатором последнего запущенного запроса, а не моментом получения пакета.</p>
+<h2>Шаги</h2>
+<ol><li>Заведите счётчик latestId и увеличивайте его при каждом изменении поискового запроса.</li><li>Увеличивайте latestId также при очистке поля, чтобы летящий ответ не заполнил пустой экран.</li><li>Сохраняйте локальный requestId перед асинхронным вызовом и обновляйте интерфейс только при requestId === latestId.</li><li>Применяйте ту же проверку requestId === latestId в ветке catch, чтобы старая ошибка не перекрыла свежий результат.</li><li>Отменяйте предыдущий запрос через AbortController и игнорируйте исключение AbortError.</li></ol>
+<h2>Шаблон защиты вывода</h2>
+<p>Совместное использование latestId и AbortController исключает перезапись результата и сокращает лишний трафик.</p>
+<pre><code>let latestId = 0;
+let controller = null;
+async function search(query) {
+  const requestId = ++latestId;
+  controller?.abort();
+  if (!query.trim()) return renderEmpty();
+  controller = new AbortController();
+  try {
+    const data = await fetchList(query, controller.signal);
+    if (requestId !== latestId) return;
+    renderList(data);
+  } catch (err) {
+    if (err.name === &quot;AbortError&quot; || requestId !== latestId) return;
+    renderError(err);
+  }
+}</code></pre>
+<h2>Проверка и роль напарника</h2>
+<p>Напарник настраивает в тестовом ответе искусственную задержку для первого запроса, чтобы второй вернулся раньше, и дополнительно имитирует позднюю ошибку. Вы быстро меняете текст, а затем очищаете поле до ответа. Критерий готовности: список и сообщение об ошибке всегда соответствуют текущему значению поля ввода.</p>
+<h2>Границы</h2>
+<p>Debounce лишь уменьшает частоту запросов и не устраняет гонку при нестабильной задержке сети. Проверка requestId === latestId и AbortController защищают только отображение чтения на клиенте. Для операций изменения данных порядок выполнения и защиту от дублирования обязан гарантировать сервер.</p></article>
+<aside><strong>Попробуйте вдвоём</strong><p>В Вайбсмене можно найти напарника для вайбкодинга. Для публикации анкеты и знакомств нужна подписка на канал проекта.</p>
+<a class="cta" href="https://t.me/VibechangeBot">Найти напарника в Telegram →</a></aside>
+<h2>Читайте дальше</h2>
+<a class="more" href="../dvojnaya-otpravka/">Защита формы от двойной отправки и повторного запроса</a>
+<a class="more" href="../oshibki-otveta/">Разделение пустого ответа 200, ошибки HTTP и обрыва сети</a>
+<a class="more" href="../tajmer-v-fone/">Таймер без отставания в фоновой вкладке браузера</a>
+<a class="more" href="../">Все материалы</a>
+</main>
+</body></html>

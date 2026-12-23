@@ -1,0 +1,50 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Таймер без отставания в фоновой вкладке браузера — Вайбсмена</title>
+<meta name="description" content="Почему счётчик тиков теряет время при засыпании вкладки и как считать остаток от целевой метки окончания с защитой от отрицательных значений.">
+<link rel="canonical" href="https://vibesmena.ru/guides/tajmer-v-fone/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Таймер без отставания в фоновой вкладке браузера">
+<meta property="og:description" content="Почему счётчик тиков теряет время при засыпании вкладки и как считать остаток от целевой метки окончания с защитой от отрицательных значений.">
+<meta property="og:url" content="https://vibesmena.ru/guides/tajmer-v-fone/"><meta property="og:image" content="https://vibesmena.ru/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Таймер без отставания в фоновой вкладке браузера","description":"Почему счётчик тиков теряет время при засыпании вкладки и как считать остаток от целевой метки окончания с защитой от отрицательных значений.","mainEntityOfPage":"https://vibesmena.ru/guides/tajmer-v-fone/","image":"https://vibesmena.ru/og.png","inLanguage":"ru","author":{"@type":"Organization","name":"Вайбсмена","url":"https://vibesmena.ru/"},"datePublished":"2026-12-20"}</script>
+<link rel="stylesheet" href="../naparnik/guide.css">
+<link rel="stylesheet" href="../practice.css">
+</head>
+<body><header><div class="cover">
+<a class="brand" href="../../"><img src="../../mark-128.webp" width="48" height="48" alt="">Вайбсмена</a>
+<div class="title"><time datetime="2026-12-20">20 декабря 2026 г.</time>
+<h1>Таймер без отставания в фоновой вкладке браузера</h1></div>
+<img class="trio" src="../../trio-800.webp" width="800" height="800" alt="">
+</div></header>
+<main class="practice">
+<article><h2>Принцип</h2>
+<p>Браузеры замедляют setInterval и setTimeout в фоновых вкладках и при блокировке экрана. Если таймер вычитает единицу на каждом тике, пропущенные срабатывания навсегда искажают остаток. Устойчивая реализация хранит момент окончания endAt, а интервал использует исключительно для перерисовки интерфейса.</p>
+<h2>Шаги</h2>
+<ol><li>При старте вычисляйте и сохраняйте целевую метку окончания endAt = Date.now() + remainingMs вместо счётчика оставшихся тиков.</li><li>На каждом обновлении интерфейса пересчитывайте остаток от текущего времени и ограничивайте его снизу нулём через Math.max(0, ...).</li><li>Подпишитесь на событие visibilitychange и принудительно обновляйте экран при возврате вкладки в активное состояние, не дожидаясь следующего интервала.</li><li>На паузе сохраняйте вычисленный остаток remainingMs и останавливайте интервал; при возобновлении заново рассчитывайте endAt от текущего момента.</li><li>Когда остаток достиг нуля, очищайте интервал и переводите таймер в явное завершённое состояние без показа отрицательных чисел.</li></ol>
+<h2>Правило</h2>
+<p>Всегда опирайтесь на разницу с endAt и отделяйте точность вычисления от частоты отрисовки.</p>
+<pre><code>const endAt = Date.now() + remainingMs
+const getRemaining = () =&gt; Math.max(0, endAt - Date.now())
+
+function tick() {
+  const left = getRemaining()
+  render(Math.ceil(left / 1000))
+  if (left === 0) clearInterval(timerId)
+}</code></pre>
+<h2>Проверка и роль напарника</h2>
+<p>Запустите таймер, переведите вкладку в фон или заблокируйте экран, затем вернитесь и сверьте значение с независимым секундомером. Напарник проверяет три случая: пропуск тиков в фоне не замедляет завершение, пауза сохраняет остаток до возобновления, а выход за момент endAt останавливает экран ровно на нуле и завершает интервал.</p>
+<h2>Границы</h2>
+<p>Функция Date.now() привязана к системным часам устройства, поэтому ручной перевод времени или коррекция NTP способны сдвинуть вычисленный остаток.</p>
+<blockquote><p>Внутри одной загруженной страницы скачков системных часов не видит performance.now(), но оно сбрасывается при перезагрузке. Для общего таймера между разными устройствами эталонный endAt должен задаваться и храниться на сервере.</p></blockquote></article>
+<aside><strong>Попробуйте вдвоём</strong><p>В Вайбсмене можно найти напарника для вайбкодинга. Для публикации анкеты и знакомств нужна подписка на канал проекта.</p>
+<a class="cta" href="https://t.me/VibechangeBot">Найти напарника в Telegram →</a></aside>
+<h2>Читайте дальше</h2>
+<a class="more" href="../gonka-poiska/">Порядок ответов в живом поиске и отмена устаревших запросов</a>
+<a class="more" href="../chasovye-poyasa/">Даты без времени и моменты в UTC в разных часовых поясах</a>
+<a class="more" href="../algoritm-par-i-golosovaniya/">Граничные случаи подбора пар и голосования</a>
+<a class="more" href="../">Все материалы</a>
+</main>
+</body></html>

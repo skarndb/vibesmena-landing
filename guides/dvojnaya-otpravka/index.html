@@ -1,0 +1,53 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Защита формы от двойной отправки и повторного запроса — Вайбсмена</title>
+<meta name="description" content="Как разделить клиентскую блокировку отправки и серверную защиту от дубликатов при повторных запросах.">
+<link rel="canonical" href="https://vibesmena.ru/guides/dvojnaya-otpravka/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Защита формы от двойной отправки и повторного запроса">
+<meta property="og:description" content="Как разделить клиентскую блокировку отправки и серверную защиту от дубликатов при повторных запросах.">
+<meta property="og:url" content="https://vibesmena.ru/guides/dvojnaya-otpravka/"><meta property="og:image" content="https://vibesmena.ru/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Защита формы от двойной отправки и повторного запроса","description":"Как разделить клиентскую блокировку отправки и серверную защиту от дубликатов при повторных запросах.","mainEntityOfPage":"https://vibesmena.ru/guides/dvojnaya-otpravka/","image":"https://vibesmena.ru/og.png","inLanguage":"ru","author":{"@type":"Organization","name":"Вайбсмена","url":"https://vibesmena.ru/"},"datePublished":"2026-12-20"}</script>
+<link rel="stylesheet" href="../naparnik/guide.css">
+<link rel="stylesheet" href="../practice.css">
+</head>
+<body><header><div class="cover">
+<a class="brand" href="../../"><img src="../../mark-128.webp" width="48" height="48" alt="">Вайбсмена</a>
+<div class="title"><time datetime="2026-12-20">20 декабря 2026 г.</time>
+<h1>Защита формы от двойной отправки и повторного запроса</h1></div>
+<img class="trio" src="../../trio-800.webp" width="800" height="800" alt="">
+</div></header>
+<main class="practice">
+<article><h2>Принцип</h2>
+<p>Повторный клик или повторное нажатие Enter до прихода ответа отправляют два независимых запроса. Если клиент не удерживает признак активной отправки, а сервер не защищает операцию от повторов и гонок, одна попытка пользователя порождает дублирующее изменение состояния.</p>
+<h2>Шаги</h2>
+<ol><li>Заведите флаг активной отправки (inFlight) и игнорируйте повторные события submit, пока текущий запрос не завершён.</li><li>Отключайте кнопку отправки на время ожидания ответа, сохраняя понятный статус выполнения.</li><li>Снимайте флаг и возвращайте активность кнопки в блоке finally, иначе первый сбой заблокирует форму навсегда.</li><li>Генерируйте ключ идемпотентности на одно намерение пользователя и передавайте его в заголовке или теле запроса.</li><li>На сервере проверяйте уникальность ключа и изменяйте состояние атомарно в рамках одной транзакции или условного обновления.</li></ol>
+<h2>Шаблон клиентской защиты</h2>
+<p>Клиентский флаг отсекает случайные дубли в пределах одной вкладки, но не заменяет серверную проверку.</p>
+<pre><code>let inFlight = false;
+async function onSubmit(payload, key) {
+  if (inFlight) return;
+  inFlight = true;
+  setBusy(true);
+  try {
+    await postRequest(payload, { &quot;Idempotency-Key&quot;: key });
+  } finally {
+    inFlight = false;
+    setBusy(false);
+  }
+}</code></pre>
+<h2>Проверка и роль напарника</h2>
+<p>Проверьте в одной вкладке быструю серию кликов, повторный Enter и искусственный отказ сервера: после ошибки форма должна снова принимать ввод. Напарник одновременно отправляет запрос к тому же ресурсу из второй вкладки или через прямой HTTP-вызов и проверяет после перезагрузки, что изменение применилось ровно один раз.</p>
+<h2>Границы</h2>
+<p>Блокировка кнопки и флаг inFlight работают только внутри одной открытой вкладки браузера. Они не защищают от параллельных клиентов, прямых обращений к API и сетевого повтора после того, как первый запрос уже выполнился на сервере. Гарантию единственности записи обеспечивает только серверная атомарность.</p></article>
+<aside><strong>Попробуйте вдвоём</strong><p>В Вайбсмене можно найти напарника для вайбкодинга. Для публикации анкеты и знакомств нужна подписка на канал проекта.</p>
+<a class="cta" href="https://t.me/VibechangeBot">Найти напарника в Telegram →</a></aside>
+<h2>Читайте дальше</h2>
+<a class="more" href="../master-prompt/">Мастер-промпт для плана проекта с ИИ</a>
+<a class="more" href="../oshibki-otveta/">Разделение пустого ответа 200, ошибки HTTP и обрыва сети</a>
+<a class="more" href="../gonka-poiska/">Порядок ответов в живом поиске и отмена устаревших запросов</a>
+<a class="more" href="../">Все материалы</a>
+</main>
+</body></html>

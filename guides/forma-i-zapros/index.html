@@ -1,0 +1,44 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Проверка отправки формы и полезной нагрузки в Network — Вайбсмена</title>
+<meta name="description" content="Как сверить фактическое содержимое HTTP-запроса формы в DevTools до отладки серверного кода.">
+<link rel="canonical" href="https://vibesmena.ru/guides/forma-i-zapros/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Проверка отправки формы и полезной нагрузки в Network">
+<meta property="og:description" content="Как сверить фактическое содержимое HTTP-запроса формы в DevTools до отладки серверного кода.">
+<meta property="og:url" content="https://vibesmena.ru/guides/forma-i-zapros/"><meta property="og:image" content="https://vibesmena.ru/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Проверка отправки формы и полезной нагрузки в Network","description":"Как сверить фактическое содержимое HTTP-запроса формы в DevTools до отладки серверного кода.","mainEntityOfPage":"https://vibesmena.ru/guides/forma-i-zapros/","image":"https://vibesmena.ru/og.png","inLanguage":"ru","author":{"@type":"Organization","name":"Вайбсмена","url":"https://vibesmena.ru/"},"datePublished":"2026-12-20"}</script>
+<link rel="stylesheet" href="../naparnik/guide.css">
+<link rel="stylesheet" href="../practice.css">
+</head>
+<body><header><div class="cover">
+<a class="brand" href="../../"><img src="../../mark-128.webp" width="48" height="48" alt="">Вайбсмена</a>
+<div class="title"><time datetime="2026-12-20">20 декабря 2026 г.</time>
+<h1>Проверка отправки формы и полезной нагрузки в Network</h1></div>
+<img class="trio" src="../../trio-800.webp" width="800" height="800" alt="">
+</div></header>
+<main class="practice">
+<article><h2>Принцип</h2>
+<p>Видимый текст в поле ввода не гарантирует, что данные ушли на сервер. Браузер формирует стандартный FormData исключительно по атрибуту name и пропускает поля без него или с атрибутом disabled. Отладку сбоя начинайте с фактического тела запроса во вкладке Network, а не с чтения серверного кода.</p>
+<h2>Шаги</h2>
+<ol><li>Откройте DevTools, перейдите во вкладку Network, выберите фильтр Fetch/XHR или Doc для обычной отправки формы.</li><li>Включите Preserve log, чтобы запрос не исчез при перезагрузке страницы или перенаправлении.</li><li>Отправьте форму и выберите строку запроса; проверьте метод и URL во вкладке Headers.</li><li>Сверьте ключи, регистр и значения во вкладке Payload с ожидаемым контрактом API.</li><li>Проверьте вкладку Response и убедитесь, что поля с пробелами, пустые строки и отключённые элементы обработаны явно.</li><li>При ручном обработчике submit проверьте, что preventDefault не отменяет передачу части полей и передаётся нужный Content-Type.</li></ol>
+<h2>Минимальный шаблон проверки</h2>
+<p>Сверьте три точки прохождения данных: разметку поля, сборку тела запроса и серверный контракт.</p>
+<pre><code>&lt;input name=&quot;field_key&quot; value=&quot;...&quot;&gt;
+const payload = Object.fromEntries(new FormData(form));
+// Сверьте ключи и типы до отправки запроса</code></pre>
+<h2>Проверка и роль напарника</h2>
+<p>Передайте напарнику снимок запроса без секретов и описание ожидаемого контракта. Вы проверяете со стороны клиента, какие ключи реально покидают браузер; напарник проверяет на сервере обязательность полей, HTTP-код ответа и сохранение записи после обновления страницы. Расхождение на одном из шагов сразу локализует причину.</p>
+<h2>Границы</h2>
+<p>Корректный Payload доказывает только факт отправки данных из браузера. Он не подтверждает серверную валидацию, проверку прав и запись в хранилище. Перед передачей скриншота или файла HAR удалите заголовки Cookie, Authorization и токены сессии.</p></article>
+<aside><strong>Попробуйте вдвоём</strong><p>В Вайбсмене можно найти напарника для вайбкодинга. Для публикации анкеты и знакомств нужна подписка на канал проекта.</p>
+<a class="cta" href="https://t.me/VibechangeBot">Найти напарника в Telegram →</a></aside>
+<h2>Читайте дальше</h2>
+<a class="more" href="../oshibki-otveta/">Разделение пустого ответа 200, ошибки HTTP и обрыва сети</a>
+<a class="more" href="../dvojnaya-otpravka/">Защита формы от двойной отправки и повторного запроса</a>
+<a class="more" href="../kontrakt-json/">Контракт данных JSON до готовности сервера</a>
+<a class="more" href="../">Все материалы</a>
+</main>
+</body></html>

@@ -1,0 +1,53 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Разделение пустого ответа 200, ошибки HTTP и обрыва сети — Вайбсмена</title>
+<meta name="description" content="Как разделить пустой массив, отказ HTTP и потерю соединения в клиенте, чтобы интерфейс не скрывал сбои.">
+<link rel="canonical" href="https://vibesmena.ru/guides/oshibki-otveta/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Разделение пустого ответа 200, ошибки HTTP и обрыва сети">
+<meta property="og:description" content="Как разделить пустой массив, отказ HTTP и потерю соединения в клиенте, чтобы интерфейс не скрывал сбои.">
+<meta property="og:url" content="https://vibesmena.ru/guides/oshibki-otveta/"><meta property="og:image" content="https://vibesmena.ru/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Разделение пустого ответа 200, ошибки HTTP и обрыва сети","description":"Как разделить пустой массив, отказ HTTP и потерю соединения в клиенте, чтобы интерфейс не скрывал сбои.","mainEntityOfPage":"https://vibesmena.ru/guides/oshibki-otveta/","image":"https://vibesmena.ru/og.png","inLanguage":"ru","author":{"@type":"Organization","name":"Вайбсмена","url":"https://vibesmena.ru/"},"datePublished":"2026-12-20"}</script>
+<link rel="stylesheet" href="../naparnik/guide.css">
+<link rel="stylesheet" href="../practice.css">
+</head>
+<body><header><div class="cover">
+<a class="brand" href="../../"><img src="../../mark-128.webp" width="48" height="48" alt="">Вайбсмена</a>
+<div class="title"><time datetime="2026-12-20">20 декабря 2026 г.</time>
+<h1>Разделение пустого ответа 200, ошибки HTTP и обрыва сети</h1></div>
+<img class="trio" src="../../trio-800.webp" width="800" height="800" alt="">
+</div></header>
+<main class="practice">
+<article><h2>Принцип</h2>
+<p>В браузерном API fetch промис отклоняется только при обрыве сети или отмене запроса, но завершается успешно для ответов HTTP 404, 403 и 500. Без проверки res.ok сбой сервера превращается в ошибку разбора или ложное сообщение о пустом списке, маскируя недоступность ресурса.</p>
+<h2>Шаги</h2>
+<ol><li>Сначала проверьте res.ok и обработайте коды 401, 403, 404 и 5xx как отдельные ветки отказа.</li><li>Оборачивайте разбор JSON в try/catch: прокси или сервер иногда возвращают статус 200 с HTML вместо ожидаемого тела.</li><li>После разбора проверьте структуру данных, например наличие массива через Array.isArray(data).</li><li>Показывайте пустое состояние только при успешном коде 200 и корректном пустом результате.</li><li>Отделяйте сетевой сбой (TypeError) и отмену запроса (AbortError) от ошибок протокола HTTP.</li><li>Снимайте индикатор загрузки в блоке finally, чтобы повторная попытка оставалась доступной после любого исхода.</li></ol>
+<h2>Шаблон обработчика</h2>
+<p>Порядок проверок исключает смешение транспортной ошибки, отказа HTTP и пустой выборки.</p>
+<pre><code>try {
+  const res = await fetch(url, { signal });
+  if (!res.ok) throw new HttpError(res.status);
+  const data = await res.json();
+  if (!Array.isArray(data)) throw new SchemaError();
+  return data.length ? renderList(data) : renderEmpty();
+} catch (err) {
+  if (err.name === &quot;AbortError&quot;) return;
+  renderError(err);
+} finally {
+  setLoading(false);
+}</code></pre>
+<h2>Проверка и роль напарника</h2>
+<p>Воспроизведите четыре исхода: корректный непустой ответ, HTTP 200 с пустым массивом, ошибочный URL для 404 и режим Offline в Network. Напарник проверяет по экрану, что сообщение соответствует причине, повтор доступен после сбоя, а внутренние трассировки не попадают в интерфейс.</p>
+<h2>Границы</h2>
+<p>Корректное разделение состояний отвечает только за честную реакцию интерфейса. Оно не доказывает, что пустой массив вызван отсутствием данных, а не ошибкой фильтрации или устаревшими правами на сервере. Не настраивайте бесконечный автоматический повтор для кодов 404 и 5xx; используйте ограниченный повтор или явное действие пользователя.</p></article>
+<aside><strong>Попробуйте вдвоём</strong><p>В Вайбсмене можно найти напарника для вайбкодинга. Для публикации анкеты и знакомств нужна подписка на канал проекта.</p>
+<a class="cta" href="https://t.me/VibechangeBot">Найти напарника в Telegram →</a></aside>
+<h2>Читайте дальше</h2>
+<a class="more" href="../forma-i-zapros/">Проверка отправки формы и полезной нагрузки в Network</a>
+<a class="more" href="../kontrakt-json/">Контракт данных JSON до готовности сервера</a>
+<a class="more" href="../dvojnaya-otpravka/">Защита формы от двойной отправки и повторного запроса</a>
+<a class="more" href="../">Все материалы</a>
+</main>
+</body></html>
