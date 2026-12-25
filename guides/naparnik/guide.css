@@ -35,6 +35,22 @@ th{background:var(--ink);color:var(--paper);font-weight:600}
 td{border-bottom:1px solid #21152544}
 td:nth-child(-n+2){white-space:nowrap}
 tbody tr:nth-child(2){background:var(--lime)}
+.tldr{background:#f3ecff;border:2px solid var(--purple);border-radius:16px;padding:1em 1.2em;margin:0 0 1.6em}
+.tldr strong{display:block;color:var(--purple);font-size:.92em;letter-spacing:.02em;text-transform:uppercase;margin-bottom:.35em}
+.tldr p{margin:0;font-size:.96em;line-height:1.5}
+.table-wrap{overflow-x:auto;margin:1.6em 0}
+.table-wrap table{margin:0}
+table.compare td,table.compare th{white-space:normal;vertical-align:top}
+table.compare tbody tr:nth-child(2){background:transparent}
+table.compare tbody tr.hl{background:var(--lime)}
+table.compare tbody tr.hl td{font-weight:600}
+.faq-list details{border-top:1px solid #21152544;padding:.8em 0}
+.faq-list details:last-child{border-bottom:1px solid #21152544}
+.faq-list summary{cursor:pointer;font-weight:750;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:.8em}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary:after{content:"+";color:var(--purple);font-size:1.35em;line-height:1}
+.faq-list details[open] summary:after{content:"−"}
+.faq-list details p{margin:.6em 0 0}
 footer{background:var(--ink);display:flex;justify-content:space-between;padding:1.6em var(--edge);font-weight:700}
 footer a{color:var(--paper)}
 footer a:first-child{color:var(--lime)}
@@ -52,6 +68,7 @@ footer a:first-child{color:var(--lime)}
  table{font-size:clamp(12px,3.6vw,16px)}
  th,td{padding:.7em .32em}
  th:nth-child(-n+2){width:29%}
+ table.compare th:nth-child(-n+2){width:auto}
 }
 @media print{
  header,footer,body{background:white}

@@ -2,7 +2,7 @@
 .practice h2{font-size:clamp(29px,3vw,42px);margin-top:1.15em}
 .practice h2:first-child{margin-top:0}
 .practice p{line-height:1.48}
-.practice ol{padding-left:1.35em;margin:0 0 1.25em;line-height:1.5}
+.practice ol,.practice ul{padding-left:1.35em;margin:0 0 1.25em;line-height:1.5}
 .practice li+li{margin-top:.5em}
 .practice pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--ink);color:var(--lime);padding:1em;font-size:.86em;border-radius:12px;margin:0 0 1.35em}
 .practice blockquote{border-left:.25em solid var(--pink);margin:0 0 1.35em;padding:.1em 0 .1em 1em}
