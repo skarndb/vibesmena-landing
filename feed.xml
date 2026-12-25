@@ -5,7 +5,7 @@
     <link>https://vibesmena.ru/guides/</link>
     <description>Практические гайды по вайбкодингу с ИИ, поиску напарника и командной работе от проекта Вайбсмена (@VibechangeBot).</description>
     <language>ru</language>
-    <lastBuildDate>Fri, 25 Dec 2026 09:08:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:29:04 GMT</lastBuildDate>
     <atom:link href="https://vibesmena.ru/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Инструменты для вайбкодинга в 2026: сравнение 6 сервисов</title>
@@ -15,11 +15,39 @@
       <description>Честное сравнение 6 главных инструментов для вайбкодинга в 2026 году: Cursor, Claude Code, OpenAI Codex, Windsurf, Lovable и Bolt.new — что выбрать новичку, а что для работы в паре и команде.</description>
     </item>
     <item>
+      <title>Вайбкодинг с нуля за 7 дней: пошаговый план для новичка</title>
+      <link>https://vibesmena.ru/guides/vajbkoding-s-nulya-plan-7-dnej/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/vajbkoding-s-nulya-plan-7-dnej/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Реалистичный 7-дневный маршрут входа в вайбкодинг с нуля без опыта программирования: от выбора идеи и первого сайта до GitHub, AGENTS.md, тестирования и первого командного проекта.</description>
+    </item>
+    <item>
       <title>12 идей пет-проектов с ИИ на выходные</title>
       <link>https://vibesmena.ru/guides/idei-pet-proektov-s-ii/</link>
       <guid isPermaLink="true">https://vibesmena.ru/guides/idei-pet-proektov-s-ii/</guid>
       <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
       <description>12 реальных идей пет-проектов для вайбкодинга на 1–2 дня с помощью Cursor, Claude Code, Codex или Gemini: Telegram-боты, веб-утилиты, мини-игры и как разделить роли на 2–3 человека.</description>
+    </item>
+    <item>
+      <title>GitHub Pages + домен .ru и HTTPS в РФ без Cloudflare</title>
+      <link>https://vibesmena.ru/guides/github-pages-ssl-rf/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/github-pages-ssl-rf/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Практическая инструкция из реального опыта запуска vibesmena.ru: как привязать домен .ru (Reg.ru) к GitHub Pages, включить Enforce HTTPS, обойти залипание DNS-кэша и сохранить доступность из России без Cloudflare.</description>
+    </item>
+    <item>
+      <title>Claude Code vs Cursor vs OpenAI Codex в 2026: что выбрать?</title>
+      <link>https://vibesmena.ru/guides/claude-code-vs-cursor-vs-codex/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/claude-code-vs-cursor-vs-codex/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Подробное сравнение большой тройки 2026 года для вайбкодинга: Claude Code, Cursor и OpenAI Codex — плюсы, минусы, работа вдвоём через AGENTS.md и нюансы использования из России.</description>
+    </item>
+    <item>
+      <title>Анкета вайбкодера: 10 готовых примеров для поиска напарника</title>
+      <link>https://vibesmena.ru/guides/anketa-vajbkodera-primery/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/anketa-vajbkodera-primery/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Что написать в анкете вайбкодера, чтобы быстро получить взаимные лайки и собрать команду в @VibechangeBot: формула из 4 пунктов и 10 готовых шаблонов для новичков, дизайнеров, разработчиков и геймдева.</description>
     </item>
     <item>
       <title>Где искать напарника и команду для вайбкодинга: сравнение 6 сервисов</title>

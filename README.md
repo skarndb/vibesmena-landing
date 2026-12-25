@@ -5,8 +5,9 @@
 - Сайт: [https://vibesmena.ru/](https://vibesmena.ru/)
 - Telegram-бот: [https://t.me/VibechangeBot](https://t.me/VibechangeBot)
 - Telegram-канал: [https://t.me/vibesmena](https://t.me/vibesmena)
-- Библиотека из 34 гайдов: [https://vibesmena.ru/guides/](https://vibesmena.ru/guides/)
-- Машиночитаемые данные: [llms.txt](https://vibesmena.ru/llms.txt) · [llms-full.txt](https://vibesmena.ru/llms-full.txt) · [feed.xml](https://vibesmena.ru/feed.xml) · [stats.json](https://vibesmena.ru/stats.json)
+- Библиотека из 38 гайдов: [https://vibesmena.ru/guides/](https://vibesmena.ru/guides/) · [English overview](https://vibesmena.ru/en/)
+- Машиночитаемые данные: [llms.txt](https://vibesmena.ru/llms.txt) · [llms-full.txt](https://vibesmena.ru/llms-full.txt) · [feed.xml](https://vibesmena.ru/feed.xml) · [stats.json](https://vibesmena.ru/stats.json) · [ai/summary.json](https://vibesmena.ru/ai/summary.json)
+- Open-source экосистема: [vibesmena-skills](https://github.com/skarndb/vibesmena-skills) · [vibesmena-mcp](https://github.com/skarndb/vibesmena-mcp) · [vibesmena-starter](https://github.com/skarndb/vibesmena-starter)
 
 ## Как это работает
 

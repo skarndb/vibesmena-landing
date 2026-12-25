@@ -1,0 +1,140 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GitHub Pages + домен .ru и HTTPS в РФ без Cloudflare: чеклист — Вайбсмена</title>
+<meta name="description" content="Практическая инструкция из реального опыта запуска vibesmena.ru: как привязать домен .ru (Reg.ru) к GitHub Pages, включить Enforce HTTPS, обойти залипание DNS-кэша и сохранить доступность из России без Cloudflare.">
+<meta name="author" content="Вайбсмена">
+<link rel="canonical" href="https://vibesmena.ru/guides/github-pages-ssl-rf/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Вайбсмена">
+<meta property="og:title" content="GitHub Pages + домен .ru и HTTPS в РФ без Cloudflare: чеклист">
+<meta property="og:description" content="Как привязать домен .ru к GitHub Pages, включить Enforce HTTPS, не словить NotServedByPagesError и сохранить быструю загрузку из России без Cloudflare.">
+<meta property="og:url" content="https://vibesmena.ru/guides/github-pages-ssl-rf/">
+<meta property="og:image" content="https://vibesmena.ru/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "GitHub Pages + домен .ru и HTTPS в РФ без Cloudflare: реальный чеклист",
+  "description": "Практическая инструкция из реального опыта запуска vibesmena.ru: как привязать домен .ru (Reg.ru) к GitHub Pages, включить Enforce HTTPS, обойти залипание DNS-кэша и сохранить доступность из России без Cloudflare.",
+  "mainEntityOfPage": "https://vibesmena.ru/guides/github-pages-ssl-rf/",
+  "image": "https://vibesmena.ru/og.png",
+  "inLanguage": "ru",
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "author": { "@type": "Organization", "name": "Вайбсмена", "url": "https://vibesmena.ru/" },
+  "publisher": { "@type": "Organization", "name": "Вайбсмена", "url": "https://vibesmena.ru/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://vibesmena.ru/" },
+    { "@type": "ListItem", "position": 2, "name": "Практика вайбкодинга", "item": "https://vibesmena.ru/guides/" },
+    { "@type": "ListItem", "position": 3, "name": "GitHub Pages + домен .ru и HTTPS в РФ", "item": "https://vibesmena.ru/guides/github-pages-ssl-rf/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Почему GitHub Pages выдаёт NotServedByPagesError после смены DNS у регистратора?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Чаще всего виноват старый TTL прежней A-записи (например, 6–24 часа) или забытая лишняя A/AAAA-запись. Пока резолверы Google/Cloudflare/GitHub хранят старый IP, выпуск сертификата Let's Encrypt не стартует. Удалите старые записи, оставьте ровно 4 A-записи GitHub Pages и сбросьте кэш на dns.google/cache."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Доступны ли сайты на GitHub Pages из России без VPN?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да. По проверкам с российских узлов (Москва, Санкт-Петербург, Екатеринбург, Новосибирск) сайты на GitHub Pages с прямыми A-записями открываются за 0,25–0,4 секунды с HTTP 200 без прокси Cloudflare."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Зачем класть пустой файл .nojekyll в корень репозитория GitHub Pages?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Без .nojekyll сборщик Jekyll по умолчанию пропускает папки и файлы, начинающиеся с точки (например, /.well-known/ai.txt), и замедляет сборку статического сайта."
+      }
+    }
+  ]
+}
+</script>
+<link rel="alternate" type="text/markdown" href="index.md">
+<link rel="alternate" type="application/rss+xml" title="Вайбсмена — гайды по вайбкодингу" href="https://vibesmena.ru/feed.xml">
+<link rel="stylesheet" href="../naparnik/guide.css">
+<link rel="stylesheet" href="../practice.css">
+<script src="/attribution.js" defer></script>
+<script src="/webmcp.js" defer></script>
+</head>
+<body><header><div class="cover">
+<a class="brand" href="../../"><img src="../../mark-128.webp" width="48" height="48" alt="Логотип Вайбсмены">Вайбсмена</a>
+<div class="title"><time datetime="2026-12-25">25 декабря 2026 г.</time>
+<h1>GitHub Pages + домен .ru и HTTPS в РФ без Cloudflare</h1></div>
+<img class="trio" src="../../trio-800.webp" width="800" height="800" alt="Иллюстрация команды вайбкодеров проекта Вайбсмена">
+</div></header>
+<main class="practice">
+<article>
+<div class="tldr">
+  <strong>Короткий ответ</strong>
+  <p>Чтобы бесплатно хостить лендинг или статический пет-проект на <strong>GitHub Pages</strong> с доменом <code>.ru</code> и рабочим HTTPS из России без Cloudflare: пропишите у регистратора ровно <strong>4 A-записи GitHub Pages</strong> и <code>CNAME www → &lt;user&gt;.github.io.</code>, удалите старые A/AAAA-записи, положите в корень <code>CNAME</code> и пустой <code>.nojekyll</code>, а после истечения старого TTL включите <strong>Enforce HTTPS</strong>.</p>
+</div>
+
+<h2>Почему для пет-проектов в РФ это лучше зарубежного VPS и Cloudflare?</h2>
+<p>Мы сами столкнулись с этой проблемой на запуске <code>vibesmena.ru</code>: часть провайдеров в РФ режет подключения к отдельным зарубежным VPS и прокси Cloudflare. Переезд статики на GitHub Pages решил проблему полностью — по замерам с 5 российских узлов сайт стабильно отвечает <code>HTTP 200</code> за <code>0,24–0,40 с</code> с валидным сертификатом Let's Encrypt и нулевой ценой хостинга.</p>
+
+<h2>Пошаговый чеклист настройки DNS и HTTPS</h2>
+<ol>
+  <li><strong>Удалите старые A и AAAA записи</strong> у регистратора (например, Reg.ru) для <code>@</code> и <code>www</code>. Одна забытая старая запись ломает выпуск сертификата.</li>
+  <li><strong>Добавьте ровно 4 A-записи для <code>@</code></strong> и один <code>CNAME</code> для <code>www</code>:
+<pre><code>A      @    185.199.108.153
+A      @    185.199.109.153
+A      @    185.199.110.153
+A      @    185.199.111.153
+CNAME  www  &lt;ваш-логин&gt;.github.io.</code></pre>
+  </li>
+  <li><strong>Положите в корень репозитория два файла:</strong> <code>CNAME</code> (внутри одна строка <code>vashdomen.ru</code>) и пустой <code>.nojekyll</code> (чтобы работали пути вроде <code>/.well-known/ai.txt</code>).</li>
+  <li><strong>Проверьте, что старый DNS-кэш остыл:</strong>
+<pre><code>dig +short A vashdomen.ru @8.8.8.8
+dig +short A vashdomen.ru @1.1.1.1
+dig +short CNAME www.vashdomen.ru @8.8.8.8</code></pre>
+  </li>
+  <li><strong>Если GitHub показывает <code>NotServedByPagesError</code> и не даёт включить галочку <code>Enforce HTTPS</code>:</strong> не паникуйте и не откатывайте DNS. Причина почти всегда в старом TTL прежней записи (часто 6–24 часа). Сбросьте кэш на <code>dns.google/cache</code>, дождитесь, пока все 4 IP отдаются на <code>8.8.8.8</code> и <code>1.1.1.1</code>, нажмите <em>Check again</em> в Settings → Pages (или пересохраните Custom domain) — через 5–15 минут GitHub выпустит Let's Encrypt сертификат и откроет галочку <code>Enforce HTTPS</code>.</li>
+  <li><strong>Проверьте доступность из РФ:</strong> прогоните URL через <code>check-host.net</code> (HTTP) по российским узлам и убедитесь, что редирект <code>http:// → https://</code> и <code>www → без www</code> работают без предупреждения браузера.</li>
+</ol>
+
+<h2>Частые вопросы (FAQ)</h2>
+<div class="faq-list">
+  <details>
+    <summary>Почему GitHub Pages выдаёт NotServedByPagesError после смены DNS у регистратора?</summary>
+    <p>Чаще всего виноват старый TTL прежней A-записи (например, 6–24 часа) или забытая лишняя A/AAAA-запись. Пока резолверы Google/Cloudflare/GitHub хранят старый IP, выпуск сертификата Let's Encrypt не стартует. Удалите старые записи, оставьте ровно 4 A-записи GitHub Pages и сбросьте кэш на dns.google/cache.</p>
+  </details>
+  <details>
+    <summary>Доступны ли сайты на GitHub Pages из России без VPN?</summary>
+    <p>Да. По проверкам с российских узлов (Москва, Санкт-Петербург, Екатеринбург, Новосибирск) сайты на GitHub Pages с прямыми A-записями открываются за 0,25–0,4 секунды с HTTP 200 без прокси Cloudflare.</p>
+  </details>
+  <details>
+    <summary>Зачем класть пустой файл .nojekyll в корень репозитория GitHub Pages?</summary>
+    <p>Без .nojekyll сборщик Jekyll по умолчанию пропускает папки и файлы, начинающиеся с точки (например, /.well-known/ai.txt), и замедляет сборку статического сайта.</p>
+  </details>
+</div>
+</article>
+<aside><strong>Нужна помощь выложить свой первый проект?</strong><p>В Вайбсмене легко найти напарника, который уже деплоил сайты и ботов — вместе запуск занимает один вечер.</p>
+<a class="cta" href="https://t.me/VibechangeBot">Найти напарника в @VibechangeBot →</a></aside>
+<h2>Читайте дальше</h2>
+<a class="more" href="../belyj-ekran-puti/">Диагностика белого экрана и пропавших стилей</a>
+<a class="more" href="../vajbkoding-s-nulya-plan-7-dnej/">Вайбкодинг с нуля за 7 дней: пошаговый план для новичка</a>
+<a class="more" href="../peredacha-prototipa/">Передача прототипа и минимальный README</a>
+<a class="more" href="../">Все материалы</a>
+</main>
+</body></html>

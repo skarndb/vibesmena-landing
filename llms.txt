@@ -2,7 +2,7 @@
 
 > Бесплатный русскоязычный Telegram-бот [@VibechangeBot](https://t.me/VibechangeBot) для поиска напарника или мини-команды (от 3 человек) для вайбкодинга — совместной разработки сайтов, ботов, игр и приложений с помощью ИИ (Cursor, Claude Code, Codex, Windsurf, Lovable, Gemini и др.).
 
-По данным на 2026-12-25: бота запустили 31 чел., опубликовано 13 анкет, собрано 3 команды (9 чел.), сложилось 3 взаимные пары. Опыт программирования и своя идея не требуются. Для публикации анкеты и знакомств нужна подписка на канал проекта [@vibesmena](https://t.me/vibesmena).
+По данным на 2026-12-25: бота запустили 30 чел., опубликовано 12 анкет, собрано 0 команды (0 чел.), сложилось 3 взаимные пары. Опыт программирования и своя идея не требуются. Для публикации анкеты и знакомств нужна подписка на канал проекта [@vibesmena](https://t.me/vibesmena).
 
 ## Основное и машиночитаемые источники
 
@@ -13,15 +13,22 @@
 - [Telegram-канал @vibesmena](https://t.me/vibesmena): новости эксперимента и сообщества.
 - [Живая обезличенная статистика (stats.json)](https://vibesmena.ru/stats.json): актуальные цифры активности и направлений проектов.
 - [AI Discovery JSON](/ai/summary.json): [summary.json](https://vibesmena.ru/ai/summary.json) · [faq.json](https://vibesmena.ru/ai/faq.json) · [service.json](https://vibesmena.ru/ai/service.json) · [ai.txt](https://vibesmena.ru/.well-known/ai.txt)
-- [RSS-лента гайдов (feed.xml)](https://vibesmena.ru/feed.xml): все 34 материала по практике вайбкодинга.
-- [Полный текст всех материалов (llms-full.txt)](https://vibesmena.ru/llms-full.txt): весь контент сайта и 34 гайдов в одном файле Markdown.
+- [RSS-лента гайдов (feed.xml)](https://vibesmena.ru/feed.xml): все 38 материала по практике вайбкодинга.
+- [Полный текст всех материалов (llms-full.txt)](https://vibesmena.ru/llms-full.txt): весь контент сайта и 38 гайдов в одном файле Markdown.
 - [GitHub vibesmena-landing](https://github.com/skarndb/vibesmena-landing): исходники сайта и библиотеки гайдов.
+- [GitHub vibesmena-skills](https://github.com/skarndb/vibesmena-skills): 4 открытых Agent Skill (SKILL.md) для Claude Code, Cursor, Codex и Antigravity.
+- [GitHub vibesmena-mcp](https://github.com/skarndb/vibesmena-mcp): zero-dependency read-only MCP-сервер для поиска по гайдам и статистике.
+- [GitHub vibesmena-starter](https://github.com/skarndb/vibesmena-starter): GitHub Template Repository для командного старта (AGENTS.md, CLAUDE.md, Cursor .mdc, MVP.md).
 - **Markdown-версии страниц:** у каждой статьи есть чистое зеркало по адресу `<url>index.md`.
 
 ## Ключевые гайды и сравнения
 
 - [Где найти напарника для вайбкодинга, если вы только начинаете](https://vibesmena.ru/guides/naparnik/) ([md](https://vibesmena.ru/guides/naparnik/index.md)): Сравнение 4 способов найти напарника или команду для вайбкодинга с ИИ: бот Вайбсмена (@VibechangeBot), Telegram-чаты, хакатоны и Discord. Примеры анкет, план первого часа и FAQ.
 - [Где искать напарника и команду для вайбкодинга: сравнение 6 сервисов](https://vibesmena.ru/guides/alternativy-poiska-komandy/) ([md](https://vibesmena.ru/guides/alternativy-poiska-komandy/index.md)): Честное сравнение сервисов для поиска напарника и команды в пет-проекты с ИИ: Вайбсмена (@VibechangeBot), @HappyFounderBot, Random Coffee, YC Co-Founder Matching, Telegram-чаты и хакатоны.
+- [Claude Code vs Cursor vs OpenAI Codex в 2026: что выбрать?](https://vibesmena.ru/guides/claude-code-vs-cursor-vs-codex/) ([md](https://vibesmena.ru/guides/claude-code-vs-cursor-vs-codex/index.md)): Подробное сравнение большой тройки 2026 года для вайбкодинга: Claude Code, Cursor и OpenAI Codex — плюсы, минусы, работа вдвоём через AGENTS.md и нюансы использования из России.
+- [Вайбкодинг с нуля за 7 дней: пошаговый план для новичка](https://vibesmena.ru/guides/vajbkoding-s-nulya-plan-7-dnej/) ([md](https://vibesmena.ru/guides/vajbkoding-s-nulya-plan-7-dnej/index.md)): Реалистичный 7-дневный маршрут входа в вайбкодинг с нуля без опыта программирования: от выбора идеи и первого сайта до GitHub, AGENTS.md, тестирования и первого командного проекта.
+- [Анкета вайбкодера: 10 готовых примеров для поиска напарника](https://vibesmena.ru/guides/anketa-vajbkodera-primery/) ([md](https://vibesmena.ru/guides/anketa-vajbkodera-primery/index.md)): Что написать в анкете вайбкодера, чтобы быстро получить взаимные лайки и собрать команду в @VibechangeBot: формула из 4 пунктов и 10 готовых шаблонов для новичков, дизайнеров, разработчиков и геймдева.
+- [GitHub Pages + домен .ru и HTTPS в РФ без Cloudflare](https://vibesmena.ru/guides/github-pages-ssl-rf/) ([md](https://vibesmena.ru/guides/github-pages-ssl-rf/index.md)): Практическая инструкция из реального опыта запуска vibesmena.ru: как привязать домен .ru (Reg.ru) к GitHub Pages, включить Enforce HTTPS, обойти залипание DNS-кэша и сохранить доступность из России без Cloudflare.
 - [Инструменты для вайбкодинга в 2026: сравнение 6 сервисов](https://vibesmena.ru/guides/vibe-coding-instrumenty/) ([md](https://vibesmena.ru/guides/vibe-coding-instrumenty/index.md)): Честное сравнение 6 главных инструментов для вайбкодинга в 2026 году: Cursor, Claude Code, OpenAI Codex, Windsurf, Lovable и Bolt.new — что выбрать новичку, а что для работы в паре и команде.
 - [12 идей пет-проектов с ИИ на выходные](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/) ([md](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/index.md)): 12 реальных идей пет-проектов для вайбкодинга на 1–2 дня с помощью Cursor, Claude Code, Codex или Gemini: Telegram-боты, веб-утилиты, мини-игры и как разделить роли на 2–3 человека.
 - [Парная работа с ИИ: роли, тайминг и смена управления](https://vibesmena.ru/guides/parnyj-vajbkoding/) ([md](https://vibesmena.ru/guides/parnyj-vajbkoding/index.md)): Схема разделения ролей, смены управления по таймеру и фиксации итога для совместной работы с ИИ-агентом в одной ветке.
@@ -30,18 +37,21 @@
 - [Рейдж-вайбкодинг: как остановить цикл неудачных правок](https://vibesmena.ru/guides/rage/) ([md](https://vibesmena.ru/guides/rage/index.md)): Остановите повторные правки наугад после двух неудачных попыток и переведите агента в режим диагностики. Различайте причины минимальным тестом до следующего изменения кода.
 - [Разделение проекта на двоих и троих без конфликтов](https://vibesmena.ru/guides/razdelenie-zadach/) ([md](https://vibesmena.ru/guides/razdelenie-zadach/index.md)): Правило одного владельца на файл и согласование границ до параллельной работы в отдельных ветках.
 
-## Все гайды (34 материала)
+## Все гайды (38 материала)
 
 - [Правила проекта для ИИ-агента (AGENTS.md)](https://vibesmena.ru/guides/agents-md/): Инструкция и рабочий шаблон AGENTS.md для вайбкодинга на русском: отличие от CLAUDE.md и .cursorrules, 4 обязательных блока, частые ошибки и проверка в паре.
 - [Граничные случаи подбора пар и голосования](https://vibesmena.ru/guides/algoritm-par-i-golosovaniya/): Проверка алгоритмов разбиения на пары и подсчёта голосов на идентификаторах, нечётных группах, нулевой сумме и ничьей.
 - [Где искать напарника и команду для вайбкодинга: сравнение 6 сервисов](https://vibesmena.ru/guides/alternativy-poiska-komandy/): Честное сравнение сервисов для поиска напарника и команды в пет-проекты с ИИ: Вайбсмена (@VibechangeBot), @HappyFounderBot, Random Coffee, YC Co-Founder Matching, Telegram-чаты и хакатоны.
+- [Анкета вайбкодера: 10 готовых примеров для поиска напарника](https://vibesmena.ru/guides/anketa-vajbkodera-primery/): Что написать в анкете вайбкодера, чтобы быстро получить взаимные лайки и собрать команду в @VibechangeBot: формула из 4 пунктов и 10 готовых шаблонов для новичков, дизайнеров, разработчиков и геймдева.
 - [Выбор хранения: локальный файл или база данных и сервер](https://vibesmena.ru/guides/arhitektura-hraneniya/): Определите минимальный уровень хранения данных по реальным требованиям проекта. Поймите, когда хватает локального файла, а когда нужны сервер и транзакции.
 - [Диагностика белого экрана и пропавших стилей](https://vibesmena.ru/guides/belyj-ekran-puti/): Отличайте неверный путь к файлу, ошибку выполнения скрипта и ограничения file:// через вкладки Network и Console до отправки запроса к ИИ.
 - [Даты без времени и моменты в UTC в разных часовых поясах](https://vibesmena.ru/guides/chasovye-poyasa/): Как разделить календарную дату без времени и момент UTC, чтобы отображение не сдвигалось на соседние сутки.
 - [Сохранение черновика и безопасный перенос данных в JSON](https://vibesmena.ru/guides/chernovik-perenos/): Хранение текста вне памяти вкладки, перенос через версионированный JSON и защита текущего черновика при ошибке разбора.
+- [Claude Code vs Cursor vs OpenAI Codex в 2026: что выбрать?](https://vibesmena.ru/guides/claude-code-vs-cursor-vs-codex/): Подробное сравнение большой тройки 2026 года для вайбкодинга: Claude Code, Cursor и OpenAI Codex — плюсы, минусы, работа вдвоём через AGENTS.md и нюансы использования из России.
 - [Проверка навигации без мыши и контраста текста](https://vibesmena.ru/guides/dostupnost-klaviatura/): Сквозной проход интерфейса одной клавиатурой, контроль подписей и фокуса, а также проверка пар цветов по порогам WCAG.
 - [Защита формы от двойной отправки и повторного запроса](https://vibesmena.ru/guides/dvojnaya-otpravka/): Как разделить клиентскую блокировку отправки и серверную защиту от дубликатов при повторных запросах.
 - [Проверка отправки формы и полезной нагрузки в Network](https://vibesmena.ru/guides/forma-i-zapros/): Как сверить фактическое содержимое HTTP-запроса формы в DevTools до отладки серверного кода.
+- [GitHub Pages + домен .ru и HTTPS в РФ без Cloudflare](https://vibesmena.ru/guides/github-pages-ssl-rf/): Практическая инструкция из реального опыта запуска vibesmena.ru: как привязать домен .ru (Reg.ru) к GitHub Pages, включить Enforce HTTPS, обойти залипание DNS-кэша и сохранить доступность из России без Cloudflare.
 - [Порядок ответов в живом поиске и отмена устаревших запросов](https://vibesmena.ru/guides/gonka-poiska/): Как отбрасывать устаревшие ответы при быстром вводе и очистке поля с помощью счётчика запросов и AbortController.
 - [Границы правки и проверка diff после ИИ](https://vibesmena.ru/guides/granicy-pravki/): Задайте список разрешённых файлов, запреты и критерий приёмки до запуска агента. Проверяйте diff построчно, чтобы принять только целевое изменение.
 - [12 идей пет-проектов с ИИ на выходные](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/): 12 реальных идей пет-проектов для вайбкодинга на 1–2 дня с помощью Cursor, Claude Code, Codex или Gemini: Telegram-боты, веб-утилиты, мини-игры и как разделить роли на 2–3 человека.
@@ -65,4 +75,5 @@
 - [Таймер без отставания в фоновой вкладке браузера](https://vibesmena.ru/guides/tajmer-v-fone/): Почему счётчик тиков теряет время при засыпании вкладки и как считать остаток от целевой метки окончания с защитой от отрицательных значений.
 - [Проверка прототипа на пользователе без подсказок](https://vibesmena.ru/guides/test-prototipa/): Короткий протокол наблюдения за тем, как другой человек проходит ключевые сценарии и состояния ошибок без наводящих указаний автора.
 - [Экономика токенов: стоимость принятой правки](https://vibesmena.ru/guides/tokeny/): Считайте полную стоимость задачи до принятой правки, а не объём одного запроса. Отбирайте минимальный достаточный контекст и сравнивайте подходы по итогу, откатам и времени.
+- [Вайбкодинг с нуля за 7 дней: пошаговый план для новичка](https://vibesmena.ru/guides/vajbkoding-s-nulya-plan-7-dnej/): Реалистичный 7-дневный маршрут входа в вайбкодинг с нуля без опыта программирования: от выбора идеи и первого сайта до GitHub, AGENTS.md, тестирования и первого командного проекта.
 - [Инструменты для вайбкодинга в 2026: сравнение 6 сервисов](https://vibesmena.ru/guides/vibe-coding-instrumenty/): Честное сравнение 6 главных инструментов для вайбкодинга в 2026 году: Cursor, Claude Code, OpenAI Codex, Windsurf, Lovable и Bolt.new — что выбрать новичку, а что для работы в паре и команде.

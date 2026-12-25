@@ -1,0 +1,173 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Code vs Cursor vs OpenAI Codex в 2026: что выбрать вайбкодеру — Вайбсмена</title>
+<meta name="description" content="Подробное сравнение большой тройки 2026 года для вайбкодинга: Claude Code, Cursor и OpenAI Codex — плюсы, минусы, работа вдвоём через AGENTS.md и нюансы использования из России.">
+<meta name="author" content="Вайбсмена">
+<link rel="canonical" href="https://vibesmena.ru/guides/claude-code-vs-cursor-vs-codex/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Вайбсмена">
+<meta property="og:title" content="Claude Code vs Cursor vs OpenAI Codex в 2026: что выбрать вайбкодеру">
+<meta property="og:description" content="Подробное сравнение большой тройки 2026 года для вайбкодинга: Claude Code, Cursor и OpenAI Codex — плюсы, минусы, работа вдвоём через AGENTS.md и нюансы использования из России.">
+<meta property="og:url" content="https://vibesmena.ru/guides/claude-code-vs-cursor-vs-codex/">
+<meta property="og:image" content="https://vibesmena.ru/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Claude Code vs Cursor vs OpenAI Codex в 2026: что выбрать вайбкодеру",
+  "description": "Подробное сравнение большой тройки 2026 года для вайбкодинга: Claude Code, Cursor и OpenAI Codex — плюсы, минусы, работа вдвоём через AGENTS.md и нюансы использования из России.",
+  "mainEntityOfPage": "https://vibesmena.ru/guides/claude-code-vs-cursor-vs-codex/",
+  "image": "https://vibesmena.ru/og.png",
+  "inLanguage": "ru",
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "author": { "@type": "Organization", "name": "Вайбсмена", "url": "https://vibesmena.ru/" },
+  "publisher": { "@type": "Organization", "name": "Вайбсмена", "url": "https://vibesmena.ru/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://vibesmena.ru/" },
+    { "@type": "ListItem", "position": 2, "name": "Практика вайбкодинга", "item": "https://vibesmena.ru/guides/" },
+    { "@type": "ListItem", "position": 3, "name": "Claude Code vs Cursor vs OpenAI Codex в 2026", "item": "https://vibesmena.ru/guides/claude-code-vs-cursor-vs-codex/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Что выбрать первым новичку: Cursor, Claude Code или OpenAI Codex?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Новичку проще всего стартовать в Cursor: там наглядный интерфейс редактора, визуальный diff и возможность переключать модели. Когда освоите Git и терминал — для крупных многофайловых задач и тестов подключайте Claude Code или Codex."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "В чём главное отличие Claude Code от OpenAI Codex в 2026 году?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Claude Code особенно силён в интерактивной итеративной отладке, рефакторинге, понимании архитектуры и работе с файлом CLAUDE.md/AGENTS.md прямо в терминале. OpenAI Codex отлично справляется с автономными задачами в изолированных ветках (worktree), код-ревью, тестами и чётким следованием спецификациям."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли комбинировать Cursor, Claude Code и Codex в одном проекте?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да, это стандартная практика в парах Вайбсмены: положите в корень репозитория единый AGENTS.md с командами проверки и правилами границ, а в CLAUDE.md и .cursorrules поставьте короткую ссылку на AGENTS.md."
+      }
+    }
+  ]
+}
+</script>
+<link rel="alternate" type="text/markdown" href="index.md">
+<link rel="alternate" type="application/rss+xml" title="Вайбсмена — гайды по вайбкодингу" href="https://vibesmena.ru/feed.xml">
+<link rel="stylesheet" href="../naparnik/guide.css">
+<link rel="stylesheet" href="../practice.css">
+<script src="/attribution.js" defer></script>
+<script src="/webmcp.js" defer></script>
+</head>
+<body><header><div class="cover">
+<a class="brand" href="../../"><img src="../../mark-128.webp" width="48" height="48" alt="Логотип Вайбсмены">Вайбсмена</a>
+<div class="title"><time datetime="2026-12-25">25 декабря 2026 г.</time>
+<h1>Claude Code vs Cursor vs OpenAI Codex в 2026: что выбрать?</h1></div>
+<img class="trio" src="../../trio-800.webp" width="800" height="800" alt="Иллюстрация команды вайбкодеров проекта Вайбсмена">
+</div></header>
+<main class="practice">
+<article>
+<div class="tldr">
+  <strong>Короткий ответ</strong>
+  <p><strong>Cursor</strong> — лучший старт, если нужен наглядный визуальный редактор и выбор моделей в одном окне. <strong>Claude Code</strong> — лучший выбор для глубокой архитектурной работы, отладки бэкенда и живого диалога в терминале. <strong>OpenAI Codex</strong> — сильнее всего в автономных задачах в отдельных ветках, ревью PR и строгом следовании плану. Лучшая связка для команды — единый <a href="../agents-md/"><code>AGENTS.md</code></a>, который читают все три инструмента.</p>
+</div>
+
+<h2>Чем отличаются три главных инструмента вайбкодинга?</h2>
+<p>В 2026 году выбор между Cursor, Claude Code и OpenAI Codex — это уже не спор «какая модель умнее», а выбор рабочего процесса: визуальная IDE против автономного терминального агента.</p>
+
+<div class="table-wrap">
+  <table class="compare" aria-label="Сравнение Claude Code, Cursor и OpenAI Codex в 2026 году">
+    <thead>
+      <tr>
+        <th scope="col">Критерий</th>
+        <th scope="col">Cursor</th>
+        <th scope="col">Claude Code</th>
+        <th scope="col">OpenAI Codex</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="hl">
+        <td><strong>Формат работы</strong></td>
+        <td>IDE (форк VS Code) с чатом, Composer и автодополнением</td>
+        <td>CLI-агент в терминале + расширение IDE</td>
+        <td>CLI-агент, десктоп/веб-агент и облачные задачи по GitHub</td>
+      </tr>
+      <tr>
+        <td><strong>Порог входа</strong></td>
+        <td>Низкий: всё видно визуально, удобно принимать правки по строкам</td>
+        <td>Средний: нужен базовый комфорт в терминале и Git</td>
+        <td>Средний: лучше всего раскрывается при чётком плане и тестах</td>
+      </tr>
+      <tr>
+        <td><strong>Сильные стороны</strong></td>
+        <td>Вёрстка, быстрый UI-цикл, переключение между моделями разных провайдеров</td>
+        <td>Сложный рефакторинг, отладка ботов и серверов, длинный контекст кода</td>
+        <td>Изолированные задачи в worktree, код-ревью, написание автотестов и скриптов</td>
+      </tr>
+      <tr>
+        <td><strong>Файл правил</strong></td>
+        <td><code>AGENTS.md</code>, <code>.cursor/rules/*.mdc</code>, <code>.cursorrules</code></td>
+        <td><code>CLAUDE.md</code>, <code>AGENTS.md</code>, папка <code>.claude/skills/</code></td>
+        <td><code>AGENTS.md</code>, <code>.agents/skills/</code></td>
+      </tr>
+      <tr>
+        <td><strong>Работа из РФ</strong></td>
+        <td>Требуется зарубежная карта/оплата и стабильный маршрут до API</td>
+        <td>Нужен зарубежный доступ и аккаунт Anthropic / API</td>
+        <td>Нужен зарубежный доступ и подписка ChatGPT / API OpenAI</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<h2>Как выбрать под свой сценарий?</h2>
+<h3>Вы только начинаете и делаете первый сайт или интерфейс</h3>
+<p>Берите <strong>Cursor</strong> (или начните с браузерных конструкторов из <a href="../vibe-coding-instrumenty/">общего сравнения 6 сервисов</a>). В Cursor вы сразу видите дерево файлов, подсветку diff и можете откатить любую строку кликом без страха сломать терминал.</p>
+<h3>Вы собираете Telegram-бота, парсер, API или многофайловый бэкенд</h3>
+<p>Связка <strong>Claude Code</strong> или <strong>OpenAI Codex</strong> экономит часы: агент сам запускает тесты, читает логи ошибок, сверяет схему SQLite и чинит баги по фактам, а не по скриншотам.</p>
+<h3>Вы работаете вдвоём или в мини-команде из Вайбсмены</h3>
+<p>Не тратьте время на спор о подписке — используйте наш бесплатный <a href="https://github.com/skarndb/vibesmena-starter">шаблон репозитория <code>vibesmena-starter</code></a> с готовыми <code>AGENTS.md</code>, <code>CLAUDE.md</code> и <code>.cursor/rules/</code>. Тогда один напарник спокойно правит интерфейс в Cursor, второй собирает бэкенд в Claude Code, а третий ревьюит PR через Codex.</p>
+
+<h2>Частые вопросы (FAQ)</h2>
+<div class="faq-list">
+  <details>
+    <summary>Что выбрать первым новичку: Cursor, Claude Code или OpenAI Codex?</summary>
+    <p>Новичку проще всего стартовать в Cursor: там наглядный интерфейс редактора, визуальный diff и возможность переключать модели. Когда освоите Git и терминал — для крупных многофайловых задач и тестов подключайте Claude Code или Codex.</p>
+  </details>
+  <details>
+    <summary>В чём главное отличие Claude Code от OpenAI Codex в 2026 году?</summary>
+    <p>Claude Code особенно силён в интерактивной итеративной отладке, рефакторинге, понимании архитектуры и работе с файлом CLAUDE.md/AGENTS.md прямо в терминале. OpenAI Codex отлично справляется с автономными задачами в изолированных ветках (worktree), код-ревью, тестами и чётким следованием спецификациям.</p>
+  </details>
+  <details>
+    <summary>Можно ли комбинировать Cursor, Claude Code и Codex в одном проекте?</summary>
+    <p>Да, это стандартная практика в парах Вайбсмены: положите в корень репозитория единый AGENTS.md с командами проверки и правилами границ, а в CLAUDE.md и .cursorrules поставьте короткую ссылку на AGENTS.md.</p>
+  </details>
+</div>
+</article>
+<aside><strong>Найдите напарника под ваш инструмент</strong><p>В Вайбсмене можно указать свой стек (Cursor, Claude Code, Codex, Gemini) и найти напарника или мини-команду на выходные бесплатно.</p>
+<a class="cta" href="https://t.me/VibechangeBot">Открыть @VibechangeBot в Telegram →</a></aside>
+<h2>Читайте дальше</h2>
+<a class="more" href="../vibe-coding-instrumenty/">Инструменты для вайбкодинга в 2026: сравнение 6 сервисов</a>
+<a class="more" href="../agents-md/">Правила проекта для ИИ-агента (AGENTS.md)</a>
+<a class="more" href="../vajbkoding-s-nulya-plan-7-dnej/">Вайбкодинг с нуля за 7 дней: пошаговый план для новичка</a>
+<a class="more" href="../">Все материалы</a>
+</main>
+</body></html>
