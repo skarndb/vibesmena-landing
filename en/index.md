@@ -24,7 +24,7 @@ Tap "Find a Group" and the bot proposes a balanced group of 3+ participants. Eve
 
 ## Live Community Activity (Anonymized Data)
 
-As of 2026-12-25 (live anonymized aggregates from [`/stats.json`](https://vibesmena.ru/stats.json)): **30** users started the bot, **12** public profiles published, **0** mini-teams formed (**0** members), and **3** mutual 1-on-1 pairs matched.    Project directions in active Vibesmena profiles (anonymized counts)
+As of 2026-12-25 (live anonymized aggregates from [`/stats.json`](https://vibesmena.ru/stats.json)): **30** users started the bot, **12** public profiles published, **50** profile reviews, and **3** mutual 1-on-1 pairs matched.    Project directions in active Vibesmena profiles (anonymized counts)
 
 ## Open-Source Library of 38 Practical Vibe-Coding Guides
 
