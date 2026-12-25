@@ -3,233 +3,247 @@
   <channel>
     <title>Вайбсмена — гайды по вайбкодингу</title>
     <link>https://vibesmena.ru/guides/</link>
-    <atom:link href="https://vibesmena.ru/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>Практические руководства по вайбкодингу, поиску напарника и работе с ИИ-агентами (Cursor, Claude Code, Codex, Gemini).</description>
+    <description>Практические гайды по вайбкодингу с ИИ, поиску напарника и командной работе от проекта Вайбсмена (@VibechangeBot).</description>
     <language>ru</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:35:11 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:48:43 GMT</lastBuildDate>
+    <atom:link href="https://vibesmena.ru/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Инструменты для вайбкодинга в 2026: сравнение 6 сервисов</title>
+      <link>https://vibesmena.ru/guides/vibe-coding-instrumenty/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/vibe-coding-instrumenty/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Честное сравнение 6 главных инструментов для вайбкодинга в 2026 году: Cursor, Claude Code, OpenAI Codex, Windsurf, Lovable и Bolt.new — что выбрать новичку, а что для работы в паре и команде.</description>
+    </item>
+    <item>
+      <title>12 идей пет-проектов с ИИ на выходные</title>
+      <link>https://vibesmena.ru/guides/idei-pet-proektov-s-ii/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/idei-pet-proektov-s-ii/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+      <description>12 реальных идей пет-проектов для вайбкодинга на 1–2 дня с помощью Cursor, Claude Code, Codex или Gemini: Telegram-боты, веб-утилиты, мини-игры и как разделить роли на 2–3 человека.</description>
+    </item>
     <item>
       <title>Где искать напарника и команду для вайбкодинга: сравнение 6 сервисов</title>
       <link>https://vibesmena.ru/guides/alternativy-poiska-komandy/</link>
       <guid isPermaLink="true">https://vibesmena.ru/guides/alternativy-poiska-komandy/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
       <description>Честное сравнение сервисов для поиска напарника и команды в пет-проекты с ИИ: Вайбсмена (@VibechangeBot), @HappyFounderBot, Random Coffee, YC Co-Founder Matching, Telegram-чаты и хакатоны.</description>
-    </item>
-    <item>
-      <title>Где найти напарника для вайбкодинга, если вы только начинаете</title>
-      <link>https://vibesmena.ru/guides/naparnik/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/naparnik/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Сравнение 4 способов найти напарника или команду для вайбкодинга с ИИ: бот Вайбсмена (@VibechangeBot), Telegram-чаты, хакатоны и Discord. Примеры анкет, план первого часа и FAQ.</description>
-    </item>
-    <item>
-      <title>Правила проекта для ИИ-агента (AGENTS.md)</title>
-      <link>https://vibesmena.ru/guides/agents-md/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/agents-md/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Инструкция и рабочий шаблон AGENTS.md для вайбкодинга на русском: отличие от CLAUDE.md и .cursorrules, 4 обязательных блока, частые ошибки и проверка в паре.</description>
-    </item>
-    <item>
-      <title>Отбор объёма первой версии проекта</title>
-      <link>https://vibesmena.ru/guides/mvp-vecher/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/mvp-vecher/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Как собрать рабочий MVP за вечер с помощью ИИ: таблица «ядро vs отложено», тайминг на 4 часа, промпт для отсечения лишнего и проверка в паре.</description>
-    </item>
-    <item>
-      <title>Парная работа с ИИ: роли, тайминг и смена управления</title>
-      <link>https://vibesmena.ru/guides/parnyj-vajbkoding/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/parnyj-vajbkoding/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Схема разделения ролей, смены управления по таймеру и фиксации итога для совместной работы с ИИ-агентом в одной ветке.</description>
     </item>
     <item>
       <title>Рейдж-вайбкодинг: как остановить цикл неудачных правок</title>
       <link>https://vibesmena.ru/guides/rage/</link>
       <guid isPermaLink="true">https://vibesmena.ru/guides/rage/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
       <description>Остановите повторные правки наугад после двух неудачных попыток и переведите агента в режим диагностики. Различайте причины минимальным тестом до следующего изменения кода.</description>
     </item>
     <item>
-      <title>Граничные случаи подбора пар и голосования</title>
-      <link>https://vibesmena.ru/guides/algoritm-par-i-golosovaniya/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/algoritm-par-i-golosovaniya/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Проверка алгоритмов разбиения на пары и подсчёта голосов на идентификаторах, нечётных группах, нулевой сумме и ничьей.</description>
+      <title>Парная работа с ИИ: роли, тайминг и смена управления</title>
+      <link>https://vibesmena.ru/guides/parnyj-vajbkoding/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/parnyj-vajbkoding/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Схема разделения ролей, смены управления по таймеру и фиксации итога для совместной работы с ИИ-агентом в одной ветке.</description>
     </item>
     <item>
-      <title>Выбор хранения: локальный файл или база данных и сервер</title>
-      <link>https://vibesmena.ru/guides/arhitektura-hraneniya/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/arhitektura-hraneniya/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Определите минимальный уровень хранения данных по реальным требованиям проекта. Поймите, когда хватает локального файла, а когда нужны сервер и транзакции.</description>
+      <title>Отбор объёма первой версии проекта</title>
+      <link>https://vibesmena.ru/guides/mvp-vecher/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/mvp-vecher/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Как собрать рабочий MVP за вечер с помощью ИИ: таблица «ядро vs отложено», тайминг на 4 часа, промпт для отсечения лишнего и проверка в паре.</description>
     </item>
     <item>
-      <title>Диагностика белого экрана и пропавших стилей</title>
-      <link>https://vibesmena.ru/guides/belyj-ekran-puti/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/belyj-ekran-puti/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Отличайте неверный путь к файлу, ошибку выполнения скрипта и ограничения file:// через вкладки Network и Console до отправки запроса к ИИ.</description>
-    </item>
-    <item>
-      <title>Даты без времени и моменты в UTC в разных часовых поясах</title>
-      <link>https://vibesmena.ru/guides/chasovye-poyasa/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/chasovye-poyasa/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Как разделить календарную дату без времени и момент UTC, чтобы отображение не сдвигалось на соседние сутки.</description>
-    </item>
-    <item>
-      <title>Сохранение черновика и безопасный перенос данных в JSON</title>
-      <link>https://vibesmena.ru/guides/chernovik-perenos/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/chernovik-perenos/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Хранение текста вне памяти вкладки, перенос через версионированный JSON и защита текущего черновика при ошибке разбора.</description>
-    </item>
-    <item>
-      <title>Проверка навигации без мыши и контраста текста</title>
-      <link>https://vibesmena.ru/guides/dostupnost-klaviatura/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/dostupnost-klaviatura/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Сквозной проход интерфейса одной клавиатурой, контроль подписей и фокуса, а также проверка пар цветов по порогам WCAG.</description>
-    </item>
-    <item>
-      <title>Защита формы от двойной отправки и повторного запроса</title>
-      <link>https://vibesmena.ru/guides/dvojnaya-otpravka/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/dvojnaya-otpravka/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Как разделить клиентскую блокировку отправки и серверную защиту от дубликатов при повторных запросах.</description>
-    </item>
-    <item>
-      <title>Проверка отправки формы и полезной нагрузки в Network</title>
-      <link>https://vibesmena.ru/guides/forma-i-zapros/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/forma-i-zapros/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Как сверить фактическое содержимое HTTP-запроса формы в DevTools до отладки серверного кода.</description>
-    </item>
-    <item>
-      <title>Порядок ответов в живом поиске и отмена устаревших запросов</title>
-      <link>https://vibesmena.ru/guides/gonka-poiska/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/gonka-poiska/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Как отбрасывать устаревшие ответы при быстром вводе и очистке поля с помощью счётчика запросов и AbortController.</description>
-    </item>
-    <item>
-      <title>Границы правки и проверка diff после ИИ</title>
-      <link>https://vibesmena.ru/guides/granicy-pravki/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/granicy-pravki/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Задайте список разрешённых файлов, запреты и критерий приёмки до запуска агента. Проверяйте diff построчно, чтобы принять только целевое изменение.</description>
-    </item>
-    <item>
-      <title>Контракт данных JSON до готовности сервера</title>
-      <link>https://vibesmena.ru/guides/kontrakt-json/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/kontrakt-json/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Фиксация обязательных и необязательных полей JSON, а также поведения при пустом и некорректном ответе до интеграции интерфейса с сервером.</description>
-    </item>
-    <item>
-      <title>Мастер-промпт для плана проекта с ИИ</title>
-      <link>https://vibesmena.ru/guides/master-prompt/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/master-prompt/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Зафиксируйте границы, допущения, этапы и главный риск до написания кода. Готовый шаблон запроса останавливает ИИ-агента до согласования плана.</description>
-    </item>
-    <item>
-      <title>Сокращение бага до минимального воспроизводимого примера</title>
-      <link>https://vibesmena.ru/guides/minimalnyj-primer/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/minimalnyj-primer/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Отсеките лишние экраны, стили и логи, чтобы передать ИИ или напарнику короткий воспроизводимый пример с контрольной парой тестов.</description>
-    </item>
-    <item>
-      <title>Поиск переполнения и проверка вёрстки на ширине 320 px</title>
-      <link>https://vibesmena.ru/guides/mobilnaya-verstka/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/mobilnaya-verstka/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Воспроизведение горизонтального переполнения на узком экране, поиск проблемного элемента без скрытия прокрутки и контроль размера интерактивных элементов.</description>
-    </item>
-    <item>
-      <title>Передача контекста проекта в новый чат</title>
-      <link>https://vibesmena.ru/guides/novyj-chat/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/novyj-chat/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Перенесите проверенные решения, отклонённые попытки и единственный следующий шаг короткой запиской. Чистый чат убирает накопленный шум без потери рабочего состояния.</description>
-    </item>
-    <item>
-      <title>Разделение пустого ответа 200, ошибки HTTP и обрыва сети</title>
-      <link>https://vibesmena.ru/guides/oshibki-otveta/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/oshibki-otveta/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Как разделить пустой массив, отказ HTTP и потерю соединения в клиенте, чтобы интерфейс не скрывал сбои.</description>
-    </item>
-    <item>
-      <title>Описание бага и выбор приоритета до запуска</title>
-      <link>https://vibesmena.ru/guides/otchet-ob-oshibke/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/otchet-ob-oshibke/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Сведите найденную проблему к карточке из четырёх строк и разделите находки по последствиям: блокер, следующая очередь и отложенная задача.</description>
-    </item>
-    <item>
-      <title>Рабочие точки и выборочный откат правок ИИ</title>
-      <link>https://vibesmena.ru/guides/otkat-versii/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/otkat-versii/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Фиксируйте состояние перед каждой правкой ИИ и выбирайте безопасную команду отката для файла, коммита, фрагмента или локальных данных.</description>
-    </item>
-    <item>
-      <title>Передача прототипа и минимальный README</title>
-      <link>https://vibesmena.ru/guides/peredacha-prototipa/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/peredacha-prototipa/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Короткая инструкция на пять разделов с реальными командами, картой файлов, ограничениями и способом отката для запуска проекта другим человеком.</description>
-    </item>
-    <item>
-      <title>Ручная проверка идеи до написания кода</title>
-      <link>https://vibesmena.ru/guides/proverka-idei/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/proverka-idei/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Проверьте понятность сценария и формулировок вручную до открытия редактора кода. Отделите ошибки самой идеи от ошибок будущей реализации.</description>
-    </item>
-    <item>
-      <title>Проверка тестов от ИИ намеренной поломкой</title>
-      <link>https://vibesmena.ru/guides/proverka-testa/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/proverka-testa/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Внесите контролируемую ошибку в отдельной проверочной копии, чтобы убедиться, что тесты действительно ловят сбой на границах правил.</description>
-    </item>
-    <item>
-      <title>Разбивка проекта для ИИ на проверяемые этапы</title>
-      <link>https://vibesmena.ru/guides/razbivka-zadach/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/razbivka-zadach/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Разделите реализацию на короткие этапы с одним результатом, проверкой и откатом. Ставьте проверку главного риска раньше оформления.</description>
-    </item>
-    <item>
-      <title>Разделение проекта на двоих и троих без конфликтов</title>
-      <link>https://vibesmena.ru/guides/razdelenie-zadach/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/razdelenie-zadach/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Правило одного владельца на файл и согласование границ до параллельной работы в отдельных ветках.</description>
-    </item>
-    <item>
-      <title>Таймер без отставания в фоновой вкладке браузера</title>
-      <link>https://vibesmena.ru/guides/tajmer-v-fone/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/tajmer-v-fone/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Почему счётчик тиков теряет время при засыпании вкладки и как считать остаток от целевой метки окончания с защитой от отрицательных значений.</description>
-    </item>
-    <item>
-      <title>Проверка прототипа на пользователе без подсказок</title>
-      <link>https://vibesmena.ru/guides/test-prototipa/</link>
-      <guid isPermaLink="true">https://vibesmena.ru/guides/test-prototipa/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Короткий протокол наблюдения за тем, как другой человек проходит ключевые сценарии и состояния ошибок без наводящих указаний автора.</description>
+      <title>Правила проекта для ИИ-агента (AGENTS.md)</title>
+      <link>https://vibesmena.ru/guides/agents-md/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/agents-md/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Инструкция и рабочий шаблон AGENTS.md для вайбкодинга на русском: отличие от CLAUDE.md и .cursorrules, 4 обязательных блока, частые ошибки и проверка в паре.</description>
     </item>
     <item>
       <title>Экономика токенов: стоимость принятой правки</title>
       <link>https://vibesmena.ru/guides/tokeny/</link>
       <guid isPermaLink="true">https://vibesmena.ru/guides/tokeny/</guid>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
       <description>Считайте полную стоимость задачи до принятой правки, а не объём одного запроса. Отбирайте минимальный достаточный контекст и сравнивайте подходы по итогу, откатам и времени.</description>
+    </item>
+    <item>
+      <title>Проверка прототипа на пользователе без подсказок</title>
+      <link>https://vibesmena.ru/guides/test-prototipa/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/test-prototipa/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Короткий протокол наблюдения за тем, как другой человек проходит ключевые сценарии и состояния ошибок без наводящих указаний автора.</description>
+    </item>
+    <item>
+      <title>Таймер без отставания в фоновой вкладке браузера</title>
+      <link>https://vibesmena.ru/guides/tajmer-v-fone/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/tajmer-v-fone/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Почему счётчик тиков теряет время при засыпании вкладки и как считать остаток от целевой метки окончания с защитой от отрицательных значений.</description>
+    </item>
+    <item>
+      <title>Разделение проекта на двоих и троих без конфликтов</title>
+      <link>https://vibesmena.ru/guides/razdelenie-zadach/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/razdelenie-zadach/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Правило одного владельца на файл и согласование границ до параллельной работы в отдельных ветках.</description>
+    </item>
+    <item>
+      <title>Разбивка проекта для ИИ на проверяемые этапы</title>
+      <link>https://vibesmena.ru/guides/razbivka-zadach/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/razbivka-zadach/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Разделите реализацию на короткие этапы с одним результатом, проверкой и откатом. Ставьте проверку главного риска раньше оформления.</description>
+    </item>
+    <item>
+      <title>Проверка тестов от ИИ намеренной поломкой</title>
+      <link>https://vibesmena.ru/guides/proverka-testa/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/proverka-testa/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Внесите контролируемую ошибку в отдельной проверочной копии, чтобы убедиться, что тесты действительно ловят сбой на границах правил.</description>
+    </item>
+    <item>
+      <title>Ручная проверка идеи до написания кода</title>
+      <link>https://vibesmena.ru/guides/proverka-idei/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/proverka-idei/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Проверьте понятность сценария и формулировок вручную до открытия редактора кода. Отделите ошибки самой идеи от ошибок будущей реализации.</description>
+    </item>
+    <item>
+      <title>Передача прототипа и минимальный README</title>
+      <link>https://vibesmena.ru/guides/peredacha-prototipa/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/peredacha-prototipa/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Короткая инструкция на пять разделов с реальными командами, картой файлов, ограничениями и способом отката для запуска проекта другим человеком.</description>
+    </item>
+    <item>
+      <title>Рабочие точки и выборочный откат правок ИИ</title>
+      <link>https://vibesmena.ru/guides/otkat-versii/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/otkat-versii/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Фиксируйте состояние перед каждой правкой ИИ и выбирайте безопасную команду отката для файла, коммита, фрагмента или локальных данных.</description>
+    </item>
+    <item>
+      <title>Описание бага и выбор приоритета до запуска</title>
+      <link>https://vibesmena.ru/guides/otchet-ob-oshibke/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/otchet-ob-oshibke/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Сведите найденную проблему к карточке из четырёх строк и разделите находки по последствиям: блокер, следующая очередь и отложенная задача.</description>
+    </item>
+    <item>
+      <title>Разделение пустого ответа 200, ошибки HTTP и обрыва сети</title>
+      <link>https://vibesmena.ru/guides/oshibki-otveta/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/oshibki-otveta/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Как разделить пустой массив, отказ HTTP и потерю соединения в клиенте, чтобы интерфейс не скрывал сбои.</description>
+    </item>
+    <item>
+      <title>Передача контекста проекта в новый чат</title>
+      <link>https://vibesmena.ru/guides/novyj-chat/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/novyj-chat/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Перенесите проверенные решения, отклонённые попытки и единственный следующий шаг короткой запиской. Чистый чат убирает накопленный шум без потери рабочего состояния.</description>
+    </item>
+    <item>
+      <title>Поиск переполнения и проверка вёрстки на ширине 320 px</title>
+      <link>https://vibesmena.ru/guides/mobilnaya-verstka/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/mobilnaya-verstka/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Воспроизведение горизонтального переполнения на узком экране, поиск проблемного элемента без скрытия прокрутки и контроль размера интерактивных элементов.</description>
+    </item>
+    <item>
+      <title>Сокращение бага до минимального воспроизводимого примера</title>
+      <link>https://vibesmena.ru/guides/minimalnyj-primer/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/minimalnyj-primer/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Отсеките лишние экраны, стили и логи, чтобы передать ИИ или напарнику короткий воспроизводимый пример с контрольной парой тестов.</description>
+    </item>
+    <item>
+      <title>Мастер-промпт для плана проекта с ИИ</title>
+      <link>https://vibesmena.ru/guides/master-prompt/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/master-prompt/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Зафиксируйте границы, допущения, этапы и главный риск до написания кода. Готовый шаблон запроса останавливает ИИ-агента до согласования плана.</description>
+    </item>
+    <item>
+      <title>Контракт данных JSON до готовности сервера</title>
+      <link>https://vibesmena.ru/guides/kontrakt-json/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/kontrakt-json/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Фиксация обязательных и необязательных полей JSON, а также поведения при пустом и некорректном ответе до интеграции интерфейса с сервером.</description>
+    </item>
+    <item>
+      <title>Границы правки и проверка diff после ИИ</title>
+      <link>https://vibesmena.ru/guides/granicy-pravki/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/granicy-pravki/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Задайте список разрешённых файлов, запреты и критерий приёмки до запуска агента. Проверяйте diff построчно, чтобы принять только целевое изменение.</description>
+    </item>
+    <item>
+      <title>Порядок ответов в живом поиске и отмена устаревших запросов</title>
+      <link>https://vibesmena.ru/guides/gonka-poiska/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/gonka-poiska/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Как отбрасывать устаревшие ответы при быстром вводе и очистке поля с помощью счётчика запросов и AbortController.</description>
+    </item>
+    <item>
+      <title>Проверка отправки формы и полезной нагрузки в Network</title>
+      <link>https://vibesmena.ru/guides/forma-i-zapros/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/forma-i-zapros/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Как сверить фактическое содержимое HTTP-запроса формы в DevTools до отладки серверного кода.</description>
+    </item>
+    <item>
+      <title>Защита формы от двойной отправки и повторного запроса</title>
+      <link>https://vibesmena.ru/guides/dvojnaya-otpravka/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/dvojnaya-otpravka/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Как разделить клиентскую блокировку отправки и серверную защиту от дубликатов при повторных запросах.</description>
+    </item>
+    <item>
+      <title>Проверка навигации без мыши и контраста текста</title>
+      <link>https://vibesmena.ru/guides/dostupnost-klaviatura/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/dostupnost-klaviatura/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Сквозной проход интерфейса одной клавиатурой, контроль подписей и фокуса, а также проверка пар цветов по порогам WCAG.</description>
+    </item>
+    <item>
+      <title>Сохранение черновика и безопасный перенос данных в JSON</title>
+      <link>https://vibesmena.ru/guides/chernovik-perenos/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/chernovik-perenos/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Хранение текста вне памяти вкладки, перенос через версионированный JSON и защита текущего черновика при ошибке разбора.</description>
+    </item>
+    <item>
+      <title>Даты без времени и моменты в UTC в разных часовых поясах</title>
+      <link>https://vibesmena.ru/guides/chasovye-poyasa/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/chasovye-poyasa/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Как разделить календарную дату без времени и момент UTC, чтобы отображение не сдвигалось на соседние сутки.</description>
+    </item>
+    <item>
+      <title>Диагностика белого экрана и пропавших стилей</title>
+      <link>https://vibesmena.ru/guides/belyj-ekran-puti/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/belyj-ekran-puti/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Отличайте неверный путь к файлу, ошибку выполнения скрипта и ограничения file:// через вкладки Network и Console до отправки запроса к ИИ.</description>
+    </item>
+    <item>
+      <title>Выбор хранения: локальный файл или база данных и сервер</title>
+      <link>https://vibesmena.ru/guides/arhitektura-hraneniya/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/arhitektura-hraneniya/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Определите минимальный уровень хранения данных по реальным требованиям проекта. Поймите, когда хватает локального файла, а когда нужны сервер и транзакции.</description>
+    </item>
+    <item>
+      <title>Граничные случаи подбора пар и голосования</title>
+      <link>https://vibesmena.ru/guides/algoritm-par-i-golosovaniya/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/algoritm-par-i-golosovaniya/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Проверка алгоритмов разбиения на пары и подсчёта голосов на идентификаторах, нечётных группах, нулевой сумме и ничьей.</description>
+    </item>
+    <item>
+      <title>Где найти напарника для вайбкодинга, если вы только начинаете</title>
+      <link>https://vibesmena.ru/guides/naparnik/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/naparnik/</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Сравнение 4 способов найти напарника или команду для вайбкодинга с ИИ: бот Вайбсмена (@VibechangeBot), Telegram-чаты, хакатоны и Discord. Примеры анкет, план первого часа и FAQ.</description>
     </item>
   </channel>
 </rss>
