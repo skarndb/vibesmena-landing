@@ -1,0 +1,37 @@
+{
+  "project": "Вайбсмена (@VibechangeBot)",
+  "url": "https://vibesmena.ru/",
+  "updated_at": "2026-12-25T08:39:08Z",
+  "updated_date": "2026-12-25",
+  "metrics": {
+    "started_total": 31,
+    "published_profiles": 13,
+    "active_visible_profiles": 11,
+    "shifts_formed": 3,
+    "shift_members": 9,
+    "mutual_pairs": 3,
+    "choices_total": 50
+  },
+  "top_topics": [
+    {
+      "topic": "ИИ-агенты и автоматизация",
+      "count": 6
+    },
+    {
+      "topic": "Новые идеи и совместные эксперименты",
+      "count": 4
+    },
+    {
+      "topic": "Игры и инди-проекты",
+      "count": 3
+    },
+    {
+      "topic": "Telegram-боты и утилиты",
+      "count": 2
+    },
+    {
+      "topic": "Веб-приложения и сервисы",
+      "count": 1
+    }
+  ]
+}

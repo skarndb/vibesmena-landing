@@ -38,9 +38,14 @@ tbody tr:nth-child(2){background:var(--lime)}
 .tldr{background:#f3ecff;border:2px solid var(--purple);border-radius:16px;padding:1em 1.2em;margin:0 0 1.6em}
 .tldr strong{display:block;color:var(--purple);font-size:.92em;letter-spacing:.02em;text-transform:uppercase;margin-bottom:.35em}
 .tldr p{margin:0;font-size:.96em;line-height:1.5}
-.table-wrap{overflow-x:auto;margin:1.6em 0}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.6em 0}
 .table-wrap table{margin:0}
-table.compare td,table.compare th{white-space:normal;vertical-align:top}
+table.compare{min-width:600px;font-size:.82em;line-height:1.4;overflow-wrap:break-word;word-break:normal}
+table.compare td,table.compare th{white-space:normal;vertical-align:top;padding:.68em .55em;overflow-wrap:break-word;word-break:normal}
+table.compare td:first-child,table.compare th:first-child{min-width:145px}
+@media(min-width:960px){
+ .practice .table-wrap{width:min(880px,calc(100vw - 48px));margin-left:50%;transform:translateX(-50%)}
+}
 table.compare tbody tr:nth-child(2){background:transparent}
 table.compare tbody tr.hl{background:var(--lime)}
 table.compare tbody tr.hl td{font-weight:600}
