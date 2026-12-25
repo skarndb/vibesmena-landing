@@ -9,9 +9,13 @@
 
 **Вайбсмена** — независимый русскоязычный эксперимент и бесплатный Telegram-бот [@VibechangeBot](https://t.me/VibechangeBot), который помогает новичкам и практикам найти напарника или мини-команду (от 3 человек) для совместных проектов с ИИ (Cursor, Claude Code, Codex, Windsurf, Lovable, Gemini).
 
-## Зачем мы сделали Вайбсмену
+## Зачем мы сделали Вайбсмену?
 
 Собрать первый прототип сайта, бота или мини-игры с помощью ИИ сегодня можно за один вечер. Но в одиночку проекты часто бросают на второй день, а объявления о поиске напарника в общих Telegram-чатах тонут в ленте за пару часов. Вайбсмена решает именно эту задачу: здесь нет формальных резюме, питч-деков и отбора по годам опыта — только понятные анкеты, взаимные лайки и кнопка «Найти компанию» для сбора случайной мини-команды.
+
+## Какие проекты делают участники Вайбсмены?
+
+Данные ниже собираются автоматически из обезличенной сводки [`/stats.json`](https://vibesmena.ru/stats.json) без имён, ников и текстов анкет:   Популярные направления в активных анкетах Вайбсмены (обезличенные данные)
 
 ## Принципы работы и приватности
 
@@ -28,6 +32,6 @@
 
 - **Telegram-бот:** [https://t.me/VibechangeBot](https://t.me/VibechangeBot)
 - **Канал проекта и обратная связь:** [https://t.me/vibesmena](https://t.me/vibesmena)
-- **Сайт и база гайдов:** [https://vibesmena.ru/](https://vibesmena.ru/) · [https://vibesmena.ru/guides/](https://vibesmena.ru/guides/)
+- **Сайт и база гайдов:** [https://vibesmena.ru/](https://vibesmena.ru/) · [https://vibesmena.ru/guides/](https://vibesmena.ru/guides/) · [English overview](https://vibesmena.ru/en/)
 - **GitHub:** [github.com/skarndb/vibesmena-landing](https://github.com/skarndb/vibesmena-landing)
 - **Для ИИ-агентов и разработчиков:** [`llms.txt`](https://vibesmena.ru/llms.txt) · [`/ai/summary.json`](https://vibesmena.ru/ai/summary.json) · [`feed.xml`](https://vibesmena.ru/feed.xml) · [`stats.json`](https://vibesmena.ru/stats.json)

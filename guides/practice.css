@@ -24,3 +24,6 @@
 .guide-search-status{font-size:.84em;font-weight:650;color:var(--purple);min-height:1.2em}
 .practice a.more[hidden],.practice h2[hidden]{display:none}
 .byline{font-size:.84em;color:#211525aa;margin:-.4em 0 1.4em}
+.geo-chart{margin:1.5em 0;padding:0}
+.geo-chart figcaption{font-size:.85em;font-weight:700;color:var(--purple);margin-bottom:.5em}
+.geo-chart svg{display:block;width:100%;height:auto}

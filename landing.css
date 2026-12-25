@@ -54,7 +54,7 @@ p:last-child{margin:0}
 .live-stats-grid dt{font-size:.72em;line-height:1.25;color:var(--ink);font-weight:600}
 .live-stats-topics{font-size:.82em;line-height:1.4;color:#211525cc;margin:0}
 #how{background:var(--lime)}
-#how b{display:block;font-size:1.4em;letter-spacing:-.05em}
+#how h3{margin:1em 0 .25em;padding-top:1em;border-top:1px solid;font-size:1.4em;font-weight:800;letter-spacing:-.05em;line-height:1.15;max-width:55ch}
 #how p+p{border-top:1px solid;padding-top:1em}
 
 /* Вопросы */
