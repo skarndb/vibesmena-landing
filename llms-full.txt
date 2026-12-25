@@ -7,9 +7,11 @@
 ## Основное и машиночитаемые источники
 
 - [Главная страница vibesmena.ru](https://vibesmena.ru/) ([Markdown](https://vibesmena.ru/index.md))
+- [О проекте Вайбсмена](https://vibesmena.ru/about/) ([Markdown](https://vibesmena.ru/about/index.md)): кто делает проект, принципы приватности, открытая статистика и контакты.
 - [Telegram-бот @VibechangeBot](https://t.me/VibechangeBot): создание анкеты, взаимные лайки и подбор случайной компании от 3 человек.
 - [Telegram-канал @vibesmena](https://t.me/vibesmena): новости эксперимента и сообщества.
 - [Живая обезличенная статистика (stats.json)](https://vibesmena.ru/stats.json): актуальные цифры активности и направлений проектов.
+- [AI Discovery JSON](/ai/summary.json): [summary.json](https://vibesmena.ru/ai/summary.json) · [faq.json](https://vibesmena.ru/ai/faq.json) · [service.json](https://vibesmena.ru/ai/service.json) · [ai.txt](https://vibesmena.ru/.well-known/ai.txt)
 - [RSS-лента гайдов (feed.xml)](https://vibesmena.ru/feed.xml): все 34 материала по практике вайбкодинга.
 - [Полный текст всех материалов (llms-full.txt)](https://vibesmena.ru/llms-full.txt): весь контент сайта и 34 гайдов в одном файле Markdown.
 - [GitHub vibesmena-landing](https://github.com/skarndb/vibesmena-landing): исходники сайта и библиотеки гайдов.
@@ -156,7 +158,7 @@
 
 Для публикации анкеты и знакомств нужна подписка на [канал Вайбсмены](https://t.me/vibesmena). Там мы публикуем новости эксперимента.
 
-Вайбсмена · vibechange — lifechange
+Автор и редакция: [команда Вайбсмены](https://vibesmena.ru/about/) · обновлено 25 декабря 2026 · vibechange — lifechange
 
 ---
 

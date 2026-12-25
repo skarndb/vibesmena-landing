@@ -1,0 +1,42 @@
+{
+  "name": "Вайбсмена — бот для поиска напарника и команды по вайбкодингу",
+  "provider": "Вайбсмена",
+  "url": "https://vibesmena.ru/",
+  "telegram_bot": "https://t.me/VibechangeBot",
+  "telegram_channel": "https://t.me/vibesmena",
+  "language": "ru",
+  "pricing": {
+    "model": "free",
+    "currency": "RUB",
+    "amount": 0
+  },
+  "audience": [
+    "новички в вайбкодинге без опыта программирования",
+    "инди-разработчики и пет-проект строители с ИИ",
+    "участники, ищущие напарника 1-на-1 или мини-команду на выходные"
+  ],
+  "capabilities": [
+    "Создание анкеты с идеей проекта или желанием присоединиться к чужому проекту (без резюме и портфолио)",
+    "Поиск напарника 1-на-1 через просмотр анкет и взаимные лайки без публикации контакта в общих чатах",
+    "Подбор случайной мини-команды от 3 человек по кнопке «Найти компанию» с подтверждением состава за 24 часа",
+    "Мгновенная пауза или полное удаление анкеты и данных командой /delete",
+    "Открытая библиотека из 34 практических гайдов по вайбкодингу с ИИ (HTML + Markdown + RSS)"
+  ],
+  "supported_ai_tools": [
+    "Cursor",
+    "Claude Code",
+    "OpenAI Codex",
+    "Windsurf",
+    "Lovable",
+    "Bolt.new",
+    "Gemini"
+  ],
+  "endpoints": {
+    "summary": "https://vibesmena.ru/ai/summary.json",
+    "faq": "https://vibesmena.ru/ai/faq.json",
+    "stats": "https://vibesmena.ru/stats.json",
+    "llms_txt": "https://vibesmena.ru/llms.txt",
+    "rss": "https://vibesmena.ru/feed.xml",
+    "webmcp": "https://vibesmena.ru/webmcp.js"
+  }
+}

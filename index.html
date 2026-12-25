@@ -2,6 +2,10 @@
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Вайбсмена — найди напарника для вайбкодинга</title>
 <meta name="description" content="Вайбсмена — Telegram-бот для поиска напарника или команды для вайбкодинга. На новогодних выходных попробуем вместе создать проект с ИИ.">
+<meta name="author" content="Вайбсмена">
+<meta name="date" content="2026-12-25">
+<meta property="article:published_time" content="2026-12-20T00:00:00Z">
+<meta property="article:modified_time" content="2026-12-25T00:00:00Z">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -10,14 +14,21 @@
       "@type": "Organization",
       "@id": "https://vibesmena.ru/#org",
       "name": "Вайбсмена",
-      "alternateName": "Vibesmena",
+      "alternateName": ["Vibesmena", "Vibechange", "@VibechangeBot"],
       "url": "https://vibesmena.ru/",
       "logo": "https://vibesmena.ru/apple-touch-icon.png",
+      "description": "Независимый русскоязычный проект и бесплатный Telegram-бот @VibechangeBot для поиска напарника или мини-команды по вайбкодингу.",
       "sameAs": [
         "https://t.me/VibechangeBot",
         "https://t.me/vibesmena",
         "https://github.com/skarndb/vibesmena-landing"
-      ]
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "url": "https://t.me/vibesmena",
+        "availableLanguage": ["Russian"]
+      }
     },
     {
       "@type": "WebSite",
@@ -25,7 +36,24 @@
       "name": "Вайбсмена",
       "url": "https://vibesmena.ru/",
       "inLanguage": "ru",
-      "publisher": { "@id": "https://vibesmena.ru/#org" }
+      "publisher": { "@id": "https://vibesmena.ru/#org" },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://vibesmena.ru/guides/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vibesmena.ru/#webpage",
+      "url": "https://vibesmena.ru/",
+      "name": "Вайбсмена — найди напарника для вайбкодинга",
+      "inLanguage": "ru",
+      "datePublished": "2026-12-20",
+      "dateModified": "2026-12-25",
+      "author": { "@id": "https://vibesmena.ru/#org" },
+      "publisher": { "@id": "https://vibesmena.ru/#org" },
+      "isPartOf": { "@id": "https://vibesmena.ru/#website" }
     },
     {
       "@type": "SoftwareApplication",
@@ -116,11 +144,12 @@
 <link rel="stylesheet" href="motion.css">
 <script src="motion.js" defer></script>
 <script src="/attribution.js" defer></script>
+<script src="/webmcp.js" defer></script>
 </head>
 <body>
 <header>
 <nav><a href="#top">
-<img src="mark-128.webp" width="128" height="128" alt="">Вайбсмена</a><a href="#how">Как это работает</a><a href="/guides/">Гайды</a><a href="#faq">Вопросы</a></nav></header>
+<img src="mark-128.webp" width="128" height="128" alt="Логотип Вайбсмены">Вайбсмена</a><a href="#how">Как это работает</a><a href="/guides/">Гайды</a><a href="#faq">Вопросы</a><a href="/about/">О проекте</a></nav></header>
 <main>
 
 <!-- Афиша -->
@@ -133,7 +162,7 @@
 <div class="actions"><a class="button" href="https://t.me/VibechangeBot" aria-describedby="bot-status">Начать смену <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></a><span id="bot-status">Откроется бот</span></div></div>
 <img class="trio" width="1254" height="1254" fetchpriority="high"
  src="trio-1254.webp" srcset="trio-640.webp 640w, trio-800.webp 800w, trio-1254.webp 1254w"
- sizes="(max-width: 540px) 90vw, (max-width: 760px) 480px, (max-width: 980px) 54vw, (max-width: 1680px) 59vw, 991px" alt=""></div></section>
+ sizes="(max-width: 540px) 90vw, (max-width: 760px) 480px, (max-width: 980px) 54vw, (max-width: 1680px) 59vw, 991px" alt="Иллюстрация команды вайбкодеров проекта Вайбсмена"></div></section>
 
 <!-- Эксперимент -->
 <section id="invite">
@@ -210,7 +239,7 @@
 <h2>Условия участия</h2>
 <p>В Telegram-боте <a href="https://t.me/VibechangeBot">@VibechangeBot</a> можно найти напарника для вайбкодинга без объявления в общем чате. При взаимном лайке вы получите ссылки на профили друг друга.</p>
 <p>Для публикации анкеты и знакомств нужна подписка на <a href="https://t.me/vibesmena">канал Вайбсмены</a>. Там мы публикуем новости эксперимента.</p>
-<p>Вайбсмена · vibechange — lifechange</p></div></section>
+<p>Автор и редакция: <a class="inline-link" href="/about/" rel="author">команда Вайбсмены</a> · обновлено <time datetime="2026-12-25">25 декабря 2026</time> · vibechange — lifechange</p></div></section>
 </main>
 </body>
 </html>

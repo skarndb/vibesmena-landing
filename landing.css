@@ -85,6 +85,8 @@ details[open]{padding-bottom:1.2em}
 #start{background:var(--ink);color:var(--paper)}
 #start h2{color:var(--lime)}
 #start p:last-child{border-top:1px solid #fff6;padding-top:22px;font-size:16px}
+#start a.inline-link{display:inline;min-height:auto;padding:0;border-radius:0;background:transparent;color:var(--lime);font-size:inherit;font-weight:700;letter-spacing:normal;text-decoration:underline;text-underline-offset:.18em}
+#start a.inline-link:hover{background:transparent;color:var(--pink)}
 
 /* Адаптация */
 @media(max-width:980px){
@@ -94,7 +96,7 @@ details[open]{padding-bottom:1.2em}
 }
 @media(max-width:760px){
  nav{padding-block:12px;font-size:15px}
- nav a[href="#how"]{display:none}
+ nav a[href="#how"],nav a[href="/about/"]{display:none}
  #top>div{max-width:540px;padding-block:24px 0}
  .copy{width:100%}
  .tape{font-size:clamp(13px,4.12vw,21px)}

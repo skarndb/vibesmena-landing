@@ -36,7 +36,7 @@ td{border-bottom:1px solid #21152544}
 td:nth-child(-n+2){white-space:nowrap}
 tbody tr:nth-child(2){background:var(--lime)}
 .tldr{background:#f3ecff;border:2px solid var(--purple);border-radius:16px;padding:1em 1.2em;margin:0 0 1.6em}
-.tldr strong{display:block;color:var(--purple);font-size:.92em;letter-spacing:.02em;text-transform:uppercase;margin-bottom:.35em}
+.tldr>strong{display:block;color:var(--purple);font-size:.92em;letter-spacing:.02em;text-transform:uppercase;margin-bottom:.35em}
 .tldr p{margin:0;font-size:.96em;line-height:1.5}
 .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.6em 0}
 .table-wrap table{margin:0}

@@ -17,3 +17,10 @@
 .practice .cta:hover,.practice .cta:focus-visible{background:var(--pink);color:var(--ink)}
 .practice aside .cta{margin:0}
 .practice aside .cta:focus-visible{outline-color:var(--paper)}
+.guide-search{margin:1.2em 0 1.6em;display:grid;gap:.4em}
+.guide-search label{font-size:.86em;font-weight:750;color:var(--purple)}
+.guide-search input{width:100%;font:inherit;padding:.65em .9em;border:2px solid var(--ink);border-radius:12px;background:white;color:var(--ink)}
+.guide-search input:focus-visible{outline:3px solid var(--purple);outline-offset:2px}
+.guide-search-status{font-size:.84em;font-weight:650;color:var(--purple);min-height:1.2em}
+.practice a.more[hidden],.practice h2[hidden]{display:none}
+.byline{font-size:.84em;color:#211525aa;margin:-.4em 0 1.4em}

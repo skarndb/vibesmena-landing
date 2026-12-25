@@ -3,6 +3,8 @@
 
 <title>Практика вайбкодинга — Вайбсмена</title>
 <meta name="description" content="Как найти напарника, поставить задачу для ИИ и проверить результат вместе.">
+<meta name="author" content="Вайбсмена">
+<meta name="date" content="2026-12-25">
 <link rel="canonical" href="https://vibesmena.ru/guides/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Практика вайбкодинга">
@@ -13,18 +15,24 @@
 <link rel="stylesheet" href="naparnik/guide.css">
 <link rel="stylesheet" href="practice.css">
 <script src="/attribution.js" defer></script>
+<script src="/webmcp.js" defer></script>
 
 <link rel="alternate" type="text/markdown" href="index.md">
 <link rel="alternate" type="application/rss+xml" title="Вайбсмена — гайды по вайбкодингу" href="https://vibesmena.ru/feed.xml">
 </head>
 <body><header><div class="cover">
-<a class="brand" href="../"><img src="../mark-128.webp" width="48" height="48" alt="">Вайбсмена</a>
+<a class="brand" href="../"><img src="../mark-128.webp" width="48" height="48" alt="Логотип Вайбсмены">Вайбсмена</a>
 <div class="title">
 <h1>Практика вайбкодинга</h1></div>
-<img class="trio" src="../trio-800.webp" width="800" height="800" alt="">
+<img class="trio" src="../trio-800.webp" width="800" height="800" alt="Иллюстрация команды вайбкодеров проекта Вайбсмена">
 </div></header>
 <main class="practice">
-<p>Как найти напарника, поставить задачу для ИИ и проверить результат вместе.</p>
+<p>Как найти напарника, поставить задачу для ИИ и проверить результат вместе. 34 практических гайда от редакции <a href="../about/">Вайбсмены</a>.</p>
+<form class="guide-search" role="search" action="./" method="get" aria-label="Поиск по гайдам Вайбсмены">
+  <label for="guide-q">Поиск по 34 гайдам</label>
+  <input id="guide-q" name="q" type="search" placeholder="Например: AGENTS.md, Cursor, напарник, MVP, ошибки..." autocomplete="off">
+  <span class="guide-search-status" id="guide-q-status" aria-live="polite"></span>
+</form>
 
 <a class="more" href="naparnik/">Где найти напарника для вайбкодинга, если вы только начинаете</a>
 <a class="more" href="alternativy-poiska-komandy/">Где искать напарника и команду для вайбкодинга: сравнение 6 сервисов</a>
@@ -68,4 +76,31 @@
 <a class="more" href="algoritm-par-i-golosovaniya/">Граничные случаи подбора пар и голосования</a>
 
 </main>
+<script>
+(function(){
+  var inp=document.getElementById("guide-q"),st=document.getElementById("guide-q-status");
+  if(!inp)return;
+  var links=[].slice.call(document.querySelectorAll("main a.more"));
+  var heads=[].slice.call(document.querySelectorAll("main h2"));
+  var descBySlug={};
+  function apply(val){
+    var q=(val||"").trim().toLowerCase(),shown=0;
+    links.forEach(function(a){
+      var slug=(a.getAttribute("href")||"").replace(/\/$/,"");
+      var hay=(a.textContent+" "+slug+" "+(descBySlug[slug]||"")).toLowerCase();
+      var hit=!q||hay.indexOf(q)!==-1;
+      a.hidden=!hit;if(hit)shown++;
+    });
+    heads.forEach(function(h){h.hidden=!!q;});
+    st.textContent=q?("Найдено гайдов: "+shown):"";
+  }
+  fetch("/ai/summary.json").then(function(r){return r.ok?r.json():null;}).then(function(d){
+    if(d&&Array.isArray(d.guides)){d.guides.forEach(function(g){descBySlug[g.slug]=g.description||"";});}
+    if(inp.value)apply(inp.value);
+  }).catch(function(){});
+  inp.addEventListener("input",function(){apply(inp.value);});
+  var params=new URLSearchParams(location.search),init=params.get("q");
+  if(init){inp.value=init;apply(init);}
+})();
+</script>
 </body></html>

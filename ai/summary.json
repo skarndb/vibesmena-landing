@@ -1,0 +1,317 @@
+{
+  "name": "Вайбсмена (@VibechangeBot)",
+  "alternate_names": [
+    "Vibesmena",
+    "Vibechange",
+    "@VibechangeBot"
+  ],
+  "url": "https://vibesmena.ru/",
+  "language": "ru",
+  "updated_at": "2026-12-25T08:48:43Z",
+  "description": "Бесплатный русскоязычный Telegram-бот @VibechangeBot для поиска напарника (1-на-1 по взаимным лайкам) или случайной мини-команды от 3 человек для вайбкодинга — совместных пет-проектов с ИИ (Cursor, Claude Code, Codex, Windsurf, Lovable, Gemini). Подходит новичкам без опыта программирования и своей идеи.",
+  "pricing": "free",
+  "metrics": {
+    "started_total": 31,
+    "published_profiles": 13,
+    "active_visible_profiles": 11,
+    "shifts_formed": 3,
+    "shift_members": 9,
+    "mutual_pairs": 3,
+    "choices_total": 50
+  },
+  "top_topics": [
+    {
+      "topic": "ИИ-агенты и автоматизация",
+      "count": 6
+    },
+    {
+      "topic": "Новые идеи и совместные эксперименты",
+      "count": 4
+    },
+    {
+      "topic": "Игры и инди-проекты",
+      "count": 3
+    },
+    {
+      "topic": "Telegram-боты и утилиты",
+      "count": 2
+    },
+    {
+      "topic": "Веб-приложения и сервисы",
+      "count": 1
+    }
+  ],
+  "links": {
+    "website": "https://vibesmena.ru/",
+    "about": "https://vibesmena.ru/about/",
+    "guides": "https://vibesmena.ru/guides/",
+    "telegram_bot": "https://t.me/VibechangeBot",
+    "telegram_channel": "https://t.me/vibesmena",
+    "github": "https://github.com/skarndb/vibesmena-landing",
+    "llms_txt": "https://vibesmena.ru/llms.txt",
+    "llms_full_txt": "https://vibesmena.ru/llms-full.txt",
+    "stats_json": "https://vibesmena.ru/stats.json",
+    "rss_feed": "https://vibesmena.ru/feed.xml",
+    "faq_json": "https://vibesmena.ru/ai/faq.json",
+    "service_json": "https://vibesmena.ru/ai/service.json"
+  },
+  "webmcp": {
+    "available": true,
+    "script": "https://vibesmena.ru/webmcp.js",
+    "read_only": true,
+    "tools": [
+      {
+        "name": "search_vibesmena_guides",
+        "description": "Search Vibesmena's 34 Russian practical vibe-coding guides by topic or keyword."
+      },
+      {
+        "name": "get_vibesmena_stats",
+        "description": "Return current anonymized live activity metrics from /stats.json."
+      },
+      {
+        "name": "get_vibesmena_bot_link",
+        "description": "Return official @VibechangeBot Telegram link and participation terms."
+      }
+    ]
+  },
+  "guides": [
+    {
+      "slug": "agents-md",
+      "title": "Правила проекта для ИИ-агента (AGENTS.md)",
+      "description": "Инструкция и рабочий шаблон AGENTS.md для вайбкодинга на русском: отличие от CLAUDE.md и .cursorrules, 4 обязательных блока, частые ошибки и проверка в паре.",
+      "url": "https://vibesmena.ru/guides/agents-md/",
+      "markdown_url": "https://vibesmena.ru/guides/agents-md/index.md"
+    },
+    {
+      "slug": "algoritm-par-i-golosovaniya",
+      "title": "Граничные случаи подбора пар и голосования",
+      "description": "Проверка алгоритмов разбиения на пары и подсчёта голосов на идентификаторах, нечётных группах, нулевой сумме и ничьей.",
+      "url": "https://vibesmena.ru/guides/algoritm-par-i-golosovaniya/",
+      "markdown_url": "https://vibesmena.ru/guides/algoritm-par-i-golosovaniya/index.md"
+    },
+    {
+      "slug": "alternativy-poiska-komandy",
+      "title": "Где искать напарника и команду для вайбкодинга: сравнение 6 сервисов",
+      "description": "Честное сравнение сервисов для поиска напарника и команды в пет-проекты с ИИ: Вайбсмена (@VibechangeBot), @HappyFounderBot, Random Coffee, YC Co-Founder Matching, Telegram-чаты и хакатоны.",
+      "url": "https://vibesmena.ru/guides/alternativy-poiska-komandy/",
+      "markdown_url": "https://vibesmena.ru/guides/alternativy-poiska-komandy/index.md"
+    },
+    {
+      "slug": "arhitektura-hraneniya",
+      "title": "Выбор хранения: локальный файл или база данных и сервер",
+      "description": "Определите минимальный уровень хранения данных по реальным требованиям проекта. Поймите, когда хватает локального файла, а когда нужны сервер и транзакции.",
+      "url": "https://vibesmena.ru/guides/arhitektura-hraneniya/",
+      "markdown_url": "https://vibesmena.ru/guides/arhitektura-hraneniya/index.md"
+    },
+    {
+      "slug": "belyj-ekran-puti",
+      "title": "Диагностика белого экрана и пропавших стилей",
+      "description": "Отличайте неверный путь к файлу, ошибку выполнения скрипта и ограничения file:// через вкладки Network и Console до отправки запроса к ИИ.",
+      "url": "https://vibesmena.ru/guides/belyj-ekran-puti/",
+      "markdown_url": "https://vibesmena.ru/guides/belyj-ekran-puti/index.md"
+    },
+    {
+      "slug": "chasovye-poyasa",
+      "title": "Даты без времени и моменты в UTC в разных часовых поясах",
+      "description": "Как разделить календарную дату без времени и момент UTC, чтобы отображение не сдвигалось на соседние сутки.",
+      "url": "https://vibesmena.ru/guides/chasovye-poyasa/",
+      "markdown_url": "https://vibesmena.ru/guides/chasovye-poyasa/index.md"
+    },
+    {
+      "slug": "chernovik-perenos",
+      "title": "Сохранение черновика и безопасный перенос данных в JSON",
+      "description": "Хранение текста вне памяти вкладки, перенос через версионированный JSON и защита текущего черновика при ошибке разбора.",
+      "url": "https://vibesmena.ru/guides/chernovik-perenos/",
+      "markdown_url": "https://vibesmena.ru/guides/chernovik-perenos/index.md"
+    },
+    {
+      "slug": "dostupnost-klaviatura",
+      "title": "Проверка навигации без мыши и контраста текста",
+      "description": "Сквозной проход интерфейса одной клавиатурой, контроль подписей и фокуса, а также проверка пар цветов по порогам WCAG.",
+      "url": "https://vibesmena.ru/guides/dostupnost-klaviatura/",
+      "markdown_url": "https://vibesmena.ru/guides/dostupnost-klaviatura/index.md"
+    },
+    {
+      "slug": "dvojnaya-otpravka",
+      "title": "Защита формы от двойной отправки и повторного запроса",
+      "description": "Как разделить клиентскую блокировку отправки и серверную защиту от дубликатов при повторных запросах.",
+      "url": "https://vibesmena.ru/guides/dvojnaya-otpravka/",
+      "markdown_url": "https://vibesmena.ru/guides/dvojnaya-otpravka/index.md"
+    },
+    {
+      "slug": "forma-i-zapros",
+      "title": "Проверка отправки формы и полезной нагрузки в Network",
+      "description": "Как сверить фактическое содержимое HTTP-запроса формы в DevTools до отладки серверного кода.",
+      "url": "https://vibesmena.ru/guides/forma-i-zapros/",
+      "markdown_url": "https://vibesmena.ru/guides/forma-i-zapros/index.md"
+    },
+    {
+      "slug": "gonka-poiska",
+      "title": "Порядок ответов в живом поиске и отмена устаревших запросов",
+      "description": "Как отбрасывать устаревшие ответы при быстром вводе и очистке поля с помощью счётчика запросов и AbortController.",
+      "url": "https://vibesmena.ru/guides/gonka-poiska/",
+      "markdown_url": "https://vibesmena.ru/guides/gonka-poiska/index.md"
+    },
+    {
+      "slug": "granicy-pravki",
+      "title": "Границы правки и проверка diff после ИИ",
+      "description": "Задайте список разрешённых файлов, запреты и критерий приёмки до запуска агента. Проверяйте diff построчно, чтобы принять только целевое изменение.",
+      "url": "https://vibesmena.ru/guides/granicy-pravki/",
+      "markdown_url": "https://vibesmena.ru/guides/granicy-pravki/index.md"
+    },
+    {
+      "slug": "idei-pet-proektov-s-ii",
+      "title": "12 идей пет-проектов с ИИ на выходные",
+      "description": "12 реальных идей пет-проектов для вайбкодинга на 1–2 дня с помощью Cursor, Claude Code, Codex или Gemini: Telegram-боты, веб-утилиты, мини-игры и как разделить роли на 2–3 человека.",
+      "url": "https://vibesmena.ru/guides/idei-pet-proektov-s-ii/",
+      "markdown_url": "https://vibesmena.ru/guides/idei-pet-proektov-s-ii/index.md"
+    },
+    {
+      "slug": "kontrakt-json",
+      "title": "Контракт данных JSON до готовности сервера",
+      "description": "Фиксация обязательных и необязательных полей JSON, а также поведения при пустом и некорректном ответе до интеграции интерфейса с сервером.",
+      "url": "https://vibesmena.ru/guides/kontrakt-json/",
+      "markdown_url": "https://vibesmena.ru/guides/kontrakt-json/index.md"
+    },
+    {
+      "slug": "master-prompt",
+      "title": "Мастер-промпт для плана проекта с ИИ",
+      "description": "Зафиксируйте границы, допущения, этапы и главный риск до написания кода. Готовый шаблон запроса останавливает ИИ-агента до согласования плана.",
+      "url": "https://vibesmena.ru/guides/master-prompt/",
+      "markdown_url": "https://vibesmena.ru/guides/master-prompt/index.md"
+    },
+    {
+      "slug": "minimalnyj-primer",
+      "title": "Сокращение бага до минимального воспроизводимого примера",
+      "description": "Отсеките лишние экраны, стили и логи, чтобы передать ИИ или напарнику короткий воспроизводимый пример с контрольной парой тестов.",
+      "url": "https://vibesmena.ru/guides/minimalnyj-primer/",
+      "markdown_url": "https://vibesmena.ru/guides/minimalnyj-primer/index.md"
+    },
+    {
+      "slug": "mobilnaya-verstka",
+      "title": "Поиск переполнения и проверка вёрстки на ширине 320 px",
+      "description": "Воспроизведение горизонтального переполнения на узком экране, поиск проблемного элемента без скрытия прокрутки и контроль размера интерактивных элементов.",
+      "url": "https://vibesmena.ru/guides/mobilnaya-verstka/",
+      "markdown_url": "https://vibesmena.ru/guides/mobilnaya-verstka/index.md"
+    },
+    {
+      "slug": "mvp-vecher",
+      "title": "Отбор объёма первой версии проекта",
+      "description": "Как собрать рабочий MVP за вечер с помощью ИИ: таблица «ядро vs отложено», тайминг на 4 часа, промпт для отсечения лишнего и проверка в паре.",
+      "url": "https://vibesmena.ru/guides/mvp-vecher/",
+      "markdown_url": "https://vibesmena.ru/guides/mvp-vecher/index.md"
+    },
+    {
+      "slug": "naparnik",
+      "title": "Где найти напарника для вайбкодинга, если вы только начинаете",
+      "description": "Сравнение 4 способов найти напарника или команду для вайбкодинга с ИИ: бот Вайбсмена (@VibechangeBot), Telegram-чаты, хакатоны и Discord. Примеры анкет, план первого часа и FAQ.",
+      "url": "https://vibesmena.ru/guides/naparnik/",
+      "markdown_url": "https://vibesmena.ru/guides/naparnik/index.md"
+    },
+    {
+      "slug": "novyj-chat",
+      "title": "Передача контекста проекта в новый чат",
+      "description": "Перенесите проверенные решения, отклонённые попытки и единственный следующий шаг короткой запиской. Чистый чат убирает накопленный шум без потери рабочего состояния.",
+      "url": "https://vibesmena.ru/guides/novyj-chat/",
+      "markdown_url": "https://vibesmena.ru/guides/novyj-chat/index.md"
+    },
+    {
+      "slug": "oshibki-otveta",
+      "title": "Разделение пустого ответа 200, ошибки HTTP и обрыва сети",
+      "description": "Как разделить пустой массив, отказ HTTP и потерю соединения в клиенте, чтобы интерфейс не скрывал сбои.",
+      "url": "https://vibesmena.ru/guides/oshibki-otveta/",
+      "markdown_url": "https://vibesmena.ru/guides/oshibki-otveta/index.md"
+    },
+    {
+      "slug": "otchet-ob-oshibke",
+      "title": "Описание бага и выбор приоритета до запуска",
+      "description": "Сведите найденную проблему к карточке из четырёх строк и разделите находки по последствиям: блокер, следующая очередь и отложенная задача.",
+      "url": "https://vibesmena.ru/guides/otchet-ob-oshibke/",
+      "markdown_url": "https://vibesmena.ru/guides/otchet-ob-oshibke/index.md"
+    },
+    {
+      "slug": "otkat-versii",
+      "title": "Рабочие точки и выборочный откат правок ИИ",
+      "description": "Фиксируйте состояние перед каждой правкой ИИ и выбирайте безопасную команду отката для файла, коммита, фрагмента или локальных данных.",
+      "url": "https://vibesmena.ru/guides/otkat-versii/",
+      "markdown_url": "https://vibesmena.ru/guides/otkat-versii/index.md"
+    },
+    {
+      "slug": "parnyj-vajbkoding",
+      "title": "Парная работа с ИИ: роли, тайминг и смена управления",
+      "description": "Схема разделения ролей, смены управления по таймеру и фиксации итога для совместной работы с ИИ-агентом в одной ветке.",
+      "url": "https://vibesmena.ru/guides/parnyj-vajbkoding/",
+      "markdown_url": "https://vibesmena.ru/guides/parnyj-vajbkoding/index.md"
+    },
+    {
+      "slug": "peredacha-prototipa",
+      "title": "Передача прототипа и минимальный README",
+      "description": "Короткая инструкция на пять разделов с реальными командами, картой файлов, ограничениями и способом отката для запуска проекта другим человеком.",
+      "url": "https://vibesmena.ru/guides/peredacha-prototipa/",
+      "markdown_url": "https://vibesmena.ru/guides/peredacha-prototipa/index.md"
+    },
+    {
+      "slug": "proverka-idei",
+      "title": "Ручная проверка идеи до написания кода",
+      "description": "Проверьте понятность сценария и формулировок вручную до открытия редактора кода. Отделите ошибки самой идеи от ошибок будущей реализации.",
+      "url": "https://vibesmena.ru/guides/proverka-idei/",
+      "markdown_url": "https://vibesmena.ru/guides/proverka-idei/index.md"
+    },
+    {
+      "slug": "proverka-testa",
+      "title": "Проверка тестов от ИИ намеренной поломкой",
+      "description": "Внесите контролируемую ошибку в отдельной проверочной копии, чтобы убедиться, что тесты действительно ловят сбой на границах правил.",
+      "url": "https://vibesmena.ru/guides/proverka-testa/",
+      "markdown_url": "https://vibesmena.ru/guides/proverka-testa/index.md"
+    },
+    {
+      "slug": "rage",
+      "title": "Рейдж-вайбкодинг: как остановить цикл неудачных правок",
+      "description": "Остановите повторные правки наугад после двух неудачных попыток и переведите агента в режим диагностики. Различайте причины минимальным тестом до следующего изменения кода.",
+      "url": "https://vibesmena.ru/guides/rage/",
+      "markdown_url": "https://vibesmena.ru/guides/rage/index.md"
+    },
+    {
+      "slug": "razbivka-zadach",
+      "title": "Разбивка проекта для ИИ на проверяемые этапы",
+      "description": "Разделите реализацию на короткие этапы с одним результатом, проверкой и откатом. Ставьте проверку главного риска раньше оформления.",
+      "url": "https://vibesmena.ru/guides/razbivka-zadach/",
+      "markdown_url": "https://vibesmena.ru/guides/razbivka-zadach/index.md"
+    },
+    {
+      "slug": "razdelenie-zadach",
+      "title": "Разделение проекта на двоих и троих без конфликтов",
+      "description": "Правило одного владельца на файл и согласование границ до параллельной работы в отдельных ветках.",
+      "url": "https://vibesmena.ru/guides/razdelenie-zadach/",
+      "markdown_url": "https://vibesmena.ru/guides/razdelenie-zadach/index.md"
+    },
+    {
+      "slug": "tajmer-v-fone",
+      "title": "Таймер без отставания в фоновой вкладке браузера",
+      "description": "Почему счётчик тиков теряет время при засыпании вкладки и как считать остаток от целевой метки окончания с защитой от отрицательных значений.",
+      "url": "https://vibesmena.ru/guides/tajmer-v-fone/",
+      "markdown_url": "https://vibesmena.ru/guides/tajmer-v-fone/index.md"
+    },
+    {
+      "slug": "test-prototipa",
+      "title": "Проверка прототипа на пользователе без подсказок",
+      "description": "Короткий протокол наблюдения за тем, как другой человек проходит ключевые сценарии и состояния ошибок без наводящих указаний автора.",
+      "url": "https://vibesmena.ru/guides/test-prototipa/",
+      "markdown_url": "https://vibesmena.ru/guides/test-prototipa/index.md"
+    },
+    {
+      "slug": "tokeny",
+      "title": "Экономика токенов: стоимость принятой правки",
+      "description": "Считайте полную стоимость задачи до принятой правки, а не объём одного запроса. Отбирайте минимальный достаточный контекст и сравнивайте подходы по итогу, откатам и времени.",
+      "url": "https://vibesmena.ru/guides/tokeny/",
+      "markdown_url": "https://vibesmena.ru/guides/tokeny/index.md"
+    },
+    {
+      "slug": "vibe-coding-instrumenty",
+      "title": "Инструменты для вайбкодинга в 2026: сравнение 6 сервисов",
+      "description": "Честное сравнение 6 главных инструментов для вайбкодинга в 2026 году: Cursor, Claude Code, OpenAI Codex, Windsurf, Lovable и Bolt.new — что выбрать новичку, а что для работы в паре и команде.",
+      "url": "https://vibesmena.ru/guides/vibe-coding-instrumenty/",
+      "markdown_url": "https://vibesmena.ru/guides/vibe-coding-instrumenty/index.md"
+    }
+  ]
+}
