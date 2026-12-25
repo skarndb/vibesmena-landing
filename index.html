@@ -3,7 +3,102 @@
 <title>Вайбсмена — найди напарника для вайбкодинга</title>
 <meta name="description" content="Вайбсмена — Telegram-бот для поиска напарника или команды для вайбкодинга. На новогодних выходных попробуем вместе создать проект с ИИ.">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"Вайбсмена","url":"https://vibesmena.ru/"}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vibesmena.ru/#org",
+      "name": "Вайбсмена",
+      "alternateName": "Vibesmena",
+      "url": "https://vibesmena.ru/",
+      "logo": "https://vibesmena.ru/apple-touch-icon.png",
+      "sameAs": [
+        "https://t.me/VibechangeBot",
+        "https://t.me/vibesmena",
+        "https://github.com/skarndb/vibesmena-landing"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vibesmena.ru/#website",
+      "name": "Вайбсмена",
+      "url": "https://vibesmena.ru/",
+      "inLanguage": "ru",
+      "publisher": { "@id": "https://vibesmena.ru/#org" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://vibesmena.ru/#bot",
+      "name": "Вайбсмена (@VibechangeBot)",
+      "applicationCategory": "SocialNetworkingApplication",
+      "operatingSystem": "Telegram",
+      "inLanguage": "ru",
+      "url": "https://t.me/VibechangeBot",
+      "description": "Бесплатный Telegram-бот для поиска напарника или мини-команды от трёх человек для вайбкодинга и совместной разработки проектов с ИИ (Cursor, Claude Code, Codex, Gemini). Подходит новичкам и без своей идеи.",
+      "publisher": { "@id": "https://vibesmena.ru/#org" },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://vibesmena.ru/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Как найти команду, если у меня нет своей идеи?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Напиши в анкете, что хочешь присоединиться к чужому проекту. Посмотри, кто ищет напарника, или выбери «Найти компанию» и придумай проект вместе с группой."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Я только начинаю. Что написать о себе?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Расскажи, что тебе интересно освоить с помощью ИИ. Если хочешь разобраться с нуля вместе с другим новичком, так и напиши. В чужих анкетах обрати внимание на то, что человек хочет сделать за первую встречу. Так проще понять, совпадают ли ваши планы."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно найти напарника без поста в общем чате?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Участники знакомятся через анкеты в боте. Публиковать объявление в общем чате или оставлять там свой ник не нужно."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что, если мне не подойдёт компания?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нажми «Не ждать» до общего подтверждения, даже если уже согласился. Можно продолжать листать анкеты и получать другие приглашения."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Кто получит ссылку на мой профиль?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Бот покажет ссылку на твой профиль после взаимного лайка или согласия всей компании. Номер телефона он не запрашивает. Без публичного ника доступ к профилю зависит от настроек Telegram."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как взять паузу или удалить анкету?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "«Деактивировать анкету» скроет её из подбора и входящих лайков. Ты выйдешь из очереди и неподтверждённых приглашений. Знакомства сохранятся. Для удаления нажми «Удалить анкету» или отправь боту /delete. Из активной базы удалятся анкета, черновик, согласие, знакомства и связанные события. Блокировки и открытые жалобы на тебя сохраняются до решения модератора. В отправленных сообщениях и резервных копиях могут остаться прежние данные."
+          }
+        }
+      ]
+    }
+  ]
+}
 </script>
 <link rel="canonical" href="https://vibesmena.ru/">
 <meta name="theme-color" content="#4900ca">
@@ -18,11 +113,12 @@
 <link rel="stylesheet" href="landing.css">
 <link rel="stylesheet" href="motion.css">
 <script src="motion.js" defer></script>
+<script src="/attribution.js" defer></script>
 </head>
 <body>
 <header>
 <nav><a href="#top">
-<img src="mark-128.webp" width="128" height="128" alt="">Вайбсмена</a><a href="#how">Как это работает</a><a href="#faq">Вопросы</a></nav></header>
+<img src="mark-128.webp" width="128" height="128" alt="">Вайбсмена</a><a href="#how">Как это работает</a><a href="/guides/">Гайды</a><a href="#faq">Вопросы</a></nav></header>
 <main>
 
 <!-- Афиша -->
@@ -76,6 +172,21 @@
 <details name="faq"><summary>Как взять паузу или удалить анкету?</summary>
 <p>«Деактивировать анкету» скроет её из подбора и входящих лайков. Ты выйдешь из очереди и неподтверждённых приглашений. Знакомства сохранятся.</p>
 <p>Для удаления нажми «Удалить анкету» или отправь боту /delete. Из активной базы удалятся анкета, черновик, согласие, знакомства и связанные события. Блокировки и открытые жалобы на тебя сохраняются до решения модератора. В отправленных сообщениях и резервных копиях могут остаться прежние данные.</p></details></div></section>
+
+<!-- Гайды -->
+<section id="guides">
+<div>
+<h2>Гайды по вайбкодингу</h2>
+<p>Собрали 31 практический гайд: от поиска напарника и файла <code>AGENTS.md</code> до отбора первой версии проекта и совместной работы с ИИ-агентами.</p>
+<ul class="guide-list">
+<li><a href="/guides/naparnik/">Где найти напарника для вайбкодинга, если вы только начинаете</a></li>
+<li><a href="/guides/parnyj-vajbkoding/">Парная работа с ИИ: роли, тайминг и смена управления</a></li>
+<li><a href="/guides/agents-md/">Правила проекта для ИИ-агента (AGENTS.md)</a></li>
+<li><a href="/guides/mvp-vecher/">Отбор объёма первой версии проекта</a></li>
+<li><a href="/guides/rage/">Рейдж-вайбкодинг: как остановить цикл неудачных правок</a></li>
+<li><a href="/guides/razdelenie-zadach/">Разделение проекта на двоих и троих без конфликтов</a></li>
+</ul>
+<div class="guides-action"><a class="button" href="/guides/">Все гайды (31) <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg></a></div></div></section>
 
 <!-- Условия участия -->
 <section id="start">

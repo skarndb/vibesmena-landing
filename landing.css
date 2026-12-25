@@ -58,6 +58,21 @@ summary:after{content:"+";font-size:1.5em;color:var(--violet)}
 details[open] summary:after{content:"−"}
 details[open]{padding-bottom:1.2em}
 
+/* Гайды */
+#guides{background:#f3ecff;border-top:1px solid #2115251f}
+#guides h2{color:var(--violet)}
+#guides code{font:600 .92em/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;background:#21152512;padding:.08em .3em;border-radius:6px}
+#guides .guide-list{list-style:none;margin:0 0 1.6em;padding:0;max-width:55ch}
+#guides .guide-list li{border-top:1px solid #21152533}
+#guides .guide-list li:last-child{border-bottom:1px solid #21152533}
+#guides .guide-list a{display:flex;align-items:baseline;justify-content:space-between;gap:1em;width:100%;min-height:44px;padding:.78em 0;border-radius:0;background:transparent;color:var(--ink);font-size:clamp(17px,1.4vw,22px);font-weight:700;letter-spacing:-.025em;line-height:1.25;text-align:left;text-decoration:none}
+#guides .guide-list a:after{content:"→";color:var(--violet);flex-shrink:0;font-weight:800}
+#guides .guide-list a:hover{background:transparent;color:var(--violet);text-decoration:none}
+#guides .guide-list a:active{background:transparent;color:var(--ink)}
+#guides .guide-list a:focus-visible{outline-color:var(--violet)}
+#guides .guides-action{margin-top:.4em}
+#guides .guides-action a:focus-visible{outline-color:var(--violet)}
+
 /* Статус */
 #start{background:var(--ink);color:var(--paper)}
 #start h2{color:var(--lime)}
@@ -94,8 +109,8 @@ details[open]{padding-bottom:1.2em}
 /* Резервируем место, пока загружается иллюстрация */
 .trio{height:auto}
 @media print{
- body,header,#top,#how,#start,#start h2,h2{background:white;color:black}
- nav a:not(:first-child),.trio,.actions{display:none}
+ body,header,#top,#how,#guides,#start,#start h2,h2{background:white;color:black}
+ nav a:not(:first-child),.trio,.actions,.guides-action{display:none}
  .copy{width:100%}
  h1 svg{display:none}
  h1 .mobile{display:block;font:800 30pt/1 Golos,Arial,sans-serif}
