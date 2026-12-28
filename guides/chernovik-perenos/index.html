@@ -1,0 +1,149 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Сохранение черновика и безопасный перенос данных в JSON — Вайбсмена</title>
+<meta name="description" content="Хранение текста вне памяти вкладки, перенос через версионированный JSON и защита текущего черновика при ошибке разбора.">
+<meta name="author" content="Вайбсмена">
+<link rel="canonical" href="https://vibesmena.ru/guides/chernovik-perenos/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Сохранение черновика и безопасный перенос данных в JSON">
+<meta property="og:description" content="Хранение текста вне памяти вкладки, перенос через версионированный JSON и защита текущего черновика при ошибке разбора.">
+<meta property="og:url" content="https://vibesmena.ru/guides/chernovik-perenos/"><meta property="og:image" content="https://vibesmena.ru/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Сохранение черновика и безопасный перенос данных в JSON",
+  "description": "Хранение текста вне памяти вкладки, перенос через версионированный JSON и защита текущего черновика при ошибке разбора.",
+  "mainEntityOfPage": "https://vibesmena.ru/guides/chernovik-perenos/",
+  "image": "https://vibesmena.ru/og.png",
+  "inLanguage": "ru",
+  "author": {
+    "@type": "Organization",
+    "name": "Вайбсмена",
+    "url": "https://vibesmena.ru/"
+  },
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Вайбсмена",
+    "url": "https://vibesmena.ru/"
+  }
+}
+</script>
+<link rel="stylesheet" href="../naparnik/guide.css">
+<link rel="stylesheet" href="../practice.css">
+<script src="/attribution.js" defer></script>
+<script src="/webmcp.js" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://vibesmena.ru/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Практика вайбкодинга",
+      "item": "https://vibesmena.ru/guides/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Сохранение черновика и безопасный перенос данных в JSON",
+      "item": "https://vibesmena.ru/guides/chernovik-perenos/"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Зачем добавлять поле version в экспортируемый JSON-файл?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Когда формат черновика или настроек изменится в новой версии сайта, поле version позволит аккуратно мигрировать старый файл или показать понятное сообщение о несовместимой схеме вместо тихого сбоя."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Что должно происходить при импорте битого JSON-файла?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Текущий черновик остаётся нетронутым, рядом с полем ввода выводится конкретная причина ошибки и выставляется aria-invalid='true'. Никогда не очищайте рабочее состояние до полного прохождения валидации."
+      }
+    }
+  ]
+}
+</script>
+
+<link rel="alternate" type="text/markdown" href="index.md">
+<link rel="alternate" type="application/rss+xml" title="Вайбсмена — гайды по вайбкодингу" href="https://vibesmena.ru/feed.xml">
+</head>
+<body><header><div class="cover">
+<a class="brand" href="../../"><img src="../../mark-128.webp" width="48" height="48" alt="Логотип Вайбсмены">Вайбсмена</a>
+<div class="title"><time datetime="2026-12-20">20 декабря 2026 г.</time>
+<h1>Сохранение черновика и безопасный перенос данных в JSON</h1></div>
+<img class="trio" src="../../trio-800.webp" width="800" height="800" alt="Иллюстрация команды вайбкодеров проекта Вайбсмена">
+</div></header>
+<main class="practice">
+<article>
+<div class="tldr">
+  <strong>Короткий ответ</strong>
+  <p>Чтобы текст пользователя не пропадал при перезагрузке, автосохраняйте черновик в localStorage под фиксированным ключом, а для переноса между устройствами используйте версионированный JSON и атомарный импорт: сначала JSON.parse в try/catch и проверка схемы, и только потом замена данных.</p>
+</div>
+<h2>Принцип</h2>
+<p>Данные только в памяти вкладки исчезают при перезагрузке. Для локального автосохранения нужен localStorage, а для переноса между устройствами — JSON с явной версией схемы. Импорт работает атомарно: сначала разбор и проверка структуры, затем замена рабочего значения.</p>
+<h2>Шаги</h2>
+<ol><li>Сохраняйте промежуточный текст в localStorage под фиксированным ключом и восстанавливайте его при инициализации экрана.</li><li>Формируйте экспортный объект с полем version и строковым полем данных, чтобы не терять переносы строк и кириллицу.</li><li>Выполняйте JSON.parse внутри try/catch и не меняйте состояние интерфейса до завершения всех проверок.</li><li>Проверяйте, что результат — обычный объект (не null и не массив) с поддерживаемой версией и нужными типами полей.</li><li>При любой ошибке показывайте причину рядом с полем ввода, выставляйте aria-invalid=&quot;true&quot; и оставляйте прежний черновик нетронутым.</li></ol>
+<h2>Правило</h2>
+<p>Ограничьте контракт импорта минимальной схемой и отделяйте проверку данных от записи в состояние.</p>
+<pre><code>function parseDraft(raw) {
+  const data = JSON.parse(raw)
+  if (!data || typeof data !== 'object' || Array.isArray(data)) {
+    throw new Error('Ожидается JSON-объект')
+  }
+  if (data.version !== 1 || typeof data.text !== 'string') {
+    throw new Error('Неверная версия или тип поля text')
+  }
+  return data.text
+}</code></pre>
+<h2>Проверка и роль напарника</h2>
+<p>Вы экспортируете текст с кириллицей, кавычками и переносами строк, плюс три битых варианта: обрезанную строку, массив или число вместо строки и неизвестную версию. Напарник импортирует все четыре входа и проверяет: корректный файл восстанавливает текст без искажений, а каждый невалидный отклоняется без потери прежнего черновика.</p>
+<h2>Границы</h2>
+<p>Локальное хранение и ручной обмен JSON защищают от случайной перезагрузки и битого импорта, но не заменяют серверное хранилище.</p>
+<blockquote><p>Механизм не решает конфликты при одновременном редактировании в двух вкладках и не мигрирует устаревшие версии формата без отдельного преобразователя. Не сохраняйте в localStorage и пересылаемых файлах пароли, токены, ключи и личные контакты.</p></blockquote>
+<h2>Частые вопросы (FAQ)</h2>
+<div class="faq-list">
+  <details>
+    <summary>Зачем добавлять поле version в экспортируемый JSON-файл?</summary>
+    <p>Когда формат черновика или настроек изменится в новой версии сайта, поле version позволит аккуратно мигрировать старый файл или показать понятное сообщение о несовместимой схеме вместо тихого сбоя.</p>
+  </details>
+  <details>
+    <summary>Что должно происходить при импорте битого JSON-файла?</summary>
+    <p>Текущий черновик остаётся нетронутым, рядом с полем ввода выводится конкретная причина ошибки и выставляется aria-invalid=&#x27;true&#x27;. Никогда не очищайте рабочее состояние до полного прохождения валидации.</p>
+  </details>
+</div>
+</article>
+<aside><strong>Попробуйте вдвоём</strong><p>В Вайбсмене можно найти напарника для вайбкодинга. Для публикации анкеты и знакомств нужна подписка на канал проекта.</p>
+<a class="cta" href="https://t.me/VibechangeBot">Найти напарника в Telegram →</a></aside>
+<h2>Читайте дальше</h2>
+<a class="more" href="../arhitektura-hraneniya/">Выбор хранения: локальный файл или база данных и сервер</a>
+<a class="more" href="../chasovye-poyasa/">Даты без времени и моменты в UTC в разных часовых поясах</a>
+<a class="more" href="../oshibki-otveta/">Разделение пустого ответа 200, ошибки HTTP и обрыва сети</a>
+<a class="more" href="../">Все материалы</a>
+</main>
+</body></html>

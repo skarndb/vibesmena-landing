@@ -1,0 +1,29 @@
+/* Содержание доступно и без анимации. */
+@media (prefers-reduced-motion:no-preference){
+ .tape{animation:tape-in .42s ease-out}
+ .question,.actions{animation:appear .38s ease-out}
+ .trio{
+  animation:float-in 3.8s ease-in-out;
+  translate:var(--dx,0px) var(--dy,0px);
+  transition:translate .32s ease-out;
+ }
+ section a{transition:background-color .16s, transform .16s}
+ .button svg{transition:transform .2s ease-out}
+ .button:hover svg,.button:focus-visible svg{transform:translate(12%,-12%)}
+ section a:active{transform:scale(.97)}
+ details[open] p{animation:appear .2s ease-out}
+}
+@keyframes tape-in{
+ from{transform:translateY(-8px) rotate(-8deg)}
+ to{transform:rotate(-5deg)}
+}
+@keyframes appear{
+ from{opacity:.55;transform:translateY(6px)}
+ to{opacity:1;transform:none}
+}
+@keyframes float-in{
+ 0%{transform:translateY(12px)}
+ 40%{transform:translateY(-6px)}
+ 75%{transform:translateY(3px)}
+ 100%{transform:none}
+}

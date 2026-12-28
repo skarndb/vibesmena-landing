@@ -1,0 +1,106 @@
+name: GEO & Structured Data Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  geo-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate GEO files, JSON-LD, feeds, mirrors, alt & internal links
+        run: |
+          python3 - <<'PY'
+          import glob, json, os, re, xml.etree.ElementTree as ET
+
+          # 1. Core GEO files must exist and be non-empty
+          for req in (
+              ".nojekyll",
+              "robots.txt",
+              "llms.txt",
+              "llms-full.txt",
+              "sitemap.xml",
+              "feed.xml",
+              "stats.json",
+              ".well-known/ai.txt",
+              "ai/summary.json",
+              "ai/faq.json",
+              "ai/service.json",
+              "attribution.js",
+              "webmcp.js",
+          ):
+              assert os.path.exists(req), f"Missing required file: {req}"
+              if req != ".nojekyll":
+                  assert os.path.getsize(req) > 0, f"Empty file: {req}"
+
+          # 2. Validate JSON files
+          for jf in ("stats.json", "ai/summary.json", "ai/faq.json", "ai/service.json"):
+              data = json.load(open(jf, encoding="utf-8"))
+              assert isinstance(data, dict), f"{jf} must be JSON object"
+          summary = json.load(open("ai/summary.json", encoding="utf-8"))
+          assert len(summary.get("name", "")) >= 3 and len(summary.get("description", "")) >= 20
+          faq = json.load(open("ai/faq.json", encoding="utf-8"))
+          assert len(faq.get("faqs", [])) >= 6
+          svc = json.load(open("ai/service.json", encoding="utf-8"))
+          assert len(svc.get("capabilities", [])) >= 3
+
+          # 3. Validate XML feeds & sitemap
+          sm = ET.parse("sitemap.xml").getroot()
+          ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          sm_urls = [el.text.strip() for el in sm.findall(".//s:loc", ns)]
+          assert len(sm_urls) >= 35, f"Too few sitemap URLs: {len(sm_urls)}"
+          for u in sm_urls:
+              rel = u.replace("https://vibesmena.ru/", "")
+              target = os.path.join(rel, "index.html") if (rel == "" or rel.endswith("/")) else rel
+              assert os.path.exists(target), f"Sitemap URL missing file: {u} -> {target}"
+
+          feed = ET.parse("feed.xml").getroot()
+          assert len(feed.findall(".//item")) >= 30, "RSS feed has too few items"
+
+          # 4. Validate all HTML pages
+          htmls = ["index.html", "about/index.html", "en/index.html", "guides/index.html"] + sorted(glob.glob("guides/*/index.html"))
+          ld_total = 0
+          for h in htmls:
+              s = open(h, encoding="utf-8").read()
+              assert '<link rel="canonical"' in s, f"Missing canonical in {h}"
+              assert '<meta name="author"' in s, f"Missing author meta in {h}"
+              assert 'type="text/markdown"' in s, f"Missing markdown alternate in {h}"
+              assert 'type="application/rss+xml"' in s, f"Missing RSS alternate in {h}"
+              assert 'alt=""' not in s, f"Empty alt attribute in {h}"
+              md_path = h[:-5] + ".md"
+              assert os.path.exists(md_path) and os.path.getsize(md_path) > 50, f"Missing .md mirror: {md_path}"
+
+              blocks = list(re.finditer(r'<script type="application/ld\+json">(.*?)</script>', s, re.S))
+              assert len(blocks) >= 1, f"No JSON-LD in {h}"
+              for m in blocks:
+                  json.loads(m.group(1))
+                  ld_total += 1
+
+              # Verify internal relative hrefs resolve on disk
+              base_dir = os.path.dirname(h)
+              for hm in re.finditer(r'href="([^"]+)"', s):
+                  href = hm.group(1)
+                  if href.startswith(("http://", "https://", "mailto:", "#", "javascript:")):
+                      continue
+                  clean = href.split("?")[0].split("#")[0]
+                  if not clean:
+                      continue
+                  if clean.startswith("/"):
+                      cand = clean.lstrip("/")
+                  else:
+                      cand = os.path.normpath(os.path.join(base_dir, clean))
+                  if cand in ("", "."):
+                      cand = "index.html"
+                  elif os.path.isdir(cand):
+                      cand = os.path.join(cand, "index.html")
+                  assert os.path.exists(cand), f"Broken internal link in {h}: {href} -> {cand}"
+
+          print(f"GEO CI OK: {len(htmls)} HTML pages, {len(sm_urls)} sitemap URLs, {ld_total} valid JSON-LD blocks.")
+          PY

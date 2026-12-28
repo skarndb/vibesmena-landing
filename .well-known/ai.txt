@@ -1,0 +1,25 @@
+# AI Discovery Manifest for Вайбсмена (https://vibesmena.ru/)
+# Standard: /.well-known/ai.txt
+
+Site: https://vibesmena.ru/
+Name: Вайбсмена (@VibechangeBot)
+Language: ru
+Policy: allow-ai-indexing, allow-ai-citation, allow-ai-summarization
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+# Machine-readable endpoints
+LLMs-Index: https://vibesmena.ru/llms.txt
+LLMs-Full: https://vibesmena.ru/llms-full.txt
+AI-Summary: https://vibesmena.ru/ai/summary.json
+AI-FAQ: https://vibesmena.ru/ai/faq.json
+AI-Service: https://vibesmena.ru/ai/service.json
+Live-Stats: https://vibesmena.ru/stats.json
+RSS-Feed: https://vibesmena.ru/feed.xml
+Sitemap: https://vibesmena.ru/sitemap.xml
+WebMCP-Script: https://vibesmena.ru/webmcp.js
+
+# Official channels
+Telegram-Bot: https://t.me/VibechangeBot
+Telegram-Channel: https://t.me/vibesmena
+Repository: https://github.com/skarndb/vibesmena-landing
+About: https://vibesmena.ru/about/
