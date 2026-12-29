@@ -128,3 +128,7 @@ details[open]{padding-bottom:1.2em}
  section:not(#top)>div{display:block;padding-block:12pt}
  h2{font-size:24pt;margin-bottom:12pt}
 }
+#how a.example{display:inline;padding:0;background:none;color:inherit;font:inherit;font-weight:700;letter-spacing:inherit;text-decoration:underline;text-underline-offset:.18em}
+#how a.example:hover{color:var(--violet)}
+#how a.example:focus-visible{outline-color:var(--ink)}
+#start a.invite-home{font-size:1em}

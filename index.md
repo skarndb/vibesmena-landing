@@ -12,7 +12,7 @@
 # Смена
 начинается.
 
-Что, если познакомить 100 человек, которые хотят вайбкодить вместе? [Начать смену](https://t.me/VibechangeBot)Откроется бот
+Что, если познакомить 100 человек, которые хотят вайбкодить вместе? [Начать смену](https://t.me/VibechangeBot?start=md_home). Бесплатно в Telegram.
 
 ## С кем начать?
 
@@ -34,13 +34,15 @@
 
 Создай анкету в боте. Укажи имя или псевдоним и напиши, что хочешь попробовать и кого ищешь. Фото по желанию. Перед публикацией ты увидишь свою анкету.
 
+Не знаешь, что написать? Выбери [короткий пример анкеты](https://vibesmena.ru/guides/anketa-vajbkodera-primery/) или [идею для проекта вдвоём](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/).
+
 ### Хочу найти напарника
 
 Листай анкеты и ставь лайки тем, с кем хочется поработать. При взаимном лайке вы сразу получите ссылки на профили друг друга.
 
 ### Хочу в команду
 
-Нажми «Найти компанию». Бот предложит случайную группу от трёх человек. У каждого есть сутки на ответ. Контакты откроются, когда все подтвердят состав.
+Нажми «Найти компанию». Бот предложит случайную группу из 3–5 человек. У каждого есть сутки на ответ. Контакты откроются, когда все подтвердят состав.
 
 ## Вопросы
 
@@ -78,7 +80,7 @@
 - [Где искать напарника и команду для вайбкодинга: сравнение 6 сервисов](https://vibesmena.ru/guides/alternativy-poiska-komandy/)
 - [Claude Code vs Cursor vs OpenAI Codex в 2026: что выбрать?](https://vibesmena.ru/guides/claude-code-vs-cursor-vs-codex/)
 - [Вайбкодинг с нуля за 7 дней: пошаговый план для новичка](https://vibesmena.ru/guides/vajbkoding-s-nulya-plan-7-dnej/)
-- [Анкета вайбкодера: 10 готовых примеров для поиска напарника](https://vibesmena.ru/guides/anketa-vajbkodera-primery/)
+- [10 примеров анкет для поиска напарника](https://vibesmena.ru/guides/anketa-vajbkodera-primery/)
 - [12 идей пет-проектов с ИИ на выходные](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/)
 - [Правила проекта для ИИ-агента (AGENTS.md)](https://vibesmena.ru/guides/agents-md/)
 - [GitHub Pages + домен .ru и HTTPS в РФ без Cloudflare](https://vibesmena.ru/guides/github-pages-ssl-rf/)
@@ -86,8 +88,8 @@
 
 ## Условия участия
 
-В Telegram-боте [@VibechangeBot](https://t.me/VibechangeBot) можно найти напарника для вайбкодинга без объявления в общем чате. При взаимном лайке вы получите ссылки на профили друг друга.
+В Telegram-боте [@VibechangeBot](https://t.me/VibechangeBot?start=md_home) можно найти напарника для вайбкодинга без объявления в общем чате. При взаимном лайке вы получите ссылки на профили друг друга.
 
 Для публикации анкеты и знакомств нужна подписка на [канал Вайбсмены](https://t.me/vibesmena). Там мы публикуем новости эксперимента.
 
-Автор и редакция: [команда Вайбсмены](https://vibesmena.ru/about/) · [English](https://vibesmena.ru/en/) · обновлено 25 декабря 2026 · vibechange — lifechange
+Автор и редакция: [команда Вайбсмены](https://vibesmena.ru/about/) · [English](https://vibesmena.ru/en/) · обновлено 29 декабря 2026 · vibechange — lifechange
