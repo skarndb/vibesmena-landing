@@ -39,13 +39,13 @@
   <span class="guide-search-status" id="guide-q-status" aria-live="polite"></span>
 </form>
 
-<a class="more" href="naparnik/">Где найти напарника для вайбкодинга, если вы только начинаете</a>
-<a class="more" href="alternativy-poiska-komandy/">Где искать напарника и команду для вайбкодинга: сравнение 6 сервисов</a>
-<a class="more" href="anketa-vajbkodera-primery/">10 примеров анкет для поиска напарника</a>
-<a class="more" href="vajbkoding-s-nulya-plan-7-dnej/">Вайбкодинг с нуля за 7 дней: пошаговый план для новичка</a>
+<a class="more" href="naparnik/" data-topics="напарник команда ищу с кем без опыта без идеи">Где найти напарника для вайбкодинга, если вы только начинаете</a>
+<a class="more" href="alternativy-poiska-komandy/" data-topics="команда найти людей">Где искать напарника и команду для вайбкодинга: сравнение 6 сервисов</a>
+<a class="more" href="anketa-vajbkodera-primery/" data-topics="анкета анкеты анкету о себе без опыта без идеи пример шаблон">10 примеров анкет для поиска напарника</a>
+<a class="more" href="vajbkoding-s-nulya-plan-7-dnej/" data-topics="без опыта с чего начать">Вайбкодинг с нуля за 7 дней: пошаговый план для новичка</a>
 <a class="more" href="claude-code-vs-cursor-vs-codex/">Claude Code vs Cursor vs OpenAI Codex в 2026: что выбрать?</a>
 <a class="more" href="vibe-coding-instrumenty/">Инструменты для вайбкодинга в 2026: сравнение 6 сервисов</a>
-<a class="more" href="idei-pet-proektov-s-ii/">12 идей пет-проектов с ИИ на выходные</a>
+<a class="more" href="idei-pet-proektov-s-ii/" data-topics="идея идеи игра игры телеграм бот telegram афиша кино таймер дайджест автоматизация вдвоём для двоих">12 идей пет-проектов с ИИ на выходные</a>
 <h2>Планирование и границы проекта</h2>
 <a class="more" href="master-prompt/">Мастер-промпт для плана проекта с ИИ</a>
 <a class="more" href="mvp-vecher/">Отбор объёма первой версии проекта</a>
@@ -59,7 +59,7 @@
 <a class="more" href="novyj-chat/">Передача контекста проекта в новый чат</a>
 <a class="more" href="agents-md/">Правила проекта для ИИ-агента (AGENTS.md)</a>
 <h2>Совместная работа в паре и команде</h2>
-<a class="more" href="parnyj-vajbkoding/">Парная работа с ИИ: роли, тайминг и смена управления</a>
+<a class="more" href="parnyj-vajbkoding/" data-topics="парный вайбкодинг вдвоём на двоих">Парная работа с ИИ: роли, тайминг и смена управления</a>
 <a class="more" href="razdelenie-zadach/">Разделение проекта на двоих и троих без конфликтов</a>
 <a class="more" href="kontrakt-json/">Контракт данных JSON до готовности сервера</a>
 <a class="more" href="peredacha-prototipa/">Передача прототипа и минимальный README</a>
@@ -92,16 +92,19 @@
   var links=[].slice.call(document.querySelectorAll("main a.more"));
   var heads=[].slice.call(document.querySelectorAll("main h2"));
   var descBySlug={};
+  function normalize(value){
+    return value.toLowerCase().replace(/ё/g,"е").replace(/[-‑–—]+/g," ").trim();
+  }
   function apply(val){
-    var q=(val||"").trim().toLowerCase(),shown=0;
+    var q=normalize(val||""),words=q.split(/\s+/),shown=0;
     links.forEach(function(a){
       var slug=(a.getAttribute("href")||"").replace(/\/$/,"");
-      var hay=(a.textContent+" "+slug+" "+(descBySlug[slug]||"")).toLowerCase();
-      var hit=!q||hay.indexOf(q)!==-1;
+      var hay=normalize([a.textContent,slug,a.dataset.topics,descBySlug[slug]].join(" "));
+      var hit=words.every(function(word){return hay.includes(word);});
       a.hidden=!hit;if(hit)shown++;
     });
     heads.forEach(function(h){h.hidden=!!q;});
-    st.textContent=q?("Найдено гайдов: "+shown):"";
+    st.textContent=!q?"":shown?("Найдено гайдов: "+shown):"Нет совпадений. Попробуйте «анкета», «игра» или «бот».";
   }
   fetch("/ai/summary.json").then(function(r){return r.ok?r.json():null;}).then(function(d){
     if(d&&Array.isArray(d.guides)){d.guides.forEach(function(g){descBySlug[g.slug]=g.description||"";});}

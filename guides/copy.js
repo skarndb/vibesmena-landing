@@ -4,7 +4,8 @@ for (const proposal of document.querySelectorAll('.proposal')) {
   const source = proposal.querySelector('.bio');
   const status = proposal.querySelector('.copy-status');
   const link = proposal.querySelector('.after-copy');
-  if (!button || !source || !status || !link || !navigator.clipboard?.writeText) continue;
+  if (!(button instanceof HTMLButtonElement) || !(link instanceof HTMLAnchorElement)) continue;
+  if (!source || !status || !navigator.clipboard?.writeText) continue;
 
   button.hidden = false;
   button.addEventListener('click', async () => {

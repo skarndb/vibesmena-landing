@@ -73,17 +73,14 @@
 .after-copy { font-size: .94em; }
 .back { margin-top: 1.25em; }
 @media (min-width: 701px) {
-  :is(.workshop, .library) .trio { height: 100%; object-fit: contain; }
   .library .title { padding-top: clamp(24px, 3vw, 42px); }
   .library h1 { margin-top: 0; }
 }
 @media (max-width: 700px) {
-  .library .title { padding-top: 1.8em; }
-  .library h1 { margin-top: .35em; }
-
   :is(.workshop, .library) .cover { padding-bottom: 1.6em; }
   :is(.workshop, .library) .title { padding: 1.8em 0 0; }
   :is(.workshop, .library) .trio { position: absolute; top: .25em; right: 3%; width: 24vw; max-width: 122px; margin: 0; }
+  .library .trio { max-width: 92px; }
   :is(.workshop, .library) h1 { font-size: clamp(31px, 8.6vw, 48px); line-height: 1.04; margin-top: .55em; }
   .workshop time { font-size: 13px; }
   .workshop .jump { gap: 0 1em; }
