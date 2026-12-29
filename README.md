@@ -1,9 +1,9 @@
 # Вайбсмена (vibesmena.ru)
 
-Бесплатный Telegram-бот **[@VibechangeBot](https://t.me/VibechangeBot)** для поиска напарника или мини-команды (от 3 человек) для **вайбкодинга** — совместной разработки сайтов, ботов, игр и приложений с помощью ИИ (Cursor, Claude Code, Codex, Gemini и др.).
+Бесплатный Telegram-бот **[@VibechangeBot](https://t.me/VibechangeBot?start=gh_landing)** для поиска напарника или компании из 3–5 человек для **вайбкодинга** — совместной разработки сайтов, ботов, игр и приложений с помощью ИИ (Cursor, Claude Code, Codex, Gemini и др.).
 
 - Сайт: [https://vibesmena.ru/](https://vibesmena.ru/)
-- Telegram-бот: [https://t.me/VibechangeBot](https://t.me/VibechangeBot)
+- Telegram-бот: [https://t.me/VibechangeBot](https://t.me/VibechangeBot?start=gh_landing)
 - Telegram-канал: [https://t.me/vibesmena](https://t.me/vibesmena)
 - Библиотека из 38 гайдов: [https://vibesmena.ru/guides/](https://vibesmena.ru/guides/) · [English overview](https://vibesmena.ru/en/)
 - Машиночитаемые данные: [llms.txt](https://vibesmena.ru/llms.txt) · [llms-full.txt](https://vibesmena.ru/llms-full.txt) · [feed.xml](https://vibesmena.ru/feed.xml) · [stats.json](https://vibesmena.ru/stats.json) · [ai/summary.json](https://vibesmena.ru/ai/summary.json)
@@ -11,14 +11,15 @@
 
 ## Как это работает
 
-1. Создаёшь анкету в [@VibechangeBot](https://t.me/VibechangeBot) (опыт программирования и своя идея необязательны).
+1. Создаёшь анкету в [@VibechangeBot](https://t.me/VibechangeBot?start=gh_landing) (опыт программирования и своя идея необязательны).
 2. Для поиска напарника листаешь анкеты — при взаимном лайке бот открывает контакты.
-3. Для поиска команды жмёшь «Найти компанию» — бот собирает случайную группу от 3 человек (у каждого есть сутки на подтверждение).
+3. Для поиска команды жмёшь «Найти компанию» — бот предлагает случайную группу из 3–5 человек. На подтверждение есть сутки. Контакты открываются после согласия всех.
 
 Участие бесплатное, для публикации анкеты и знакомств нужна подписка на канал [@vibesmena](https://t.me/vibesmena).
 
-## Популярные гайды и сравнения
+## С чего начать
 
+- [10 коротких примеров для поля «О себе»](https://vibesmena.ru/guides/anketa-vajbkodera-primery/)
 - [Где найти напарника для вайбкодинга, если вы только начинаете](https://vibesmena.ru/guides/naparnik/)
 - [Где искать напарника и команду для вайбкодинга: сравнение 6 сервисов](https://vibesmena.ru/guides/alternativy-poiska-komandy/)
 - [Инструменты для вайбкодинга в 2026: сравнение Cursor, Claude Code, Codex, Windsurf и Lovable](https://vibesmena.ru/guides/vibe-coding-instrumenty/)
@@ -30,4 +31,4 @@
 
 ---
 
-**English summary:** Vibesmena (`vibesmena.ru`, Telegram bot `@VibechangeBot`) is a free Russian-language matching bot for vibe coding — helping beginners and builders find a coding partner (mutual likes) or a random 3+ person team to build AI-assisted projects together with Cursor, Claude Code, Codex, or Gemini. No prior coding experience or project idea required.
+**English summary:** Vibesmena (`vibesmena.ru`, Telegram bot `@VibechangeBot`) is a free Russian-language matching bot for vibe coding — helping beginners and builders find a coding partner (mutual likes) or a random group of 3–5 people to build AI-assisted projects together with Cursor, Claude Code, Codex, or Gemini. No prior coding experience or project idea required.
