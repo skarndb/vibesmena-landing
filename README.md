@@ -29,6 +29,12 @@
 - [Отбор объёма первой версии проекта](https://vibesmena.ru/guides/mvp-vecher/)
 - [Рейдж-вайбкодинг: как остановить цикл неудачных правок](https://vibesmena.ru/guides/rage/)
 
+## Проверка перед публикацией
+
+Запустите `node --test` из корня репозитория на Node.js 26. Проверяются пересылка гайдов, приглашения по идеям, примеры анкет, обложки и поиск по описаниям. Проверка работает без сети и без токена бота.
+
+У каждого гайда своя картинка 1200 × 630 для предпросмотра и короткая метка `send_…`. При пересылке не добавляйте в адрес текст анкеты или параметры исходного визита. Получатель выбирает, открывать ли бота.
+
 ---
 
 **English summary:** Vibesmena (`vibesmena.ru`, Telegram bot `@VibechangeBot`) is a free Russian-language matching bot for vibe coding — helping beginners and builders find a coding partner (mutual likes) or a random group of 3–5 people to build AI-assisted projects together with Cursor, Claude Code, Codex, or Gemini. No prior coding experience or project idea required.
