@@ -5,7 +5,7 @@
     <link>https://vibesmena.ru/guides/</link>
     <description>Практические гайды по вайбкодингу с ИИ, поиску напарника и командной работе от проекта Вайбсмена (@VibechangeBot).</description>
     <language>ru</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:18:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:57:00 GMT</lastBuildDate>
     <atom:link href="https://vibesmena.ru/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Инструменты для вайбкодинга в 2026: сравнение 6 сервисов</title>
@@ -26,7 +26,7 @@
       <link>https://vibesmena.ru/guides/idei-pet-proektov-s-ii/</link>
       <guid isPermaLink="true">https://vibesmena.ru/guides/idei-pet-proektov-s-ii/</guid>
       <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
-      <description>12 реальных идей пет-проектов для вайбкодинга на 1–2 дня с помощью Cursor, Claude Code, Codex или Gemini: Telegram-боты, веб-утилиты, мини-игры и как разделить роли на 2–3 человека.</description>
+      <description>Что собрать с ИИ вдвоём за выходные? 12 идей для новичков с разделением ролей, первой проверкой и готовым приглашением другу в Telegram.</description>
     </item>
     <item>
       <title>GitHub Pages + домен .ru и HTTPS в РФ без Cloudflare</title>
@@ -43,11 +43,11 @@
       <description>Подробное сравнение большой тройки 2026 года для вайбкодинга: Claude Code, Cursor и OpenAI Codex — плюсы, минусы, работа вдвоём через AGENTS.md и нюансы использования из России.</description>
     </item>
     <item>
-      <title>Анкета вайбкодера: 10 готовых примеров для поиска напарника</title>
+      <title>10 примеров анкет для поиска напарника</title>
       <link>https://vibesmena.ru/guides/anketa-vajbkodera-primery/</link>
       <guid isPermaLink="true">https://vibesmena.ru/guides/anketa-vajbkodera-primery/</guid>
       <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
-      <description>Что написать в анкете вайбкодера, чтобы быстро получить взаимные лайки и собрать команду в @VibechangeBot: формула из 4 пунктов и 10 готовых шаблонов для новичков, дизайнеров, разработчиков и геймдева.</description>
+      <description>Что написать о себе для поиска напарника по вайбкодингу? 10 коротких примеров для новичков с идеей и без. Каждый текст помещается в анкету Вайбсмены.</description>
     </item>
     <item>
       <title>Где искать напарника и команду для вайбкодинга: сравнение 6 сервисов</title>

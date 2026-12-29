@@ -10,7 +10,7 @@
 
 - [Где найти напарника для вайбкодинга, если вы только начинаете](naparnik/)
 - [Где искать напарника и команду для вайбкодинга: сравнение 6 сервисов](alternativy-poiska-komandy/)
-- [Анкета вайбкодера: 10 готовых примеров для поиска напарника](anketa-vajbkodera-primery/)
+- [10 примеров анкет для поиска напарника](anketa-vajbkodera-primery/)
 - [Вайбкодинг с нуля за 7 дней: пошаговый план для новичка](vajbkoding-s-nulya-plan-7-dnej/)
 - [Claude Code vs Cursor vs OpenAI Codex в 2026: что выбрать?](claude-code-vs-cursor-vs-codex/)
 - [Инструменты для вайбкодинга в 2026: сравнение 6 сервисов](vibe-coding-instrumenty/)

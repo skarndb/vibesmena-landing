@@ -62,7 +62,7 @@
     "tools": [
       {
         "name": "search_vibesmena_guides",
-        "description": "Search Vibesmena's 34 Russian practical vibe-coding guides by topic or keyword."
+        "description": "Search Vibesmena's 38 Russian practical vibe-coding guides by topic or keyword."
       },
       {
         "name": "get_vibesmena_stats",
@@ -98,8 +98,8 @@
     },
     {
       "slug": "anketa-vajbkodera-primery",
-      "title": "Анкета вайбкодера: 10 готовых примеров для поиска напарника",
-      "description": "Что написать в анкете вайбкодера, чтобы быстро получить взаимные лайки и собрать команду в @VibechangeBot: формула из 4 пунктов и 10 готовых шаблонов для новичков, дизайнеров, разработчиков и геймдева.",
+      "title": "10 примеров анкет для поиска напарника",
+      "description": "Что написать о себе для поиска напарника по вайбкодингу? 10 коротких примеров для новичков с идеей и без. Каждый текст помещается в анкету Вайбсмены.",
       "url": "https://vibesmena.ru/guides/anketa-vajbkodera-primery/",
       "markdown_url": "https://vibesmena.ru/guides/anketa-vajbkodera-primery/index.md"
     },
@@ -183,7 +183,7 @@
     {
       "slug": "idei-pet-proektov-s-ii",
       "title": "12 идей пет-проектов с ИИ на выходные",
-      "description": "12 реальных идей пет-проектов для вайбкодинга на 1–2 дня с помощью Cursor, Claude Code, Codex или Gemini: Telegram-боты, веб-утилиты, мини-игры и как разделить роли на 2–3 человека.",
+      "description": "Что собрать с ИИ вдвоём за выходные? 12 идей для новичков с разделением ролей, первой проверкой и готовым приглашением другу в Telegram.",
       "url": "https://vibesmena.ru/guides/idei-pet-proektov-s-ii/",
       "markdown_url": "https://vibesmena.ru/guides/idei-pet-proektov-s-ii/index.md"
     },

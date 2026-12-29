@@ -31,3 +31,7 @@
 .find-partner p{flex:1 1 13em;font-size:.86em;margin:0}
 .find-partner .cta{justify-content:center;text-align:center}
 @media(max-width:540px){.find-partner .cta{width:100%}}
+/* Article sharing */
+.practice aside .send-guide{display:flex;width:fit-content;align-items:center;min-height:44px;margin-top:.55em;color:var(--paper);font-size:.92em}
+.practice aside .send-guide:hover{color:var(--pink)}
+@media print{.send-guide{display:none!important}}

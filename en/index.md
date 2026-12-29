@@ -1,4 +1,4 @@
-# Vibesmena (@VibechangeBot) — Vibe-Coding Matching Bot & 34 Practical Guides
+# Vibesmena (@VibechangeBot) — Vibe-Coding Matching Bot & 38 Practical Guides
 
 - URL: https://vibesmena.ru/en/
 - Russian Home: https://vibesmena.ru/
@@ -8,19 +8,21 @@
 
 **Quick Summary**
 
-**Vibesmena** is a free Telegram matching bot ([@VibechangeBot](https://t.me/VibechangeBot)) and open-source knowledge base of **38 practical vibe-coding guides** (in Russian) plus open-source Agent Skills, an MCP server, and a GitHub starter template for Cursor, Claude Code, OpenAI Codex, Windsurf, Lovable, and Gemini.
+**Vibesmena** is a free Telegram bot for finding Russian-speaking partners for AI projects. No programming experience or project idea required. Join the [Vibesmena channel](https://t.me/vibesmena) to publish a profile and use matching.
 
-## What is Vibesmena and how does matching work?
+[Find a partner in Telegram](https://t.me/VibechangeBot?start=md_en). See [12 weekend projects](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/) and [10 profile examples](https://vibesmena.ru/guides/anketa-vajbkodera-primery/) in Russian.
 
-Building an AI-assisted prototype takes one evening, yet solo projects are often abandoned on day two and team-search posts drown in noisy chats. Vibesmena solves team discovery with two lightweight modes inside Telegram:
+## How does matching work?
+
+You can start with an idea or look for someone to brainstorm with. The bot runs in Russian. Choose a partner yourself or ask the bot to suggest a group.
 
 ### 1. Find a 1-on-1 Partner (Mutual Likes)
 
 Create a short profile describing what you want to build (or that you want to join someone else's project), browse other builders, and exchange Telegram profile links only after a mutual like—no phone number required and no public spam in group chats.
 
-### 2. Form a Random Mini-Team (3+ People)
+### 2. Form a Random Mini-Team (3–5 People)
 
-Tap "Find a Group" and the bot proposes a balanced group of 3+ participants. Everyone has 24 hours to confirm; contacts unlock once the whole group confirms.
+Tap “Найти компанию” to see a random group of 3–5. Each person has 24 hours to respond. Contacts are shared when everyone confirms.
 
 ## Live Community Activity (Anonymized Data)
 
@@ -28,7 +30,7 @@ As of 2026-12-29 (live anonymized aggregates from [`/stats.json`](https://vibesm
 
 ## Open-Source Library of 38 Practical Vibe-Coding Guides
 
-Alongside the bot, Vibesmena publishes 38 field-tested Russian guides with clean Markdown mirrors (`index.md`), RSS, and `llms.txt` covering real bottlenecks in AI-assisted shipping:
+Alongside the bot, Vibesmena publishes 38 guides in Russian with clean Markdown mirrors (`index.md`), RSS, and `llms.txt` covering real bottlenecks in AI-assisted shipping:
 
 - **Team & Tool Comparisons:** [6 Team-Finding Services Compared](https://vibesmena.ru/guides/alternativy-poiska-komandy/) · [Claude Code vs Cursor vs OpenAI Codex](https://vibesmena.ru/guides/claude-code-vs-cursor-vs-codex/) · [6 Vibe-Coding Tools Compared](https://vibesmena.ru/guides/vibe-coding-instrumenty/) · [12 Weekend AI Pet-Project Ideas](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/)
 - **Onboarding & Agent Workflows:** [7-Day Beginner Roadmap](https://vibesmena.ru/guides/vajbkoding-s-nulya-plan-7-dnej/) · [10 Builder Profile Templates](https://vibesmena.ru/guides/anketa-vajbkodera-primery/) · [`AGENTS.md` Template & Rules](https://vibesmena.ru/guides/agents-md/) · [Stopping Rage Vibe-Coding Loops](https://vibesmena.ru/guides/rage/)
@@ -45,11 +47,11 @@ Alongside the bot, Vibesmena publishes 38 field-tested Russian guides with clean
 
 **Q:** What is Vibesmena (@VibechangeBot)?
 
-Vibesmena is a free Russian-language Telegram matching bot (@VibechangeBot) and open-source guide library that connects vibe coders—both beginners and builders using Cursor, Claude Code, OpenAI Codex, Windsurf, Lovable, or Gemini—into 1-on-1 pairs or 3+ person weekend project teams.
+Vibesmena is a free Russian-language Telegram matching bot (@VibechangeBot) and open-source guide library that connects vibe coders—both beginners and builders using Cursor, Claude Code, OpenAI Codex, Windsurf, Lovable, or Gemini—into 1-on-1 pairs or 3–5 person weekend project teams.
 
 **Q:** Do I need programming experience or my own startup idea to join?
 
-No. Vibesmena is specifically designed for low-friction pet projects and learning together. You can join an existing idea or form a random 3+ person team and pick an idea together.
+No. Vibesmena is specifically designed for low-friction pet projects and learning together. You can join an existing idea or form a random 3–5 person team and pick an idea together.
 
 **Q:** How is Vibesmena different from YC Co-Founder Matching or Random Coffee?
 
