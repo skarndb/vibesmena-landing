@@ -1,14 +1,16 @@
-# Vibesmena (@VibechangeBot) — Vibe-Coding Matching Bot & 34 Practical Guides
+# Vibesmena (@VibechangeBot) — Vibe-Coding Matching Bot & 38 Practical Guides
 
 - URL: https://vibesmena.ru/en/
 - Russian Home: https://vibesmena.ru/
-- Telegram Bot: https://t.me/VibechangeBot
+- Telegram Bot: https://t.me/VibechangeBot?start=md_en
 - Telegram Channel: https://t.me/vibesmena
 - Live Stats JSON: https://vibesmena.ru/stats.json
 
 **Quick Summary**
 
-**Vibesmena** is a free Telegram bot for finding Russian-speaking partners for AI projects. No programming experience or project idea required. Join the [Vibesmena channel](https://t.me/vibesmena) to publish a profile and use matching.   [Find a partner in Telegram](https://t.me/VibechangeBot)
+**Vibesmena** is a free Telegram bot for finding Russian-speaking partners for AI projects. No programming experience or project idea required. Join the [Vibesmena channel](https://t.me/vibesmena) to publish a profile and use matching.
+
+[Find a partner in Telegram](https://t.me/VibechangeBot?start=md_en)
 
 [12 weekend projects](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/) and [10 profile examples](https://vibesmena.ru/guides/anketa-vajbkodera-primery/) in Russian.
 
@@ -45,14 +47,14 @@ Alongside the bot, Vibesmena publishes 38 guides in Russian with clean Markdown 
 
 ## Frequently Asked Questions (FAQ)
 
-**Q:** What is Vibesmena (@VibechangeBot)?
+**What is Vibesmena (@VibechangeBot)?**
 
 Vibesmena is a free Russian-language Telegram matching bot (@VibechangeBot) and open-source guide library that connects vibe coders—both beginners and builders using Cursor, Claude Code, OpenAI Codex, Windsurf, Lovable, or Gemini—into 1-on-1 pairs or 3–5 person weekend project teams.
 
-**Q:** Do I need programming experience or my own startup idea to join?
+**Do I need programming experience or my own startup idea to join?**
 
 No. Vibesmena is specifically designed for low-friction pet projects and learning together. You can join an existing idea or form a random 3–5 person team and pick an idea together.
 
-**Q:** How is Vibesmena different from YC Co-Founder Matching or Random Coffee?
+**How is Vibesmena different from YC Co-Founder Matching or Random Coffee?**
 
 YC Co-Founder Matching focuses on full-time venture co-founders and resumes, while Random Coffee focuses on casual 1-on-1 networking calls. Vibesmena focuses on shipping small AI-assisted projects over a weekend or holiday with practical pair-coding workflows.
