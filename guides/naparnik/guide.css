@@ -85,3 +85,23 @@ footer a:first-child{color:var(--lime)}
  blockquote,table{break-inside:avoid}
  th{color:black}
 }
+
+/* Sharing a public link in a chat outside Telegram */
+.share-link { display: block; min-width: 0; font-size: .92em; }
+.share-link button {
+  display: inline-flex; align-items: center; min-height: 44px;
+  padding: 0; border: 0; font: inherit; font-weight: 630;
+  background: none; color: var(--purple); cursor: pointer;
+  text-decoration: underline; text-underline-offset: .18em; text-align: left;
+}
+.share-link button:hover { text-decoration-thickness: .14em; }
+.share-link [role="status"]:not(:empty) { display: block; font-size: .92em; }
+.share-link input {
+  display: block; width: min(100%, 28em); max-width: 100%; margin-top: .5em;
+  padding: .6em; border: 2px solid currentColor; border-radius: 6px;
+  color: var(--ink); background: white; font: 16px Golos, sans-serif;
+}
+aside .share-link button { color: var(--paper); }
+aside .share-link button:hover { color: var(--pink); }
+aside .share-link input:focus-visible { outline-color: var(--lime); }
+@media print { .share-link { display: none; } }
