@@ -111,7 +111,8 @@ test('The site search tool can retrieve the matching guides from the published d
     },
   });
   const search = tools.get('search_vibesmena_guides');
-  for (const [query, slug] of [['анкета', profiles], ['что написать о себе', profiles], ['идеи', ideas], ['проект с ИИ', ideas]]) {
+  for (const [query, slug] of [['анкета', profiles], ['что написать о себе', profiles], ['идеи', ideas], ['проект с ИИ', ideas],
+    ['найти команду для пет-проекта', 'naparnik'], ['ищу команду', 'naparnik'], ['шаблон объявления', 'naparnik']]) {
     const result = await search.execute({ query });
     assert.ok(result.matches.some(g => g.slug === slug), query);
   }

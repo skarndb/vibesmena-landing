@@ -1,7 +1,7 @@
 # 10 примеров анкет для поиска напарника
 
 - URL: https://vibesmena.ru/guides/anketa-vajbkodera-primery/
-- Опубликовано: 2026-12-25 · Обновлено: 2026-12-29
+- Опубликовано: 2026-12-25 · Обновлено: 2026-12-30
 - Описание: Анкета для поиска напарника по вайбкодингу. Что написать о себе без опыта или идеи проекта? 10 примеров до 240 знаков с кнопкой копирования.
 - Telegram-бот: https://t.me/VibechangeBot?start=md_bio
 
@@ -85,6 +85,7 @@
 
 ## Читайте дальше
 
+- [Поиск команды и первый час вдвоём · PDF, 2 страницы](https://vibesmena.ru/guides/naparnik/komanda-dlya-pet-proekta.pdf)
 - [12 идей пет-проектов с ИИ на выходные](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/)
 - [Где найти напарника для вайбкодинга](https://vibesmena.ru/guides/naparnik/)
 - [С чего начать работу вдвоём](https://vibesmena.ru/guides/parnyj-vajbkoding/)

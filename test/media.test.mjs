@@ -35,3 +35,57 @@ test('Each idea has a visible image, a matching full-size link and a discoverabl
   assert.equal(descriptions.size, sections.length);
   assert.deepEqual(images.sort(), sections.map(([, id]) => site + path + 'cards/' + id + '.png').sort());
 });
+
+const partner = 'guides/naparnik/';
+const kit = partner + 'komanda-dlya-pet-proekta.pdf';
+const bot = 'https://t.me/VibechangeBot';
+
+test('The two-page handout has distinct entry points and is linked from all three guides', () => {
+  const pdf = readFileSync(kit).toString('latin1');
+  assert.ok(pdf.startsWith('%PDF-'));
+  assert.equal((pdf.match(/\/Type\s*\/Page\b/g) ?? []).length, 2);
+  assert.ok(pdf.includes('/ToUnicode'));
+  const destinations = new Set([...pdf.matchAll(/\/URI\s*\(([^)]+)\)/g)].map(m => m[1]));
+  assert.deepEqual(destinations, new Set([
+    bot + '?start=pdf_team',
+    bot + '?start=pdf_hour',
+    'https://t.me/vibesmena',
+    site + 'guides/anketa-vajbkodera-primery/?ref=pdf_bios',
+    site + path + '?ref=pdf_ideas',
+  ]));
+  assert.ok(read('sitemap-media.xml').includes('<loc>' + site + kit + '</loc>'));
+  for (const dir of [partner, path, 'guides/anketa-vajbkodera-primery/']) {
+    const html = read(dir + 'index.html');
+    const pdfLinks = [...html.matchAll(/<a [^>]*type="application\/pdf"[^>]*href="([^"]+)"/g)];
+    assert.equal(pdfLinks.length, 1, dir);
+    assert.equal(new URL(pdfLinks[0][1], site + dir).href, site + kit);
+    assert.ok(read(dir + 'index.md').includes('](' + site + kit + ')'), dir);
+  }
+  assert.ok(read('llms-full.txt').includes('](' + site + kit + ')'));
+});
+
+test('The team guide explains consent and connects each usable introduction to the bot', () => {
+  const guide = read(partner + 'index.html');
+  const lead = guide.match(/<div class="team-start">([\s\S]*?)<\/div>/)?.[1];
+  assert.ok(lead?.includes('href="' + bot + '"') && lead.includes('3–5'));
+  assert.ok(lead.includes('подписка') && lead.includes('https://t.me/vibesmena'));
+  assert.ok(guide.includes('взаимном выборе') && guide.includes('все подтвердят состав'));
+  assert.ok(guide.includes('src="../copy.js"'));
+  const samples = [...guide.matchAll(/<section class="proposal"[^>]*>([\s\S]*?)<\/section>/g)];
+  assert.equal(samples.length, 2);
+  for (const [, body] of samples) {
+    const bio = body.match(/<p class="bio">([^<]+)<\/p>/)?.[1];
+    assert.ok(bio && bio.length <= 240);
+    assert.ok(read(partner + 'index.md').includes('> ' + bio));
+    assert.ok(body.includes('class="copy"') && body.includes('class="copy-status"'));
+    assert.ok(body.includes('class="after-copy" href="' + bot + '"'));
+  }
+  const questions = [...guide.matchAll(/<summary>([^<]+)<\/summary>\s*<p>([^<]+)<\/p>/g)];
+  const data = JSON.parse(read('ai/faq.json')).faqs;
+  assert.ok(questions.length >= 4);
+  for (const [, question, answer] of questions) {
+    const row = data.find(q => q.question === question);
+    assert.equal(row?.answer, answer);
+    assert.equal(row?.source_url, site + partner);
+  }
+});
