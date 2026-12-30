@@ -56,6 +56,11 @@
     }
   }
 
+  // Use the same topic words as the guide directory, including English aliases.
+  function normalize(value) {
+    return value.toLowerCase().replace(/ё/g, "е").replace(/[-‑–—]+/g, " ").trim();
+  }
+
   register({
     name: "search_vibesmena_guides",
     description: "Search Vibesmena's 40 Russian practical vibe-coding guides by topic or keyword and return matching guide URLs and Markdown mirror URLs.",
@@ -77,14 +82,14 @@
       var q = String((args && args.query) || "").trim().toLowerCase();
       var summary = await loadSummary();
       var guides = Array.isArray(summary.guides) ? summary.guides : [];
+      var words = normalize(q).split(/\s+/).filter(Boolean);
       var matches = !q
         ? guides.slice(0, 8)
         : guides.filter(function (g) {
-            return (
-              (g.title || "").toLowerCase().indexOf(q) !== -1 ||
-              (g.description || "").toLowerCase().indexOf(q) !== -1 ||
-              (g.slug || "").toLowerCase().indexOf(q) !== -1
-            );
+            var text = normalize([g.title, g.description, g.slug, g.topics].join(" "));
+            return words.length > 0 && words.every(function (word) {
+              return text.indexOf(word) !== -1;
+            });
           }).slice(0, 10);
       return { total_guides: guides.length, query: q, matches: matches };
     }
@@ -111,7 +116,10 @@
         bot_url: "https://t.me/VibechangeBot?start=geo_webmcp",
         channel_url: "https://t.me/vibesmena",
         price: "free",
-        modes: ["1-on-1 mutual likes", "random group of 3+ participants"],
+        modes: ["1-on-1 mutual likes", "random group of 3–5 participants", "assemble a group of 3–5 from incoming likes"],
+        hackathon_url: "https://vibesmena.ru/guides/komanda-na-hakaton/?ref=webmcp",
+        study_url: "https://vibesmena.ru/guides/naparnik-dlya-obucheniya/?ref=webmcp",
+        templates_pdf_url: "https://vibesmena.ru/guides/naparnik/komanda-dlya-pet-proekta.pdf",
         requirements: "Subscription to @vibesmena channel; no coding experience or own idea required."
       };
     }

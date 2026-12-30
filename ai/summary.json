@@ -48,6 +48,7 @@
     "telegram_bot": "https://t.me/VibechangeBot",
     "telegram_channel": "https://t.me/vibesmena",
     "github": "https://github.com/skarndb/vibesmena-landing",
+    "agent_skills": "https://vibesmena.ru/.well-known/agent-skills/index.json",
     "llms_txt": "https://vibesmena.ru/llms.txt",
     "llms_full_txt": "https://vibesmena.ru/llms-full.txt",
     "stats_json": "https://vibesmena.ru/stats.json",
@@ -94,14 +95,16 @@
       "title": "Где искать напарника и команду для вайбкодинга: сравнение 6 сервисов",
       "description": "Честное сравнение сервисов для поиска напарника и команды в пет-проекты с ИИ: Вайбсмена (@VibechangeBot), @HappyFounderBot, Random Coffee, YC Co-Founder Matching, Telegram-чаты и хакатоны.",
       "url": "https://vibesmena.ru/guides/alternativy-poiska-komandy/",
-      "markdown_url": "https://vibesmena.ru/guides/alternativy-poiska-komandy/index.md"
+      "markdown_url": "https://vibesmena.ru/guides/alternativy-poiska-komandy/index.md",
+      "topics": "команда найти людей"
     },
     {
       "slug": "anketa-vajbkodera-primery",
       "title": "10 примеров анкет для поиска напарника",
       "description": "Анкета для поиска напарника по вайбкодингу. Что написать о себе без опыта или идеи проекта? 10 примеров до 240 знаков с кнопкой копирования.",
       "url": "https://vibesmena.ru/guides/anketa-vajbkodera-primery/",
-      "markdown_url": "https://vibesmena.ru/guides/anketa-vajbkodera-primery/index.md"
+      "markdown_url": "https://vibesmena.ru/guides/anketa-vajbkodera-primery/index.md",
+      "topics": "bio profile intro анкета анкеты анкету о себе без опыта без идеи пример шаблон"
     },
     {
       "slug": "arhitektura-hraneniya",
@@ -185,14 +188,16 @@
       "title": "12 идей пет-проектов с ИИ на выходные",
       "description": "Что собрать за выходные? Идеи для двоих без опыта. Выберите проект с ИИ из 12 примеров, от игры до Telegram-бота, и отправьте другу приглашение.",
       "url": "https://vibesmena.ru/guides/idei-pet-proektov-s-ii/",
-      "markdown_url": "https://vibesmena.ru/guides/idei-pet-proektov-s-ii/index.md"
+      "markdown_url": "https://vibesmena.ru/guides/idei-pet-proektov-s-ii/index.md",
+      "topics": "idea ideas project weekend идея идеи игра игры телеграм бот telegram афиша кино таймер дайджест автоматизация вдвоём для двоих"
     },
     {
       "slug": "komanda-na-hakaton",
       "title": "Как найти команду на хакатон с нуля",
       "description": "Где искать команду на онлайн-хакатон, что написать о себе в чате и анкете до 240 знаков, как за 15 минут распределить роли и не потерять регистрацию.",
       "url": "https://vibesmena.ru/guides/komanda-na-hakaton/",
-      "markdown_url": "https://vibesmena.ru/guides/komanda-na-hakaton/index.md"
+      "markdown_url": "https://vibesmena.ru/guides/komanda-na-hakaton/index.md",
+      "topics": "хакатон хакатона команда команду ищу без опыта роли демо объявление регистрация онлайн hackathon hackathons team teammate find"
     },
     {
       "slug": "kontrakt-json",
@@ -234,14 +239,16 @@
       "title": "Напарник для изучения программирования и ИИ",
       "description": "Где найти напарника для учёбы и первых пет-проектов с ИИ без опыта. Правила совместного ритма, план на 4 недели и 3 примера анкет до 240 знаков.",
       "url": "https://vibesmena.ru/guides/naparnik-dlya-obucheniya/",
-      "markdown_url": "https://vibesmena.ru/guides/naparnik-dlya-obucheniya/index.md"
+      "markdown_url": "https://vibesmena.ru/guides/naparnik-dlya-obucheniya/index.md",
+      "topics": "обучение обучения учеба учебы учить программирование программирования напарник напарника ищу учу учусь учиться вместе Python study buddy learning learn programming coding partner новичку с нуля ритм пет-проект"
     },
     {
       "slug": "naparnik",
       "title": "Где найти команду для пет-проекта с ИИ",
       "description": "Где найти напарника для вайбкодинга без опыта, что написать в чате и анкете. Шаблон объявления «Ищу команду» и план первого часа вдвоём в PDF.",
       "url": "https://vibesmena.ru/guides/naparnik/",
-      "markdown_url": "https://vibesmena.ru/guides/naparnik/index.md"
+      "markdown_url": "https://vibesmena.ru/guides/naparnik/index.md",
+      "topics": "напарник напарника команда команду ищу с кем без опыта без идеи вайбкодинга шаблон объявления чат PDF первый час team teammate partner coding buddy pair"
     },
     {
       "slug": "novyj-chat",
@@ -276,7 +283,8 @@
       "title": "Парная работа с ИИ: роли, тайминг и смена управления",
       "description": "Схема разделения ролей, смены управления по таймеру и фиксации итога для совместной работы с ИИ-агентом в одной ветке.",
       "url": "https://vibesmena.ru/guides/parnyj-vajbkoding/",
-      "markdown_url": "https://vibesmena.ru/guides/parnyj-vajbkoding/index.md"
+      "markdown_url": "https://vibesmena.ru/guides/parnyj-vajbkoding/index.md",
+      "topics": "парный вайбкодинг вдвоём на двоих"
     },
     {
       "slug": "peredacha-prototipa",
@@ -346,7 +354,8 @@
       "title": "Вайбкодинг с нуля за 7 дней: пошаговый план для новичка",
       "description": "Реалистичный 7-дневный маршрут входа в вайбкодинг с нуля без опыта программирования: от выбора идеи и первого сайта до GitHub, AGENTS.md, тестирования и первого командного проекта.",
       "url": "https://vibesmena.ru/guides/vajbkoding-s-nulya-plan-7-dnej/",
-      "markdown_url": "https://vibesmena.ru/guides/vajbkoding-s-nulya-plan-7-dnej/index.md"
+      "markdown_url": "https://vibesmena.ru/guides/vajbkoding-s-nulya-plan-7-dnej/index.md",
+      "topics": "без опыта с чего начать"
     },
     {
       "slug": "vibe-coding-instrumenty",

@@ -38,9 +38,21 @@ Alongside the bot, Vibesmena publishes 40 guides in Russian with clean Markdown 
 - **Onboarding & Agent Workflows:** [7-Day Beginner Roadmap](https://vibesmena.ru/guides/vajbkoding-s-nulya-plan-7-dnej/) · [10 Builder Profile Templates](https://vibesmena.ru/guides/anketa-vajbkodera-primery/) · [`AGENTS.md` Template & Rules](https://vibesmena.ru/guides/agents-md/) · [Stopping Rage Vibe-Coding Loops](https://vibesmena.ru/guides/rage/)
 - **Pair Shipping & Deployment:** [Pair Vibe Coding (Driver / Navigator)](https://vibesmena.ru/guides/parnyj-vajbkoding/) · [One-Evening MVP Scoping](https://vibesmena.ru/guides/mvp-vecher/) · [GitHub Pages + Custom Domain HTTPS Checklist](https://vibesmena.ru/guides/github-pages-ssl-rf/)
 
+## Plan your first hour with a teammate
+
+Use [`vibe-team-kickoff`](https://github.com/skarndb/vibesmena-skills/blob/v1.1.0/vibe-team-kickoff/SKILL.md) to draft a 240-character intro and split a task. For example, one person writes a test for division by zero and the other handles the error. Swap after 50 minutes and check the result together.
+
+Browse the [skill index](https://vibesmena.ru/.well-known/agent-skills/index.json) or preview the five skills from your project directory.
+
+```
+npx skills add https://vibesmena.ru --list
+```
+
+Review the files before installing. Set `DISABLE_TELEMETRY=1` to opt out of Skills CLI telemetry. For an offline alternative, download the [two-page worksheet in Russian](https://vibesmena.ru/guides/naparnik/komanda-dlya-pet-proekta.pdf).
+
 ## AI-Agent, MCP & Open-Source Ecosystem
 
-- **Open-Source Repos:** [vibesmena-skills (4 SKILL.md)](https://github.com/skarndb/vibesmena-skills) · [vibesmena-mcp (stdio MCP server)](https://github.com/skarndb/vibesmena-mcp) · [vibesmena-starter (GitHub Template)](https://github.com/skarndb/vibesmena-starter) · [vibesmena-landing](https://github.com/skarndb/vibesmena-landing)
+- **Open-Source Repos:** [vibesmena-skills (five Agent Skills)](https://github.com/skarndb/vibesmena-skills) · [vibesmena-mcp (stdio MCP server)](https://github.com/skarndb/vibesmena-mcp) · [vibesmena-starter (GitHub Template)](https://github.com/skarndb/vibesmena-starter) · [vibesmena-landing](https://github.com/skarndb/vibesmena-landing)
 - **LLM Indexes:** [`/llms.txt`](https://vibesmena.ru/llms.txt) · [`/llms-full.txt`](https://vibesmena.ru/llms-full.txt) · [`/.well-known/ai.txt`](https://vibesmena.ru/.well-known/ai.txt)
 - **Structured JSON:** [`/ai/summary.json`](https://vibesmena.ru/ai/summary.json) · [`/ai/faq.json`](https://vibesmena.ru/ai/faq.json) · [`/ai/service.json`](https://vibesmena.ru/ai/service.json) · [`/stats.json`](https://vibesmena.ru/stats.json)
 - **WebMCP & Feeds:** [`/webmcp.js`](https://vibesmena.ru/webmcp.js) (3 read-only browser tools) · [`/feed.xml`](https://vibesmena.ru/feed.xml) (RSS 2.0)

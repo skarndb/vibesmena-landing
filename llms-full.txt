@@ -16,7 +16,7 @@
 - [RSS-лента гайдов (feed.xml)](https://vibesmena.ru/feed.xml): количество материалов по практике вайбкодинга — 40.
 - [Полный текст всех материалов (llms-full.txt)](https://vibesmena.ru/llms-full.txt): весь контент сайта и 40 гайдов в одном файле Markdown.
 - [GitHub vibesmena-landing](https://github.com/skarndb/vibesmena-landing): исходники сайта и библиотеки гайдов.
-- [GitHub vibesmena-skills](https://github.com/skarndb/vibesmena-skills): 4 открытых Agent Skill (SKILL.md) для Claude Code, Cursor, Codex и Antigravity.
+- [Каталог Agent Skills](https://vibesmena.ru/.well-known/agent-skills/index.json) · [Исходники навыков](https://github.com/skarndb/vibesmena-skills) — подготовка анкеты, первый час вдвоём, план MVP и передача задачи.
 - [GitHub vibesmena-mcp](https://github.com/skarndb/vibesmena-mcp): zero-dependency read-only MCP-сервер для поиска по гайдам и статистике.
 - [GitHub vibesmena-starter](https://github.com/skarndb/vibesmena-starter): GitHub Template Repository для командного старта (AGENTS.md, CLAUDE.md, Cursor .mdc, MVP.md).
 - **Markdown-версии страниц:** у каждой статьи есть чистое зеркало по адресу `<url>index.md`.
@@ -1764,6 +1764,23 @@ Markdown: https://vibesmena.ru/guides/naparnik-dlya-obucheniya/index.md
 ### 3. Начинаю с нуля, готов тестировать
 
 > Начинаю знакомиться с вайбкодингом с нуля. Пока лучше получается проверять страницы, находить непонятные места и писать тексты. Ищу пару или компанию из 3 человек для первых проб по выходным.
+
+## Что сделать вдвоём за час на Python
+
+Представьте, что после ужина нужно разделить счёт. В форме случайно указали ноль гостей. Как дать человеку исправить число и сохранить сумму?
+
+1. **Первые 10 минут.** Договоритесь о двух примерах. При счёте 600 ₽ и нуле гостей ждём подсказку «Укажите хотя бы одного гостя». Если гостей трое, каждый платит 200 ₽.
+2. **До 50-й минуты.** Один пишет проверки в `test_bill.py`, другой реализует функцию `split_bill(total, guests)` в `bill.py`. Заранее договоритесь, что для нуля функция вернёт текст подсказки, а для трёх гостей число.
+3. **Последние 10 минут.** Поменяйтесь ролями. Запустите `python test_bill.py` и попробуйте 600 ₽ на четверых. Каждый должен уметь объяснить, почему проверка на ноль идёт до деления.
+
+```
+from bill import split_bill
+
+assert split_bill(600, 0) == "Укажите хотя бы одного гостя"
+assert split_bill(600, 3) == 200
+```
+
+Если пара ещё не собралась, возьмите пример анкеты и укажите, какую из двух задач хотите попробовать. В [шаблоне для пары](https://github.com/skarndb/vibesmena-starter/blob/v1.1.0/TEAM.md) можно записать, кто за что отвечает.
 
 ## Простой учебный ритм на 4 недели
 
