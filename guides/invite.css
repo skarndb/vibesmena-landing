@@ -49,9 +49,9 @@
 /* Shared links scroll past the header. Keep the action above the longer bio
    for the recipient and next to the copied bio for the original reader. */
 .proposal:target { display: flex; flex-direction: column; }
-.proposal:target > h3, .proposal:target > p:not(.copy-status),
+.proposal:target > h3, .proposal:target > p:first-of-type,
 .proposal:target > .idea-start { order: -1; }
-.proposal:target > .idea-start { margin-top: 0; }
+.proposal:target > .idea-start { margin: 0 0 1.15em; }
 .idea-start {
   position: static;
   align-self: stretch;
