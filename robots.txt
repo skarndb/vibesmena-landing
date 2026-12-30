@@ -81,5 +81,6 @@ Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 
 Sitemap: https://vibesmena.ru/sitemap.xml
+Sitemap: https://vibesmena.ru/sitemap-media.xml
 # llms.txt: https://vibesmena.ru/llms.txt
 # ai.txt: https://vibesmena.ru/.well-known/ai.txt
