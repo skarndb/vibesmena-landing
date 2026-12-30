@@ -1,4 +1,4 @@
-# Vibesmena (@VibechangeBot) — Vibe-Coding Matching Bot & 38 Practical Guides
+# Vibesmena (@VibechangeBot) — Vibe-Coding Matching Bot & 34 Practical Guides
 
 - URL: https://vibesmena.ru/en/
 - Russian Home: https://vibesmena.ru/
@@ -8,9 +8,9 @@
 
 **Quick Summary**
 
-**Vibesmena** is a free Telegram bot for finding Russian-speaking partners for AI projects. No programming experience or project idea required. Join the [Vibesmena channel](https://t.me/vibesmena) to publish a profile and use matching.
+**Vibesmena** is a free Telegram bot for finding Russian-speaking partners for AI projects. No programming experience or project idea required. Join the [Vibesmena channel](https://t.me/vibesmena) to publish a profile and use matching.   [Find a partner in Telegram](https://t.me/VibechangeBot)
 
-[Find a partner in Telegram](https://t.me/VibechangeBot?start=md_en). See [12 weekend projects](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/) and [10 profile examples](https://vibesmena.ru/guides/anketa-vajbkodera-primery/) in Russian.
+[12 weekend projects](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/) and [10 profile examples](https://vibesmena.ru/guides/anketa-vajbkodera-primery/) in Russian.
 
 ## How does matching work?
 
@@ -26,7 +26,7 @@ Tap “Найти компанию” to see a random group of 3–5. Each perso
 
 ## Live Community Activity (Anonymized Data)
 
-As of 2026-12-29 (live anonymized aggregates from [`/stats.json`](https://vibesmena.ru/stats.json)): **43** users started the bot, **17** public profiles published, **1** active mini-teams (**3** members), and **4** mutual 1-on-1 pairs matched.    Project directions in active Vibesmena profiles (anonymized counts)
+As of 2026-12-30 (live anonymized aggregates from [`/stats.json`](https://vibesmena.ru/stats.json)): **43** users started the bot, **17** public profiles published, **1** active mini-teams (**3** members), and **4** mutual 1-on-1 pairs matched.    Project directions in active Vibesmena profiles (anonymized counts)
 
 ## Open-Source Library of 38 Practical Vibe-Coding Guides
 

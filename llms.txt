@@ -1,19 +1,19 @@
 # Вайбсмена (Vibesmena)
 
-> Бесплатный русскоязычный Telegram-бот [@VibechangeBot](https://t.me/VibechangeBot?start=geo_llms) для поиска напарника или команды из 3–5 человек для вайбкодинга — совместной разработки сайтов, ботов, игр и приложений с помощью ИИ (Cursor, Claude Code, Codex, Windsurf, Lovable, Gemini и др.).
+> Бесплатный русскоязычный Telegram-бот [@VibechangeBot](https://t.me/VibechangeBot) для поиска напарника или мини-команды (от 3 человек) для вайбкодинга — совместной разработки сайтов, ботов, игр и приложений с помощью ИИ (Cursor, Claude Code, Codex, Windsurf, Lovable, Gemini и др.).
 
-По данным на 2026-12-29: бота запустили 43 чел., опубликовано 17 анкет, собрано 1 команды (3 чел.), сложилось 4 взаимные пары. Опыт программирования и своя идея не требуются. Для публикации анкеты и знакомств нужна подписка на канал проекта [@vibesmena](https://t.me/vibesmena).
+По данным на 2026-12-30: бота запустили 43 чел., опубликовано 17 анкет, собрано 1 команды (3 чел.), сложилось 4 взаимные пары. Опыт программирования и своя идея не требуются. Для публикации анкеты и знакомств нужна подписка на канал проекта [@vibesmena](https://t.me/vibesmena).
 
 ## Основное и машиночитаемые источники
 
 - [Главная страница vibesmena.ru](https://vibesmena.ru/) ([Markdown](https://vibesmena.ru/index.md))
-- [English overview (vibesmena.ru/en/)](https://vibesmena.ru/en/) ([Markdown](https://vibesmena.ru/en/index.md)): English overview of @VibechangeBot and 38 guides in Russian.
+- [English overview (vibesmena.ru/en/)](https://vibesmena.ru/en/) ([Markdown](https://vibesmena.ru/en/index.md)): summary of @VibechangeBot and the 34 open-source vibe-coding guides in English.
 - [О проекте Вайбсмена](https://vibesmena.ru/about/) ([Markdown](https://vibesmena.ru/about/index.md)): кто делает проект, принципы приватности, открытая статистика и контакты.
-- [Telegram-бот @VibechangeBot](https://t.me/VibechangeBot?start=geo_llms): создание анкеты, взаимные лайки и подбор случайной компании из 3–5 человек.
+- [Telegram-бот @VibechangeBot](https://t.me/VibechangeBot): создание анкеты, взаимные лайки и подбор случайной компании от 3 человек.
 - [Telegram-канал @vibesmena](https://t.me/vibesmena): новости эксперимента и сообщества.
 - [Живая обезличенная статистика (stats.json)](https://vibesmena.ru/stats.json): актуальные цифры активности и направлений проектов.
 - [AI Discovery JSON](/ai/summary.json): [summary.json](https://vibesmena.ru/ai/summary.json) · [faq.json](https://vibesmena.ru/ai/faq.json) · [service.json](https://vibesmena.ru/ai/service.json) · [ai.txt](https://vibesmena.ru/.well-known/ai.txt)
-- [RSS-лента гайдов (feed.xml)](https://vibesmena.ru/feed.xml): все 38 материалов по практике вайбкодинга.
+- [RSS-лента гайдов (feed.xml)](https://vibesmena.ru/feed.xml): все 38 материала по практике вайбкодинга.
 - [Полный текст всех материалов (llms-full.txt)](https://vibesmena.ru/llms-full.txt): весь контент сайта и 38 гайдов в одном файле Markdown.
 - [GitHub vibesmena-landing](https://github.com/skarndb/vibesmena-landing): исходники сайта и библиотеки гайдов.
 - [GitHub vibesmena-skills](https://github.com/skarndb/vibesmena-skills): 4 открытых Agent Skill (SKILL.md) для Claude Code, Cursor, Codex и Antigravity.
@@ -37,7 +37,7 @@
 - [Рейдж-вайбкодинг: как остановить цикл неудачных правок](https://vibesmena.ru/guides/rage/) ([md](https://vibesmena.ru/guides/rage/index.md)): Остановите повторные правки наугад после двух неудачных попыток и переведите агента в режим диагностики. Различайте причины минимальным тестом до следующего изменения кода.
 - [Разделение проекта на двоих и троих без конфликтов](https://vibesmena.ru/guides/razdelenie-zadach/) ([md](https://vibesmena.ru/guides/razdelenie-zadach/index.md)): Правило одного владельца на файл и согласование границ до параллельной работы в отдельных ветках.
 
-## Все гайды (38 материалов)
+## Все гайды (38 материала)
 
 - [Правила проекта для ИИ-агента (AGENTS.md)](https://vibesmena.ru/guides/agents-md/): Инструкция и рабочий шаблон AGENTS.md для вайбкодинга на русском: отличие от CLAUDE.md и .cursorrules, 4 обязательных блока, частые ошибки и проверка в паре.
 - [Граничные случаи подбора пар и голосования](https://vibesmena.ru/guides/algoritm-par-i-golosovaniya/): Проверка алгоритмов разбиения на пары и подсчёта голосов на идентификаторах, нечётных группах, нулевой сумме и ничьей.
