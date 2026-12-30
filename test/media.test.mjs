@@ -69,6 +69,7 @@ test('The team guide explains consent and connects each usable introduction to t
   const lead = guide.match(/<div class="team-start">([\s\S]*?)<\/div>/)?.[1];
   assert.ok(lead?.includes('href="' + bot + '"') && lead.includes('3–5'));
   assert.ok(lead.includes('подписка') && lead.includes('https://t.me/vibesmena'));
+  assert.ok(!guide.includes('Discord'), 'og:description and body must not mention removed Discord row');
   assert.ok(guide.includes('взаимном выборе') && guide.includes('все подтвердят состав'));
   assert.ok(guide.includes('src="../copy.js"'));
   const samples = [...guide.matchAll(/<section class="proposal"[^>]*>([\s\S]*?)<\/section>/g)];
