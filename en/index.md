@@ -1,4 +1,4 @@
-# Vibesmena (@VibechangeBot) — Vibe-Coding Matching Bot & 42 Practical Guides
+# Vibesmena (@VibechangeBot) — Vibe-Coding Matching Bot & 44 Practical Guides
 
 - URL: https://vibesmena.ru/en/
 - Russian Home: https://vibesmena.ru/
@@ -30,12 +30,12 @@ Tap “Найти компанию” to see a random group of 3–5. Each perso
 
 As of 2026-12-30 (live anonymized aggregates from [`/stats.json`](https://vibesmena.ru/stats.json)): **43** users started the bot, **17** public profiles published, **1** active mini-teams (**3** members), and **4** mutual 1-on-1 pairs matched.    Project directions in active Vibesmena profiles (anonymized counts)
 
-## Open-Source Library of 42 Practical Vibe-Coding Guides
+## Open-Source Library of 44 Practical Vibe-Coding Guides
 
-Alongside the bot, Vibesmena publishes 42 guides in Russian with clean Markdown mirrors (`index.md`), RSS, and `llms.txt` covering real bottlenecks in AI-assisted shipping:
+Alongside the bot, Vibesmena publishes 44 guides in Russian with clean Markdown mirrors (`index.md`), RSS, and `llms.txt` covering real bottlenecks in AI-assisted shipping:
 
 - **Team & Tool Comparisons:** [6 Team-Finding Services Compared](https://vibesmena.ru/guides/alternativy-poiska-komandy/) · [Claude Code vs Cursor vs OpenAI Codex](https://vibesmena.ru/guides/claude-code-vs-cursor-vs-codex/) · [6 Vibe-Coding Tools Compared](https://vibesmena.ru/guides/vibe-coding-instrumenty/) · [12 Weekend AI Pet-Project Ideas](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/)
-- **Onboarding & Agent Workflows:** [7-Day Beginner Roadmap](https://vibesmena.ru/guides/vajbkoding-s-nulya-plan-7-dnej/) · [10 Builder Profile Templates](https://vibesmena.ru/guides/anketa-vajbkodera-primery/) · [`AGENTS.md` Template & Rules](https://vibesmena.ru/guides/agents-md/) · [Stopping Rage Vibe-Coding Loops](https://vibesmena.ru/guides/rage/)
+- **Onboarding & Agent Workflows:** [240-Char Partner Bio Builder](https://vibesmena.ru/guides/konstruktor-ankety/) · [No-Code AI Pet Projects (4 Roles)](https://vibesmena.ru/guides/pet-proekt-bez-koda-s-ii/) · [7-Day Beginner Roadmap](https://vibesmena.ru/guides/vajbkoding-s-nulya-plan-7-dnej/) · [10 Builder Profile Templates](https://vibesmena.ru/guides/anketa-vajbkodera-primery/) · [`AGENTS.md` Template & Rules](https://vibesmena.ru/guides/agents-md/) · [Stopping Rage Vibe-Coding Loops](https://vibesmena.ru/guides/rage/)
 - [Three portfolio projects for pairs](https://vibesmena.ru/guides/pet-proekt-dlya-portfolio-vdvoem/) · [A 15-minute kickoff with a teammate](https://vibesmena.ru/guides/pervyj-sozvon-s-naparnikom/)
 - **Pair Shipping & Deployment:** [Pair Vibe Coding (Driver / Navigator)](https://vibesmena.ru/guides/parnyj-vajbkoding/) · [One-Evening MVP Scoping](https://vibesmena.ru/guides/mvp-vecher/) · [GitHub Pages + Custom Domain HTTPS Checklist](https://vibesmena.ru/guides/github-pages-ssl-rf/)
 

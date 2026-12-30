@@ -74,7 +74,7 @@
 
 ## Гайды по вайбкодингу
 
-В библиотеке 42 практических гайда. Выберите [проект для портфолио вдвоём](https://vibesmena.ru/guides/pet-proekt-dlya-portfolio-vdvoem/) или откройте [план первого созвона](https://vibesmena.ru/guides/pervyj-sozvon-s-naparnikom/). Для старта с нуля есть программа на 7 дней и примеры анкет.
+В библиотеке 44 практических гайда. Соберите анкету в [конструкторе до 240 знаков](https://vibesmena.ru/guides/konstruktor-ankety/), посмотрите [роли без программирования](https://vibesmena.ru/guides/pet-proekt-bez-koda-s-ii/), выберите [проект для портфолио вдвоём](https://vibesmena.ru/guides/pet-proekt-dlya-portfolio-vdvoem/) или откройте [план первого созвона](https://vibesmena.ru/guides/pervyj-sozvon-s-naparnikom/).
 
 - [Где найти напарника для вайбкодинга, если вы только начинаете](https://vibesmena.ru/guides/naparnik/)
 - [Где искать напарника и команду для вайбкодинга: сравнение 6 сервисов](https://vibesmena.ru/guides/alternativy-poiska-komandy/)
@@ -84,7 +84,7 @@
 - [12 идей пет-проектов с ИИ на выходные](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/)
 - [Правила проекта для ИИ-агента (AGENTS.md)](https://vibesmena.ru/guides/agents-md/)
 - [GitHub Pages + домен .ru и HTTPS в РФ без Cloudflare](https://vibesmena.ru/guides/github-pages-ssl-rf/)
- [Все гайды (42)](https://vibesmena.ru/guides/)
+ [Все гайды (44)](https://vibesmena.ru/guides/)
 
 ## Условия участия
 

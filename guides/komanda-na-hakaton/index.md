@@ -70,6 +70,7 @@
 
 ## Читайте дальше
 
+- [Конструктор анкеты и объявления до 240 знаков](https://vibesmena.ru/guides/konstruktor-ankety/)
 - [Где найти команду для пет-проекта с ИИ](https://vibesmena.ru/guides/naparnik/)
 - [Разделение проекта на двоих и троих без конфликтов](https://vibesmena.ru/guides/razdelenie-zadach/)
 - [Отбор объёма первой версии проекта](https://vibesmena.ru/guides/mvp-vecher/)

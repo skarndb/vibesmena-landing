@@ -97,6 +97,7 @@
 
 ## Читайте дальше
 
+- [Конструктор анкеты до 240 знаков](https://vibesmena.ru/guides/konstruktor-ankety/)
 - [Первый созвон с напарником за 15 минут](https://vibesmena.ru/guides/pervyj-sozvon-s-naparnikom/)
 - [Как разделить задачи и файлы](https://vibesmena.ru/guides/razdelenie-zadach/)
 - [Ещё 12 идей для двоих на выходные](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/)
