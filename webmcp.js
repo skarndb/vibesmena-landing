@@ -71,7 +71,7 @@
 
   register({
     name: "search_vibesmena_guides",
-    description: "Search Vibesmena's 40 Russian practical vibe-coding guides by topic or keyword and return matching guide URLs and Markdown mirror URLs.",
+    description: "Search Vibesmena's 42 Russian practical vibe-coding guides by topic or keyword and return matching guide URLs and Markdown mirror URLs.",
     inputSchema: {
       type: "object",
       properties: {

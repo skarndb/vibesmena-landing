@@ -1,0 +1,37 @@
+.practice .meeting-steps {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5em;
+}
+.meeting-steps li { border-top: 2px solid var(--ink); }
+.meeting-steps li + li { margin: 0; }
+.meeting-steps li:last-child { border-bottom: 2px solid var(--ink); }
+.meeting-steps label {
+  display: grid;
+  grid-template-columns: 1.5em minmax(0, 1fr);
+  gap: .8em;
+  padding: 1em .2em;
+  cursor: pointer;
+}
+.meeting-steps input {
+  margin: 0;
+  width: 1.4em;
+  height: 1.4em;
+  font: inherit;
+  accent-color: var(--purple);
+  cursor: pointer;
+}
+.meeting-steps strong {
+  display: block;
+  line-height: 1.25;
+  letter-spacing: -.025em;
+  margin: 0 0 .4em;
+}
+.meeting-steps input:checked + span strong {
+  background: linear-gradient(transparent 62%, var(--lime) 62%);
+  width: fit-content;
+}
+@media print {
+  .meeting-steps li { break-inside: avoid; }
+  .meeting-steps input { accent-color: var(--ink); }
+}

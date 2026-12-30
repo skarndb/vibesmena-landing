@@ -39,7 +39,7 @@ test('Hackathon and study-buddy guides have valid <=240-char bios, consent rules
 
 test('Site catalog and WebMCP search find both new guides', async () => {
   const { guides } = JSON.parse(read('ai/summary.json'));
-  assert.equal(guides.length, 40);
+  assert.equal(guides.length, 42);
   const tools = new Map();
   runInNewContext(read('webmcp.js'), {
     window: {}, navigator: { modelContext: { registerTool: t => tools.set(t.name, t) } },
