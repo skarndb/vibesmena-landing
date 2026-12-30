@@ -9,6 +9,17 @@
 - Машиночитаемые данные: [llms.txt](https://vibesmena.ru/llms.txt) · [llms-full.txt](https://vibesmena.ru/llms-full.txt) · [feed.xml](https://vibesmena.ru/feed.xml) · [stats.json](https://vibesmena.ru/stats.json) · [ai/summary.json](https://vibesmena.ru/ai/summary.json)
 - Open-source экосистема: [vibesmena-skills](https://github.com/skarndb/vibesmena-skills) · [vibesmena-mcp](https://github.com/skarndb/vibesmena-mcp) · [vibesmena-starter](https://github.com/skarndb/vibesmena-starter)
 
+## Как разделить задачу с напарником
+
+Откройте [каталог пяти навыков](https://vibesmena.ru/.well-known/agent-skills/index.json) или посмотрите список из папки проекта. Вторая команда предложит установить только навык подготовки анкеты и первой встречи.
+
+```sh
+npx skills add https://vibesmena.ru --list
+npx skills add https://vibesmena.ru --skill vibe-team-kickoff
+```
+
+[Исходники версии 1.1.0](https://github.com/skarndb/vibesmena-skills/tree/v1.1.0) можно прочитать до установки. В каталоге указаны ссылки на конкретный коммит и контрольные суммы SHA-256. Для отключения телеметрии Skills CLI задайте `DISABLE_TELEMETRY=1`.
+
 ## Как это работает
 
 1. Создаёшь анкету в [@VibechangeBot](https://t.me/VibechangeBot?start=gh_landing) (опыт программирования и своя идея необязательны).

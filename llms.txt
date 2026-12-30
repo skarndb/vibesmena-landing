@@ -16,7 +16,7 @@
 - [RSS-лента гайдов (feed.xml)](https://vibesmena.ru/feed.xml): количество материалов по практике вайбкодинга — 40.
 - [Полный текст всех материалов (llms-full.txt)](https://vibesmena.ru/llms-full.txt): весь контент сайта и 40 гайдов в одном файле Markdown.
 - [GitHub vibesmena-landing](https://github.com/skarndb/vibesmena-landing): исходники сайта и библиотеки гайдов.
-- [GitHub vibesmena-skills](https://github.com/skarndb/vibesmena-skills): 4 открытых Agent Skill (SKILL.md) для Claude Code, Cursor, Codex и Antigravity.
+- [Каталог Agent Skills](https://vibesmena.ru/.well-known/agent-skills/index.json) · [Исходники навыков](https://github.com/skarndb/vibesmena-skills) — подготовка анкеты, первый час вдвоём, план MVP и передача задачи.
 - [GitHub vibesmena-mcp](https://github.com/skarndb/vibesmena-mcp): zero-dependency read-only MCP-сервер для поиска по гайдам и статистике.
 - [GitHub vibesmena-starter](https://github.com/skarndb/vibesmena-starter): GitHub Template Repository для командного старта (AGENTS.md, CLAUDE.md, Cursor .mdc, MVP.md).
 - **Markdown-версии страниц:** у каждой статьи есть чистое зеркало по адресу `<url>index.md`.

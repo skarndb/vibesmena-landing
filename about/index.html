@@ -117,10 +117,16 @@
 <p>Команда Вайбсмены ведёт открытую базу из <a href="/guides/">40 практических гайдов по вайбкодингу</a>: план с нуля за 7 дней, сравнение инструментов и площадок, примеры анкет, шаблоны <code>AGENTS.md</code>, отбор MVP на один вечер и разбор типовых ошибок. Исходный код сайта, скиллов, MCP-сервера и шаблона стартера открыт на GitHub:</p>
 <ul>
   <li><a href="https://github.com/skarndb/vibesmena-landing"><code>skarndb/vibesmena-landing</code></a> — сайт и 40 гайдов с <code>.md</code>-зеркалами</li>
-  <li><a href="https://github.com/skarndb/vibesmena-skills"><code>skarndb/vibesmena-skills</code></a> — 4 открытых Agent Skill (<code>SKILL.md</code>) для Claude Code, Cursor и Codex</li>
+  <li><a href="https://github.com/skarndb/vibesmena-skills"><code>skarndb/vibesmena-skills</code></a> — пять навыков для Claude Code, Cursor и Codex, в том числе для первой встречи с напарником</li>
   <li><a href="https://github.com/skarndb/vibesmena-mcp"><code>skarndb/vibesmena-mcp</code></a> — read-only MCP-сервер для поиска по гайдам и живой статистике</li>
   <li><a href="https://github.com/skarndb/vibesmena-starter"><code>skarndb/vibesmena-starter</code></a> — GitHub Template Repository для командного старта на выходных</li>
 </ul>
+
+<h2>Как разделить первый час с напарником</h2>
+<p>Навык <a href="https://github.com/skarndb/vibesmena-skills/blob/v1.1.0/vibe-team-kickoff/SKILL.md"><code>vibe-team-kickoff</code></a> помогает написать анкету до 240 знаков и распределить задачи. Например, вы пишете тест для калькулятора, а напарник показывает ошибку при делении на ноль. Через 50 минут поменяйтесь ролями.</p>
+<p>Откройте <a href="/.well-known/agent-skills/index.json">каталог навыков</a> или посмотрите список в терминале проекта без установки навыков.</p>
+<pre><code>npx skills add https://vibesmena.ru --list</code></pre>
+<p>Перед установкой прочитайте файл выбранного навыка. Чтобы отключить телеметрию Skills CLI, задайте <code>DISABLE_TELEMETRY=1</code>. Для работы без редактора скачайте <a href="/guides/naparnik/komanda-dlya-pet-proekta.pdf">шаблоны и план на час в PDF</a>.</p>
 
 <h2>Официальные каналы и контакты</h2>
 <ul>

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "vibe-mvp-scope",
+      "description": "Cuts scope before writing code so a solo builder or pair can ship a working v1 in one evening (3-5 hours). Produces a Core vs. Deferred table, single main user flow, technical risk check, and explicit stop criteria. Use before starting any new pet project, prototype, or hackathon build.",
+      "type": "skill-md",
+      "url": "https://raw.githubusercontent.com/skarndb/vibesmena-skills/51d9ad737f6ad2cdd3c65660c72c00c1aa943336/vibe-mvp-scope/SKILL.md",
+      "digest": "sha256:d39f22861be178b5fb21145912108a7ccb6b434449fd7f5f7fd5b776a4fd9f5a"
+    },
+    {
+      "name": "vibe-stop-rage",
+      "description": "Halts destructive \"rage vibe-coding\" fix loops after 2 failed repair attempts and switches the agent from blind code edits into structured root-cause diagnosis with a minimal reproducible test. Use whenever a bug persists after two fixes, regressions appear, or the chat feels stuck in circles.",
+      "type": "skill-md",
+      "url": "https://raw.githubusercontent.com/skarndb/vibesmena-skills/51d9ad737f6ad2cdd3c65660c72c00c1aa943336/vibe-stop-rage/SKILL.md",
+      "digest": "sha256:d4e8af9d453d517aceeee8ef252209da5f5479b368e365a1b331c752c1436627"
+    },
+    {
+      "name": "vibe-agents-md",
+      "description": "Inspects a repository and generates a concise, verified AGENTS.md (and optional companion CLAUDE.md) containing real build/test commands, directory ownership, forbidden changes, and verification steps. Use when onboarding an AI coding agent or starting pair/team work in a shared repo.",
+      "type": "skill-md",
+      "url": "https://raw.githubusercontent.com/skarndb/vibesmena-skills/51d9ad737f6ad2cdd3c65660c72c00c1aa943336/vibe-agents-md/SKILL.md",
+      "digest": "sha256:47d18d80573cc8620756bdff091741f8ce207e8ccdaf32ede82c28229932c78b"
+    },
+    {
+      "name": "vibe-pair-handoff",
+      "description": "Produces a compact, verifiable context handoff note when starting a fresh AI chat or transferring a branch to a coding partner. Captures verified decisions, rejected attempts, modified files, test status, and the single next step. Use whenever a chat grows noisy or a pair-coding shift ends.",
+      "type": "skill-md",
+      "url": "https://raw.githubusercontent.com/skarndb/vibesmena-skills/51d9ad737f6ad2cdd3c65660c72c00c1aa943336/vibe-pair-handoff/SKILL.md",
+      "digest": "sha256:a2c04c3f66c5cd2b5dbb5e0373caf2957d1cb82215157ca73ad2782a7984c3f8"
+    },
+    {
+      "name": "vibe-team-kickoff",
+      "description": "Turns a rough project idea (or no idea yet) into a ready-to-post 240-character partner/team intro, a 60-minute pair or trio kickoff plan with non-overlapping files, and a single testable demo check. Use when looking for a pet-project partner, finding a study buddy, or forming a hackathon team.",
+      "type": "skill-md",
+      "url": "https://raw.githubusercontent.com/skarndb/vibesmena-skills/51d9ad737f6ad2cdd3c65660c72c00c1aa943336/vibe-team-kickoff/SKILL.md",
+      "digest": "sha256:7d7446070a3df5fa13ca7c13b4c2f9606659f83b8755f6bad373f7bfa70757a3"
+    }
+  ]
+}

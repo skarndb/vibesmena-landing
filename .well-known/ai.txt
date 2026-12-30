@@ -8,6 +8,7 @@ Policy: allow-ai-indexing, allow-ai-citation, allow-ai-summarization
 Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 # Machine-readable endpoints
+Agent-Skills: https://vibesmena.ru/.well-known/agent-skills/index.json
 LLMs-Index: https://vibesmena.ru/llms.txt
 LLMs-Full: https://vibesmena.ru/llms-full.txt
 AI-Summary: https://vibesmena.ru/ai/summary.json

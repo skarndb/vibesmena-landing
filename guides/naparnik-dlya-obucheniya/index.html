@@ -108,6 +108,7 @@
 <nav class="jump" aria-label="Разделы статьи">
   <a href="#rules">4 правила пары</a>
   <a href="#samples">3 примера анкет</a>
+  <a href="#python">Час с Python</a>
   <a href="#rhythm">Ритм на 4 недели</a>
   <a href="#faq">Частые вопросы</a>
 </nav>
@@ -152,6 +153,19 @@
   <p class="copy-status" role="status"></p>
   <a class="after-copy" href="https://t.me/VibechangeBot" hidden>Открыть Вайбсмену в Telegram</a>
 </section>
+
+<h2 id="python">Что сделать вдвоём за час на Python</h2>
+<p>Представьте, что после ужина нужно разделить счёт. В форме случайно указали ноль гостей. Как дать человеку исправить число и сохранить сумму?</p>
+<ol>
+  <li><strong>Первые 10 минут.</strong> Договоритесь о двух примерах. При счёте 600 ₽ и нуле гостей ждём подсказку «Укажите хотя бы одного гостя». Если гостей трое, каждый платит 200 ₽.</li>
+  <li><strong>До 50-й минуты.</strong> Один пишет проверки в <code>test_bill.py</code>, другой реализует функцию <code>split_bill(total, guests)</code> в <code>bill.py</code>. Заранее договоритесь, что для нуля функция вернёт текст подсказки, а для трёх гостей число.</li>
+  <li><strong>Последние 10 минут.</strong> Поменяйтесь ролями. Запустите <code>python test_bill.py</code> и попробуйте 600 ₽ на четверых. Каждый должен уметь объяснить, почему проверка на ноль идёт до деления.</li>
+</ol>
+<pre><code>from bill import split_bill
+
+assert split_bill(600, 0) == "Укажите хотя бы одного гостя"
+assert split_bill(600, 3) == 200</code></pre>
+<p>Если пара ещё не собралась, возьмите <a href="#samples">пример анкеты</a> и укажите, какую из двух задач хотите попробовать. В <a href="https://github.com/skarndb/vibesmena-starter/blob/v1.1.0/TEAM.md">шаблоне для пары</a> можно записать, кто за что отвечает.</p>
 
 <h2 id="rhythm">Простой учебный ритм на 4 недели</h2>
 <div class="table-wrap">

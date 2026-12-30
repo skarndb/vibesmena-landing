@@ -29,9 +29,21 @@
 Команда Вайбсмены ведёт открытую базу из [40 практических гайдов по вайбкодингу](https://vibesmena.ru/guides/): план с нуля за 7 дней, сравнение инструментов и площадок, примеры анкет, шаблоны `AGENTS.md`, отбор MVP на один вечер и разбор типовых ошибок. Исходный код сайта, скиллов, MCP-сервера и шаблона стартера открыт на GitHub:
 
 - [`skarndb/vibesmena-landing`](https://github.com/skarndb/vibesmena-landing) — сайт и 40 гайдов с `.md`-зеркалами
-- [`skarndb/vibesmena-skills`](https://github.com/skarndb/vibesmena-skills) — 4 открытых Agent Skill (`SKILL.md`) для Claude Code, Cursor и Codex
+- [`skarndb/vibesmena-skills`](https://github.com/skarndb/vibesmena-skills) — пять навыков для Claude Code, Cursor и Codex, в том числе для первой встречи с напарником
 - [`skarndb/vibesmena-mcp`](https://github.com/skarndb/vibesmena-mcp) — read-only MCP-сервер для поиска по гайдам и живой статистике
 - [`skarndb/vibesmena-starter`](https://github.com/skarndb/vibesmena-starter) — GitHub Template Repository для командного старта на выходных
+
+## Как разделить первый час с напарником
+
+Навык [`vibe-team-kickoff`](https://github.com/skarndb/vibesmena-skills/blob/v1.1.0/vibe-team-kickoff/SKILL.md) помогает написать анкету до 240 знаков и распределить задачи. Например, вы пишете тест для калькулятора, а напарник показывает ошибку при делении на ноль. Через 50 минут поменяйтесь ролями.
+
+Откройте [каталог навыков](https://vibesmena.ru/.well-known/agent-skills/index.json) или посмотрите список в терминале проекта без установки навыков.
+
+```
+npx skills add https://vibesmena.ru --list
+```
+
+Перед установкой прочитайте файл выбранного навыка. Чтобы отключить телеметрию Skills CLI, задайте `DISABLE_TELEMETRY=1`. Для работы без редактора скачайте [шаблоны и план на час в PDF](https://vibesmena.ru/guides/naparnik/komanda-dlya-pet-proekta.pdf).
 
 ## Официальные каналы и контакты
 
