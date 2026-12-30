@@ -346,6 +346,7 @@ test('Every guide and idea offers a clean copyable link that never leaks visitor
     assert.equal(copiedGuide.origin + copiedGuide.pathname, url, slug);
     assert.deepEqual([...copiedGuide.searchParams.keys()], ['ref'], slug);
     assert.equal(copiedGuide.hash, '', slug);
+    assert.equal(copiedGuide.href, shares(html).find(u => u.origin === site).href, slug);
     assert.equal(guideStatus.textContent, 'Ссылка скопирована');
 
     if (slug === ideas) {
@@ -399,5 +400,25 @@ test('All 12 idea QR cards exist, are linked, and decode to unique bot sources',
     assert.equal(decoded, `${bot}?start=${expectedSource}`, id);
     assert.ok(!seen.has(decoded), decoded);
     seen.add(decoded);
+  }
+});
+
+test('Shared ideas offer a direct bot action before any copy or forward step', () => {
+  const page = 'guides/' + ideas + '/';
+  const html = read(page + 'index.html');
+  const sections = [...html.matchAll(/<section class="proposal" id="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
+  assert.equal(sections.length, 12);
+  for (const [, id, body] of sections) {
+    const start = body.match(/<nav class="idea-start"[^>]*>([\s\S]*?)<\/nav>/);
+    assert.ok(start && start.index < body.indexOf('class="use-text"'), id);
+    const action = start[1].match(/<a class="after-copy"[^>]*>/)?.[0];
+    assert.ok(action && action.includes('href="' + bot + '"') && !action.includes('hidden'), id);
+    assert.ok(start[1].includes('href="https://t.me/vibesmena"') && start[1].includes('подписка'), id);
+    const card = site + '/' + page + 'cards/' + id + '.png';
+    for (const path of [page + 'index.md', 'llms-full.txt']) {
+      const match = read(path).split('\n').filter(line => line.includes('](' + card + ')'));
+      assert.equal(match.length, 1, path + ' ' + id);
+      assert.ok(match[0].startsWith('['), 'Card is a link, not an indented code block: ' + id);
+    }
   }
 });

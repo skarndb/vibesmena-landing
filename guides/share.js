@@ -10,6 +10,12 @@
   const alias = new URL(source).searchParams.get('ref');
   if (!alias || !/^send_[a-z0-9_-]{1,48}$/.test(alias)) return;
 
+  /**
+   * @param {string} ref
+   * @param {string} anchor
+   * @param {string} label
+   * @param {string} [ariaLabel]
+   */
   function linkButton(ref, anchor, label, ariaLabel) {
     const target = new URL(page.pathname, page.origin);
     target.searchParams.set('ref', ref);
@@ -51,13 +57,13 @@
     const sendIdea = proposal.querySelector('a.send-idea');
     if (!(sendIdea instanceof HTMLAnchorElement)) continue;
     const heading = proposal.querySelector('h3');
-    const title = heading ? heading.textContent.replace(/^\s*\d+\s*/, '').trim() : id;
+    const title = heading?.textContent ? heading.textContent.replace(/^\s*\d+\s*/, '').trim() : id;
     sendIdea.after(
       linkButton(
         'send_idea_' + id,
         '#' + id,
-        'Ссылка для любого чата',
-        'Скопировать ссылку на идею «' + title + '»'
+        'Ссылка на идею',
+        'Ссылка на идею «' + title + '». Скопировать для чата'
       )
     );
   }

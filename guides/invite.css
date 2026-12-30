@@ -46,6 +46,37 @@
   border-radius: 0 1.25em 1.25em 1.25em;
   user-select: all;
 }
+/* Shared links scroll past the header. Keep the action above the longer bio
+   for the recipient and next to the copied bio for the original reader. */
+.proposal:target { display: flex; flex-direction: column; }
+.proposal:target > h3, .proposal:target > p:not(.copy-status),
+.proposal:target > .idea-start { order: -1; }
+.proposal:target > .idea-start { margin-top: 0; }
+.idea-start {
+  position: static;
+  align-self: stretch;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55em 1em;
+  margin: .75em 0;
+  font-size: 1em;
+  font-weight: 450;
+}
+.proposal:not(:target) .copy-status:empty + .idea-start { display: none; }
+.idea-start .after-copy {
+  justify-content: center;
+  padding: .68em 1em;
+  border-radius: 10px;
+  color: var(--ink);
+  background: var(--lime);
+  text-align: center;
+  text-decoration: none;
+  line-height: 1.25;
+}
+.idea-start .after-copy:hover, .idea-start .after-copy:focus-visible { background: var(--pink); }
+.idea-start span { flex: 1 1 15em; font-size: .82em; }
+@media (max-width: 580px) { .idea-start .after-copy { width: 100%; } }
 .use-text { display: flex; flex-wrap: wrap; align-items: center; gap: .5em 1em; }
 .copy:not([hidden]), .send-idea, .card-link {
   display: inline-flex;
@@ -59,13 +90,15 @@
   font-weight: 680;
   cursor: pointer;
 }
+.use-text .card-action { margin: 0; }
 .card-link {
   color: var(--ink);
   text-decoration: underline;
   text-underline-offset: .18em;
 }
 .card-link:hover, .card-link:focus-visible { color: var(--purple); }
-.proposal .share-link { flex: 1 1 100%; margin-top: .1em; }
+.proposal .share-link { flex: 0 1 auto; max-width: 100%; }
+.proposal .share-link:has(input) { flex-basis: 100%; }
 .copy { background: transparent; padding: .55em .9em; border: 2px solid var(--purple); color: var(--purple); border-radius: 10px; }
 .copy:hover, .copy:focus-visible { background: var(--purple); color: white; outline-color: var(--purple); }
 .send-idea::before {
@@ -94,10 +127,10 @@
   .workshop .intro { font-size: 1.08em; }
 }
 @media (max-width: 380px) {
-  .copy:not([hidden]), .send-idea, .card-link { flex: 1 1 100%; justify-content: flex-start; }
-  .copy:not([hidden]) { justify-content: center; }
+  .copy:not([hidden]) { flex: 1 1 100%; }
+  .use-text { row-gap: 0; }
 }
 @media print {
-  .use-text, .after-copy, .copy-status, .back, .card-link { display: none !important; }
+  .use-text, .idea-start, .after-copy, .copy-status, .back, .card-link { display: none !important; }
   .proposal { break-inside: avoid; }
 }
