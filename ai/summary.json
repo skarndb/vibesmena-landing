@@ -63,7 +63,7 @@
     "tools": [
       {
         "name": "search_vibesmena_guides",
-        "description": "Search Vibesmena's 40 Russian practical vibe-coding guides by topic or keyword."
+        "description": "Search Vibesmena's 42 Russian practical vibe-coding guides by topic or keyword."
       },
       {
         "name": "get_vibesmena_stats",
@@ -292,6 +292,22 @@
       "description": "Короткая инструкция на пять разделов с реальными командами, картой файлов, ограничениями и способом отката для запуска проекта другим человеком.",
       "url": "https://vibesmena.ru/guides/peredacha-prototipa/",
       "markdown_url": "https://vibesmena.ru/guides/peredacha-prototipa/index.md"
+    },
+    {
+      "slug": "pervyj-sozvon-s-naparnikom",
+      "title": "Первый созвон с напарником",
+      "description": "О чём договориться с напарником по пет-проекту за 15 минут. Готовое сообщение, пять вопросов, пример договорённости и вариант для переписки без созвона.",
+      "url": "https://vibesmena.ru/guides/pervyj-sozvon-s-naparnikom/",
+      "markdown_url": "https://vibesmena.ru/guides/pervyj-sozvon-s-naparnikom/index.md",
+      "topics": "первый созвон созвона с напарником напарнику встреча договориться как команды вопросы что написать переписка без звонка пет проект first call team meeting agenda kickoff chat"
+    },
+    {
+      "slug": "pet-proekt-dlya-portfolio-vdvoem",
+      "title": "Пет-проект для портфолио вдвоём",
+      "description": "Как вдвоём сделать пет-проект с ИИ для портфолио. Три идеи с разделением ролей, примеры анкет и шаблон README, где видно вклад каждого.",
+      "url": "https://vibesmena.ru/guides/pet-proekt-dlya-portfolio-vdvoem/",
+      "markdown_url": "https://vibesmena.ru/guides/pet-proekt-dlya-portfolio-vdvoem/index.md",
+      "topics": "портфолио идеи пет проект пет-проекта github readme резюме вклад проекты вдвоем для двоих командный portfolio project ideas pair github readme"
     },
     {
       "slug": "proverka-idei",

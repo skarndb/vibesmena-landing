@@ -191,6 +191,7 @@
 
 ## Читайте дальше
 
+- [Пет-проект для портфолио вдвоём](https://vibesmena.ru/guides/pet-proekt-dlya-portfolio-vdvoem/)
 - [Поиск команды и первый час вдвоём · PDF, 2 страницы](https://vibesmena.ru/guides/naparnik/komanda-dlya-pet-proekta.pdf)
 - [10 примеров анкет для поиска напарника](https://vibesmena.ru/guides/anketa-vajbkodera-primery/)
 - [Как выбрать объём первой версии](https://vibesmena.ru/guides/mvp-vecher/)
