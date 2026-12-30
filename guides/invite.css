@@ -47,7 +47,7 @@
   user-select: all;
 }
 .use-text { display: flex; flex-wrap: wrap; align-items: center; gap: .5em 1em; }
-.copy:not([hidden]), .send-idea {
+.copy:not([hidden]), .send-idea, .card-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -59,6 +59,13 @@
   font-weight: 680;
   cursor: pointer;
 }
+.card-link {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.card-link:hover, .card-link:focus-visible { color: var(--purple); }
+.proposal .share-link { flex: 1 1 100%; margin-top: .1em; }
 .copy { background: transparent; padding: .55em .9em; border: 2px solid var(--purple); color: var(--purple); border-radius: 10px; }
 .copy:hover, .copy:focus-visible { background: var(--purple); color: white; outline-color: var(--purple); }
 .send-idea::before {
@@ -87,9 +94,10 @@
   .workshop .intro { font-size: 1.08em; }
 }
 @media (max-width: 380px) {
-  .copy:not([hidden]), .send-idea { flex: 1 1 100%; }
+  .copy:not([hidden]), .send-idea, .card-link { flex: 1 1 100%; justify-content: flex-start; }
+  .copy:not([hidden]) { justify-content: center; }
 }
 @media print {
-  .use-text, .after-copy, .copy-status, .back { display: none !important; }
+  .use-text, .after-copy, .copy-status, .back, .card-link { display: none !important; }
   .proposal { break-inside: avoid; }
 }

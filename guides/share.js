@@ -10,7 +10,7 @@
   const alias = new URL(source).searchParams.get('ref');
   if (!alias || !/^send_[a-z0-9_-]{1,48}$/.test(alias)) return;
 
-  function linkButton(ref, anchor, label) {
+  function linkButton(ref, anchor, label, ariaLabel) {
     const target = new URL(page.pathname, page.origin);
     target.searchParams.set('ref', ref);
     target.hash = anchor;
@@ -19,6 +19,7 @@
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = label;
+    if (ariaLabel) button.setAttribute('aria-label', ariaLabel);
     const feedback = document.createElement('span');
     feedback.setAttribute('role', 'status');
     box.append(button, feedback);
@@ -32,7 +33,7 @@
         const input = document.createElement('input');
         input.readOnly = true;
         input.value = target.href;
-        input.setAttribute('aria-label', label);
+        input.setAttribute('aria-label', ariaLabel || label);
         feedback.textContent = 'Скопируйте ссылку вручную';
         feedback.append(input);
         input.focus();
@@ -43,4 +44,21 @@
   }
 
   guide.after(linkButton(alias, '', 'Скопировать ссылку на гайд'));
+
+  for (const proposal of document.querySelectorAll('section.proposal[id]')) {
+    const id = proposal.getAttribute('id') || '';
+    if (!/^[a-z0-9-]{1,24}$/.test(id)) continue;
+    const sendIdea = proposal.querySelector('a.send-idea');
+    if (!(sendIdea instanceof HTMLAnchorElement)) continue;
+    const heading = proposal.querySelector('h3');
+    const title = heading ? heading.textContent.replace(/^\s*\d+\s*/, '').trim() : id;
+    sendIdea.after(
+      linkButton(
+        'send_idea_' + id,
+        '#' + id,
+        'Ссылка для любого чата',
+        'Скопировать ссылку на идею «' + title + '»'
+      )
+    );
+  }
 })();
