@@ -7,14 +7,14 @@
 ## Основное и машиночитаемые источники
 
 - [Главная страница vibesmena.ru](https://vibesmena.ru/) ([Markdown](https://vibesmena.ru/index.md))
-- [English overview (vibesmena.ru/en/)](https://vibesmena.ru/en/) ([Markdown](https://vibesmena.ru/en/index.md)): English overview of @VibechangeBot and 38 guides in Russian.
+- [English overview (vibesmena.ru/en/)](https://vibesmena.ru/en/) ([Markdown](https://vibesmena.ru/en/index.md)): English overview of @VibechangeBot and 40 guides in Russian.
 - [О проекте Вайбсмена](https://vibesmena.ru/about/) ([Markdown](https://vibesmena.ru/about/index.md)): кто делает проект, принципы приватности, открытая статистика и контакты.
 - [Telegram-бот @VibechangeBot](https://t.me/VibechangeBot?start=geo_llms) — анкета, взаимные лайки и случайная компания из 3–5 человек.
 - [Telegram-канал @vibesmena](https://t.me/vibesmena): новости эксперимента и сообщества.
 - [Живая обезличенная статистика (stats.json)](https://vibesmena.ru/stats.json): актуальные цифры активности и направлений проектов.
 - [AI Discovery JSON](https://vibesmena.ru/ai/summary.json): [summary.json](https://vibesmena.ru/ai/summary.json) · [faq.json](https://vibesmena.ru/ai/faq.json) · [service.json](https://vibesmena.ru/ai/service.json) · [ai.txt](https://vibesmena.ru/.well-known/ai.txt)
-- [RSS-лента гайдов (feed.xml)](https://vibesmena.ru/feed.xml): количество материалов по практике вайбкодинга — 38.
-- [Полный текст всех материалов (llms-full.txt)](https://vibesmena.ru/llms-full.txt): весь контент сайта и 38 гайдов в одном файле Markdown.
+- [RSS-лента гайдов (feed.xml)](https://vibesmena.ru/feed.xml): количество материалов по практике вайбкодинга — 40.
+- [Полный текст всех материалов (llms-full.txt)](https://vibesmena.ru/llms-full.txt): весь контент сайта и 40 гайдов в одном файле Markdown.
 - [GitHub vibesmena-landing](https://github.com/skarndb/vibesmena-landing): исходники сайта и библиотеки гайдов.
 - [GitHub vibesmena-skills](https://github.com/skarndb/vibesmena-skills): 4 открытых Agent Skill (SKILL.md) для Claude Code, Cursor, Codex и Antigravity.
 - [GitHub vibesmena-mcp](https://github.com/skarndb/vibesmena-mcp): zero-dependency read-only MCP-сервер для поиска по гайдам и статистике.
@@ -37,7 +37,7 @@
 - [Рейдж-вайбкодинг: как остановить цикл неудачных правок](https://vibesmena.ru/guides/rage/) ([md](https://vibesmena.ru/guides/rage/index.md)): Остановите повторные правки наугад после двух неудачных попыток и переведите агента в режим диагностики. Различайте причины минимальным тестом до следующего изменения кода.
 - [Разделение проекта на двоих и троих без конфликтов](https://vibesmena.ru/guides/razdelenie-zadach/) ([md](https://vibesmena.ru/guides/razdelenie-zadach/index.md)): Правило одного владельца на файл и согласование границ до параллельной работы в отдельных ветках.
 
-## Все гайды (38)
+## Все гайды (40)
 
 - [Правила проекта для ИИ-агента (AGENTS.md)](https://vibesmena.ru/guides/agents-md/): Инструкция и рабочий шаблон AGENTS.md для вайбкодинга на русском: отличие от CLAUDE.md и .cursorrules, 4 обязательных блока, частые ошибки и проверка в паре.
 - [Граничные случаи подбора пар и голосования](https://vibesmena.ru/guides/algoritm-par-i-golosovaniya/): Проверка алгоритмов разбиения на пары и подсчёта голосов на идентификаторах, нечётных группах, нулевой сумме и ничьей.
@@ -55,11 +55,13 @@
 - [Порядок ответов в живом поиске и отмена устаревших запросов](https://vibesmena.ru/guides/gonka-poiska/): Как отбрасывать устаревшие ответы при быстром вводе и очистке поля с помощью счётчика запросов и AbortController.
 - [Границы правки и проверка diff после ИИ](https://vibesmena.ru/guides/granicy-pravki/): Задайте список разрешённых файлов, запреты и критерий приёмки до запуска агента. Проверяйте diff построчно, чтобы принять только целевое изменение.
 - [12 идей пет-проектов с ИИ на выходные](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/): Что собрать за выходные? Идеи для двоих без опыта. Выберите проект с ИИ из 12 примеров, от игры до Telegram-бота, и отправьте другу приглашение.
+- [Как найти команду на хакатон с нуля](https://vibesmena.ru/guides/komanda-na-hakaton/): Где искать команду на онлайн-хакатон, что написать о себе в чате и анкете до 240 знаков, как за 15 минут распределить роли и не потерять регистрацию.
 - [Контракт данных JSON до готовности сервера](https://vibesmena.ru/guides/kontrakt-json/): Фиксация обязательных и необязательных полей JSON, а также поведения при пустом и некорректном ответе до интеграции интерфейса с сервером.
 - [Мастер-промпт для плана проекта с ИИ](https://vibesmena.ru/guides/master-prompt/): Зафиксируйте границы, допущения, этапы и главный риск до написания кода. Готовый шаблон запроса останавливает ИИ-агента до согласования плана.
 - [Сокращение бага до минимального воспроизводимого примера](https://vibesmena.ru/guides/minimalnyj-primer/): Отсеките лишние экраны, стили и логи, чтобы передать ИИ или напарнику короткий воспроизводимый пример с контрольной парой тестов.
 - [Поиск переполнения и проверка вёрстки на ширине 320 px](https://vibesmena.ru/guides/mobilnaya-verstka/): Воспроизведение горизонтального переполнения на узком экране, поиск проблемного элемента без скрытия прокрутки и контроль размера интерактивных элементов.
 - [Отбор объёма первой версии проекта](https://vibesmena.ru/guides/mvp-vecher/): Как собрать рабочий MVP за вечер с помощью ИИ: таблица «ядро vs отложено», тайминг на 4 часа, промпт для отсечения лишнего и проверка в паре.
+- [Напарник для изучения программирования и ИИ](https://vibesmena.ru/guides/naparnik-dlya-obucheniya/): Где найти напарника для учёбы и первых пет-проектов с ИИ без опыта. Правила совместного ритма, план на 4 недели и 3 примера анкет до 240 знаков.
 - [Где найти команду для пет-проекта с ИИ](https://vibesmena.ru/guides/naparnik/): Где найти напарника для вайбкодинга без опыта, что написать в чате и анкете. Шаблон объявления «Ищу команду» и план первого часа вдвоём в PDF.
 - [Передача контекста проекта в новый чат](https://vibesmena.ru/guides/novyj-chat/): Перенесите проверенные решения, отклонённые попытки и единственный следующий шаг короткой запиской. Чистый чат убирает накопленный шум без потери рабочего состояния.
 - [Разделение пустого ответа 200, ошибки HTTP и обрыва сети](https://vibesmena.ru/guides/oshibki-otveta/): Как разделить пустой массив, отказ HTTP и потерю соединения в клиенте, чтобы интерфейс не скрывал сбои.

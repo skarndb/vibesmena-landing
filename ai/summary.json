@@ -62,7 +62,7 @@
     "tools": [
       {
         "name": "search_vibesmena_guides",
-        "description": "Search Vibesmena's 38 Russian practical vibe-coding guides by topic or keyword."
+        "description": "Search Vibesmena's 40 Russian practical vibe-coding guides by topic or keyword."
       },
       {
         "name": "get_vibesmena_stats",
@@ -188,6 +188,13 @@
       "markdown_url": "https://vibesmena.ru/guides/idei-pet-proektov-s-ii/index.md"
     },
     {
+      "slug": "komanda-na-hakaton",
+      "title": "Как найти команду на хакатон с нуля",
+      "description": "Где искать команду на онлайн-хакатон, что написать о себе в чате и анкете до 240 знаков, как за 15 минут распределить роли и не потерять регистрацию.",
+      "url": "https://vibesmena.ru/guides/komanda-na-hakaton/",
+      "markdown_url": "https://vibesmena.ru/guides/komanda-na-hakaton/index.md"
+    },
+    {
       "slug": "kontrakt-json",
       "title": "Контракт данных JSON до готовности сервера",
       "description": "Фиксация обязательных и необязательных полей JSON, а также поведения при пустом и некорректном ответе до интеграции интерфейса с сервером.",
@@ -221,6 +228,13 @@
       "description": "Как собрать рабочий MVP за вечер с помощью ИИ: таблица «ядро vs отложено», тайминг на 4 часа, промпт для отсечения лишнего и проверка в паре.",
       "url": "https://vibesmena.ru/guides/mvp-vecher/",
       "markdown_url": "https://vibesmena.ru/guides/mvp-vecher/index.md"
+    },
+    {
+      "slug": "naparnik-dlya-obucheniya",
+      "title": "Напарник для изучения программирования и ИИ",
+      "description": "Где найти напарника для учёбы и первых пет-проектов с ИИ без опыта. Правила совместного ритма, план на 4 недели и 3 примера анкет до 240 знаков.",
+      "url": "https://vibesmena.ru/guides/naparnik-dlya-obucheniya/",
+      "markdown_url": "https://vibesmena.ru/guides/naparnik-dlya-obucheniya/index.md"
     },
     {
       "slug": "naparnik",

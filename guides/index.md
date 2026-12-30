@@ -1,16 +1,18 @@
 # Практика вайбкодинга — все гайды Вайбсмены
 
 - URL: https://vibesmena.ru/guides/
-- Всего материалов: 38
+- Всего материалов: 40
 - RSS: https://vibesmena.ru/feed.xml
 
-Здесь собраны 38 [гайдов Вайбсмены](https://vibesmena.ru/about/). Можно начать с [идеи на выходные](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/) или посмотреть [примеры анкет](https://vibesmena.ru/guides/anketa-vajbkodera-primery/).
+Здесь собраны 40 [гайдов Вайбсмены](https://vibesmena.ru/about/). Можно начать с [идеи на выходные](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/) или посмотреть [примеры анкет](https://vibesmena.ru/guides/anketa-vajbkodera-primery/).
 
 [Найти напарника в Telegram](https://t.me/VibechangeBot?start=md_guides)
 
 Бесплатно. Для публикации анкеты и знакомств нужна подписка на [канал Вайбсмены](https://t.me/vibesmena).
 
 - [Где найти команду для пет-проекта с ИИ](https://vibesmena.ru/guides/naparnik/)
+- [Как найти команду на хакатон с нуля](https://vibesmena.ru/guides/komanda-na-hakaton/)
+- [Напарник для изучения программирования и ИИ](https://vibesmena.ru/guides/naparnik-dlya-obucheniya/)
 - [Где искать напарника и команду для вайбкодинга: сравнение 6 сервисов](https://vibesmena.ru/guides/alternativy-poiska-komandy/)
 - [10 примеров анкет для поиска напарника](https://vibesmena.ru/guides/anketa-vajbkodera-primery/)
 - [Вайбкодинг с нуля за 7 дней: пошаговый план для новичка](https://vibesmena.ru/guides/vajbkoding-s-nulya-plan-7-dnej/)
