@@ -84,6 +84,7 @@
 
 ## Читайте дальше
 
+- [План первого часа с напарником (генератор на 60 минут)](https://vibesmena.ru/guides/plan-pervogo-chasa/)
 - [Пет-проект с ИИ без программирования: 4 роли для новичка](https://vibesmena.ru/guides/pet-proekt-bez-koda-s-ii/)
 - [10 примеров анкет для поиска напарника](https://vibesmena.ru/guides/anketa-vajbkodera-primery/)
 - [Где найти команду для пет-проекта и план на первый час (PDF)](https://vibesmena.ru/guides/naparnik/)

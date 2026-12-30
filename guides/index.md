@@ -1,21 +1,23 @@
 # Практика вайбкодинга — все гайды Вайбсмены
 
 - URL: https://vibesmena.ru/guides/
-- Всего материалов: 44
+- Всего материалов: 46
 - RSS: https://vibesmena.ru/feed.xml
 
-Здесь собраны 44 [гайда Вайбсмены](https://vibesmena.ru/about/). Можно начать с [конструктора анкеты](https://vibesmena.ru/guides/konstruktor-ankety/), [идеи на выходные](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/) или посмотреть [примеры анкет](https://vibesmena.ru/guides/anketa-vajbkodera-primery/).
+Здесь собраны 46 [гайдов Вайбсмены](https://vibesmena.ru/about/). Можно начать с [конструктора анкеты](https://vibesmena.ru/guides/konstruktor-ankety/), [генератора плана первого часа](https://vibesmena.ru/guides/plan-pervogo-chasa/) или [идей на выходные](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/).
 
 [Найти напарника в Telegram](https://t.me/VibechangeBot?start=md_guides)
 
 Бесплатно. Для публикации анкеты и знакомств нужна подписка на [канал Вайбсмены](https://t.me/vibesmena).
 
+- [План первого часа с напарником: генератор смены на 60 минут](https://vibesmena.ru/guides/plan-pervogo-chasa/)
 - [Конструктор анкеты для поиска напарника и команды (до 240 знаков)](https://vibesmena.ru/guides/konstruktor-ankety/)
 - [Пет-проект с ИИ без программирования: 4 роли для новичка](https://vibesmena.ru/guides/pet-proekt-bez-koda-s-ii/)
 - [Где найти команду для пет-проекта с ИИ](https://vibesmena.ru/guides/naparnik/)
 - [Пет-проект для портфолио вдвоём](https://vibesmena.ru/guides/pet-proekt-dlya-portfolio-vdvoem/)
 - [Первый созвон с напарником по пет-проекту](https://vibesmena.ru/guides/pervyj-sozvon-s-naparnikom/)
 - [Как найти команду на хакатон с нуля](https://vibesmena.ru/guides/komanda-na-hakaton/)
+- [8 идей для хакатона с ИИ за 24–48 часов](https://vibesmena.ru/guides/idei-dlya-hakatona-s-ii/)
 - [Напарник для изучения программирования и ИИ](https://vibesmena.ru/guides/naparnik-dlya-obucheniya/)
 - [Где искать напарника и команду для вайбкодинга: сравнение 6 сервисов](https://vibesmena.ru/guides/alternativy-poiska-komandy/)
 - [10 примеров анкет для поиска напарника](https://vibesmena.ru/guides/anketa-vajbkodera-primery/)

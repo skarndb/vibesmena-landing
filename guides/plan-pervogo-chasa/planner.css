@@ -1,0 +1,215 @@
+.shift-planner {
+  margin: 1.8em 0 2.2em;
+  padding: 1.35em 1.25em;
+  border: 2px solid var(--ink);
+  border-radius: 18px;
+  background: #fffdf8;
+}
+.shift-planner h2 {
+  margin: 0 0 .35em;
+  font-size: 1.45em;
+}
+.planner-note {
+  margin: 0 0 1.2em;
+  font-size: .9em;
+  opacity: .85;
+}
+.planner-group {
+  margin: 0 0 1.15em;
+}
+.planner-label {
+  display: block;
+  margin: 0 0 .5em;
+  font-weight: 720;
+  font-size: .96em;
+}
+.planner-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45em;
+}
+.planner-options label {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+.planner-options input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+.planner-options span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .42em .8em;
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  background: white;
+  font-size: .9em;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.planner-options input:checked + span {
+  background: var(--purple);
+  border-color: var(--purple);
+  color: white;
+}
+.planner-options input:focus-visible + span {
+  outline: 3px solid var(--pink);
+  outline-offset: 2px;
+}
+.planner-input {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 46px;
+  padding: .55em .8em;
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  font: inherit;
+  font-size: .96em;
+  background: white;
+  color: var(--ink);
+}
+.planner-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4em;
+  margin-top: .5em;
+}
+.planner-chips .chip {
+  min-height: 38px;
+  padding: .3em .7em;
+  border: 1.5px dashed var(--purple);
+  border-radius: 999px;
+  background: #f3ecff;
+  color: var(--ink);
+  font: inherit;
+  font-size: .84em;
+  font-weight: 600;
+  cursor: pointer;
+}
+.planner-chips .chip:hover,
+.planner-chips .chip:focus-visible {
+  background: var(--lime);
+  border-style: solid;
+}
+.planner-result {
+  margin-top: 1.3em;
+  padding-top: 1.1em;
+  border-top: 2px solid var(--ink);
+}
+.planner-result-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .4em 1em;
+  margin-bottom: .45em;
+}
+.planner-md-wrap {
+  margin: 0 0 .85em;
+  padding: .95em 1.05em;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  background: #f8f5ff;
+  color: var(--ink);
+  overflow-x: auto;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.planner-md-wrap output {
+  display: block;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .86em;
+  line-height: 1.48;
+}
+.planner-count {
+  font-size: .88em;
+  font-weight: 720;
+  font-variant-numeric: tabular-nums;
+  padding: .15em .55em;
+  border-radius: 999px;
+  background: var(--lime);
+  color: var(--ink);
+}
+.planner-count[data-over="true"] {
+  background: var(--pink);
+}
+.planner-invite-box {
+  background: #f3ecff;
+  color: var(--ink);
+  border: none;
+  padding: .9em 1.05em;
+  margin: 0 0 .7em;
+  border-radius: 0 1.25em 1.25em 1.25em;
+  user-select: all;
+}
+.planner-invite-box output {
+  display: block;
+  font-size: 1em;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.planner-status {
+  margin: 0 0 .7em;
+  font-size: .88em;
+  min-height: 1.2em;
+}
+.planner-status:empty {
+  display: none;
+}
+.planner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55em .85em;
+  margin-bottom: 1em;
+}
+.planner-actions .after-copy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: .62em 1em;
+  border-radius: 10px;
+  background: var(--lime);
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+.planner-actions .after-copy:hover,
+.planner-actions .after-copy:focus-visible {
+  background: var(--pink);
+}
+.planner-secondary {
+  min-height: 46px;
+  padding: .55em .9em;
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: .9em;
+  font-weight: 650;
+  cursor: pointer;
+}
+.planner-secondary:hover,
+.planner-secondary:focus-visible {
+  background: #f3ecff;
+}
+.planner-consent {
+  margin: .4em 0 0;
+  font-size: .82em;
+}
+@media (max-width: 580px) {
+  .shift-planner { padding: 1.05em .95em; }
+  .planner-actions > * { width: 100%; box-sizing: border-box; text-align: center; }
+}
+@media print {
+  .shift-planner { display: none !important; }
+}

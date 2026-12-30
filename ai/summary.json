@@ -63,7 +63,7 @@
     "tools": [
       {
         "name": "search_vibesmena_guides",
-        "description": "Search Vibesmena's 44 Russian practical vibe-coding guides by topic or keyword."
+        "description": "Search Vibesmena's 46 Russian practical vibe-coding guides by topic or keyword."
       },
       {
         "name": "get_vibesmena_stats",
@@ -182,6 +182,14 @@
       "description": "Задайте список разрешённых файлов, запреты и критерий приёмки до запуска агента. Проверяйте diff построчно, чтобы принять только целевое изменение.",
       "url": "https://vibesmena.ru/guides/granicy-pravki/",
       "markdown_url": "https://vibesmena.ru/guides/granicy-pravki/index.md"
+    },
+    {
+      "slug": "idei-dlya-hakatona-s-ii",
+      "title": "8 идей для хакатона с ИИ за 24–48 часов",
+      "description": "Восемь компактных идей для онлайн-хакатона с ИИ: понятные роли для 2–3 человек, что показать на демо за 60 секунд, чек-лист питча и 4 шаблона объявлений о поиске команды.",
+      "url": "https://vibesmena.ru/guides/idei-dlya-hakatona-s-ii/",
+      "markdown_url": "https://vibesmena.ru/guides/idei-dlya-hakatona-s-ii/index.md",
+      "topics": "идеи для хакатона хакатон 24 48 часов что сделать на хакатоне демо питч жюри роли новичку команда hackathon ideas pitch demo 48h roles"
     },
     {
       "slug": "idei-pet-proektov-s-ii",
@@ -324,6 +332,14 @@
       "url": "https://vibesmena.ru/guides/pet-proekt-dlya-portfolio-vdvoem/",
       "markdown_url": "https://vibesmena.ru/guides/pet-proekt-dlya-portfolio-vdvoem/index.md",
       "topics": "портфолио идеи пет проект пет-проекта github readme резюме вклад проекты вдвоем для двоих командный portfolio project ideas pair github readme"
+    },
+    {
+      "slug": "plan-pervogo-chasa",
+      "title": "План первого часа с напарником",
+      "description": "Соберите план на 60 минут для пет-проекта, хакатона или учебной пары: 4 таймбокса, непересекающиеся файлы для 2–3 человек, чек-лист в Markdown и короткое приглашение до 240 знаков.",
+      "url": "https://vibesmena.ru/guides/plan-pervogo-chasa/",
+      "markdown_url": "https://vibesmena.ru/guides/plan-pervogo-chasa/index.md",
+      "topics": "план первого часа 60 минут генератор смены разделить файлы задачи роли вдвоём втроём без созвона переписка markdown шаблон тайминг first hour shift planner kickoff timer roles"
     },
     {
       "slug": "proverka-idei",
