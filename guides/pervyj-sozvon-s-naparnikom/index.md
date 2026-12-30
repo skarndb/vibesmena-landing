@@ -88,6 +88,7 @@
 
 ## Читайте дальше
 
+- [План первого часа с напарником (генератор на 60 минут)](https://vibesmena.ru/guides/plan-pervogo-chasa/)
 - [Три пет-проекта для портфолио вдвоём](https://vibesmena.ru/guides/pet-proekt-dlya-portfolio-vdvoem/)
 - [Напарник для учёбы и задача на Python](https://vibesmena.ru/guides/naparnik-dlya-obucheniya/)
 - [Как найти команду на хакатон](https://vibesmena.ru/guides/komanda-na-hakaton/)

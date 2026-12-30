@@ -70,6 +70,8 @@
 
 ## Читайте дальше
 
+- [8 идей для хакатона с ИИ за 24–48 часов](https://vibesmena.ru/guides/idei-dlya-hakatona-s-ii/)
+- [План первого часа с напарником (генератор на 60 минут)](https://vibesmena.ru/guides/plan-pervogo-chasa/)
 - [Конструктор анкеты и объявления до 240 знаков](https://vibesmena.ru/guides/konstruktor-ankety/)
 - [Где найти команду для пет-проекта с ИИ](https://vibesmena.ru/guides/naparnik/)
 - [Разделение проекта на двоих и троих без конфликтов](https://vibesmena.ru/guides/razdelenie-zadach/)

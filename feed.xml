@@ -8,6 +8,13 @@
     <lastBuildDate>Wed, 30 Dec 2026 00:18:02 GMT</lastBuildDate>
     <atom:link href="https://vibesmena.ru/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>План первого часа с напарником</title>
+      <link>https://vibesmena.ru/guides/plan-pervogo-chasa/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/plan-pervogo-chasa/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Соберите план на 60 минут для пет-проекта, хакатона или учебной пары: 4 таймбокса, непересекающиеся файлы для 2–3 человек, чек-лист в Markdown и короткое приглашение до 240 знаков.</description>
+    </item>
+    <item>
       <title>Пет-проект для портфолио вдвоём</title>
       <link>https://vibesmena.ru/guides/pet-proekt-dlya-portfolio-vdvoem/</link>
       <guid isPermaLink="true">https://vibesmena.ru/guides/pet-proekt-dlya-portfolio-vdvoem/</guid>
@@ -48,6 +55,13 @@
       <guid isPermaLink="true">https://vibesmena.ru/guides/komanda-na-hakaton/</guid>
       <pubDate>Wed, 30 Dec 2026 09:00:00 GMT</pubDate>
       <description>Где искать команду на онлайн-хакатон, что написать о себе в чате и анкете до 240 знаков, как за 15 минут распределить роли и не потерять регистрацию.</description>
+    </item>
+    <item>
+      <title>8 идей для хакатона с ИИ за 24–48 часов</title>
+      <link>https://vibesmena.ru/guides/idei-dlya-hakatona-s-ii/</link>
+      <guid isPermaLink="true">https://vibesmena.ru/guides/idei-dlya-hakatona-s-ii/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Восемь компактных идей для онлайн-хакатона с ИИ: понятные роли для 2–3 человек, что показать на демо за 60 секунд, чек-лист питча и 4 шаблона объявлений о поиске команды.</description>
     </item>
     <item>
       <title>Инструменты для вайбкодинга в 2026: сравнение 6 сервисов</title>

@@ -126,7 +126,7 @@ test('No-code checklist template is downloadable with distinct bot and site tags
   assert.ok(tpl.includes('подписка') && tpl.includes('https://t.me/vibesmena'));
 
   const { guides } = JSON.parse(read('ai/summary.json'));
-  assert.equal(guides.length, 44);
+  assert.equal(guides.length, 46);
   const tools = new Map();
   runInNewContext(read('webmcp.js'), {
     window: {},

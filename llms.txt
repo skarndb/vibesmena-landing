@@ -7,13 +7,13 @@
 ## Основное и машиночитаемые источники
 
 - [Главная страница vibesmena.ru](https://vibesmena.ru/) ([Markdown](https://vibesmena.ru/index.md))
-- [English overview (vibesmena.ru/en/)](https://vibesmena.ru/en/) ([Markdown](https://vibesmena.ru/en/index.md)): English overview of @VibechangeBot and 44 guides in Russian.
+- [English overview (vibesmena.ru/en/)](https://vibesmena.ru/en/) ([Markdown](https://vibesmena.ru/en/index.md)): English overview of @VibechangeBot and 46 guides in Russian.
 - [О проекте Вайбсмена](https://vibesmena.ru/about/) ([Markdown](https://vibesmena.ru/about/index.md)): кто делает проект, принципы приватности, открытая статистика и контакты.
 - [Telegram-бот @VibechangeBot](https://t.me/VibechangeBot?start=geo_llms) — анкета, взаимные лайки и случайная компания из 3–5 человек.
 - [Telegram-канал @vibesmena](https://t.me/vibesmena): новости эксперимента и сообщества.
 - [Живая обезличенная статистика (stats.json)](https://vibesmena.ru/stats.json): актуальные цифры активности и направлений проектов.
 - [AI Discovery JSON](https://vibesmena.ru/ai/summary.json): [summary.json](https://vibesmena.ru/ai/summary.json) · [faq.json](https://vibesmena.ru/ai/faq.json) · [service.json](https://vibesmena.ru/ai/service.json) · [ai.txt](https://vibesmena.ru/.well-known/ai.txt)
-- [RSS-лента гайдов (feed.xml)](https://vibesmena.ru/feed.xml): количество материалов по практике вайбкодинга — 44.
+- [RSS-лента гайдов (feed.xml)](https://vibesmena.ru/feed.xml): количество материалов по практике вайбкодинга — 46.
 - [Полный текст всех материалов (llms-full.txt)](https://vibesmena.ru/llms-full.txt): материалы сайта и все гайды в одном файле Markdown.
 - [GitHub vibesmena-landing](https://github.com/skarndb/vibesmena-landing): исходники сайта и библиотеки гайдов.
 - [Каталог Agent Skills](https://vibesmena.ru/.well-known/agent-skills/index.json) · [Исходники навыков](https://github.com/skarndb/vibesmena-skills) — подготовка анкеты, первый час вдвоём, план MVP и передача задачи.
@@ -37,7 +37,7 @@
 - [Рейдж-вайбкодинг: как остановить цикл неудачных правок](https://vibesmena.ru/guides/rage/) ([md](https://vibesmena.ru/guides/rage/index.md)): Остановите повторные правки наугад после двух неудачных попыток и переведите агента в режим диагностики. Различайте причины минимальным тестом до следующего изменения кода.
 - [Разделение проекта на двоих и троих без конфликтов](https://vibesmena.ru/guides/razdelenie-zadach/) ([md](https://vibesmena.ru/guides/razdelenie-zadach/index.md)): Правило одного владельца на файл и согласование границ до параллельной работы в отдельных ветках.
 
-## Все гайды (44)
+## Все гайды (46)
 
 - [Правила проекта для ИИ-агента (AGENTS.md)](https://vibesmena.ru/guides/agents-md/): Инструкция и рабочий шаблон AGENTS.md для вайбкодинга на русском: отличие от CLAUDE.md и .cursorrules, 4 обязательных блока, частые ошибки и проверка в паре.
 - [Граничные случаи подбора пар и голосования](https://vibesmena.ru/guides/algoritm-par-i-golosovaniya/): Проверка алгоритмов разбиения на пары и подсчёта голосов на идентификаторах, нечётных группах, нулевой сумме и ничьей.
@@ -54,6 +54,7 @@
 - [GitHub Pages + домен .ru и HTTPS в РФ без Cloudflare](https://vibesmena.ru/guides/github-pages-ssl-rf/): Практическая инструкция из реального опыта запуска vibesmena.ru: как привязать домен .ru (Reg.ru) к GitHub Pages, включить Enforce HTTPS, обойти залипание DNS-кэша и сохранить доступность из России без Cloudflare.
 - [Порядок ответов в живом поиске и отмена устаревших запросов](https://vibesmena.ru/guides/gonka-poiska/): Как отбрасывать устаревшие ответы при быстром вводе и очистке поля с помощью счётчика запросов и AbortController.
 - [Границы правки и проверка diff после ИИ](https://vibesmena.ru/guides/granicy-pravki/): Задайте список разрешённых файлов, запреты и критерий приёмки до запуска агента. Проверяйте diff построчно, чтобы принять только целевое изменение.
+- [8 идей для хакатона с ИИ за 24–48 часов](https://vibesmena.ru/guides/idei-dlya-hakatona-s-ii/): Восемь компактных идей для онлайн-хакатона с ИИ: понятные роли для 2–3 человек, что показать на демо за 60 секунд, чек-лист питча и 4 шаблона объявлений о поиске команды.
 - [12 идей пет-проектов с ИИ на выходные](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/): Что собрать за выходные? Идеи для двоих без опыта. Выберите проект с ИИ из 12 примеров, от игры до Telegram-бота, и отправьте другу приглашение.
 - [Как найти команду на хакатон с нуля](https://vibesmena.ru/guides/komanda-na-hakaton/): Где искать команду на онлайн-хакатон, что написать о себе в чате и анкете до 240 знаков, как за 15 минут распределить роли и не потерять регистрацию.
 - [Конструктор анкеты до 240 знаков](https://vibesmena.ru/guides/konstruktor-ankety/): Соберите короткое объявление до 240 знаков для поиска напарника или команды на пет-проект, хакатон и учёбу с ИИ. Счётчик символов и 5 готовых шаблонов.
@@ -73,6 +74,7 @@
 - [Первый созвон с напарником](https://vibesmena.ru/guides/pervyj-sozvon-s-naparnikom/): О чём договориться с напарником по пет-проекту за 15 минут. Готовое сообщение, пять вопросов, пример договорённости и вариант для переписки без созвона.
 - [Пет-проект с ИИ без кода](https://vibesmena.ru/guides/pet-proekt-bez-koda-s-ii/): Как сделать пет-проект с ИИ без опыта программирования. Четыре реальные роли без кода, три примера анкет до 240 знаков и чек-лист проверки за 10 минут.
 - [Пет-проект для портфолио вдвоём](https://vibesmena.ru/guides/pet-proekt-dlya-portfolio-vdvoem/): Как вдвоём сделать пет-проект с ИИ для портфолио. Три идеи с разделением ролей, примеры анкет и шаблон README, где видно вклад каждого.
+- [План первого часа с напарником](https://vibesmena.ru/guides/plan-pervogo-chasa/): Соберите план на 60 минут для пет-проекта, хакатона или учебной пары: 4 таймбокса, непересекающиеся файлы для 2–3 человек, чек-лист в Markdown и короткое приглашение до 240 знаков.
 - [Ручная проверка идеи до написания кода](https://vibesmena.ru/guides/proverka-idei/): Проверьте понятность сценария и формулировок вручную до открытия редактора кода. Отделите ошибки самой идеи от ошибок будущей реализации.
 - [Проверка тестов от ИИ намеренной поломкой](https://vibesmena.ru/guides/proverka-testa/): Внесите контролируемую ошибку в отдельной проверочной копии, чтобы убедиться, что тесты действительно ловят сбой на границах правил.
 - [Рейдж-вайбкодинг: как остановить цикл неудачных правок](https://vibesmena.ru/guides/rage/): Остановите повторные правки наугад после двух неудачных попыток и переведите агента в режим диагностики. Различайте причины минимальным тестом до следующего изменения кода.
