@@ -74,7 +74,7 @@
 
 ## Гайды по вайбкодингу
 
-Собрали 38 практических гайдов: от плана с нуля за 7 дней, выбора площадки, инструментов и примеров анкет до файла `AGENTS.md`, отбора MVP и деплоя на GitHub Pages в РФ.
+Собрали 40 практических гайдов: от плана с нуля за 7 дней, выбора площадки, инструментов и примеров анкет до файла `AGENTS.md`, отбора MVP и деплоя на GitHub Pages в РФ.
 
 - [Где найти напарника для вайбкодинга, если вы только начинаете](https://vibesmena.ru/guides/naparnik/)
 - [Где искать напарника и команду для вайбкодинга: сравнение 6 сервисов](https://vibesmena.ru/guides/alternativy-poiska-komandy/)
@@ -84,7 +84,7 @@
 - [12 идей пет-проектов с ИИ на выходные](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/)
 - [Правила проекта для ИИ-агента (AGENTS.md)](https://vibesmena.ru/guides/agents-md/)
 - [GitHub Pages + домен .ru и HTTPS в РФ без Cloudflare](https://vibesmena.ru/guides/github-pages-ssl-rf/)
- [Все гайды (38)](https://vibesmena.ru/guides/)
+ [Все гайды (40)](https://vibesmena.ru/guides/)
 
 ## Условия участия
 
