@@ -26,9 +26,9 @@
 
 ## Редакция библиотеки гайдов
 
-Команда Вайбсмены ведёт открытую базу из [42 практических гайдов по вайбкодингу](https://vibesmena.ru/guides/): план с нуля за 7 дней, сравнение инструментов и площадок, примеры анкет, шаблоны `AGENTS.md`, отбор MVP на один вечер и разбор типовых ошибок. Исходный код сайта, скиллов, MCP-сервера и шаблона стартера открыт на GitHub:
+Команда Вайбсмены ведёт открытую базу из [44 практических гайдов по вайбкодингу](https://vibesmena.ru/guides/): конструктор анкеты до 240 знаков, роли без программирования, план с нуля за 7 дней, сравнение инструментов и площадок, шаблоны `AGENTS.md`, отбор MVP на один вечер и разбор типовых ошибок. Исходный код сайта, скиллов, MCP-сервера и шаблона стартера открыт на GitHub:
 
-- [`skarndb/vibesmena-landing`](https://github.com/skarndb/vibesmena-landing) — сайт и 42 гайда с `.md`-зеркалами
+- [`skarndb/vibesmena-landing`](https://github.com/skarndb/vibesmena-landing) — сайт и 44 гайда с `.md`-зеркалами
 - [`skarndb/vibesmena-skills`](https://github.com/skarndb/vibesmena-skills) — пять навыков для Claude Code, Cursor и Codex, в том числе для первой встречи с напарником
 - [`skarndb/vibesmena-mcp`](https://github.com/skarndb/vibesmena-mcp) — read-only MCP-сервер для поиска по гайдам и живой статистике
 - [`skarndb/vibesmena-starter`](https://github.com/skarndb/vibesmena-starter) — GitHub Template Repository для командного старта на выходных

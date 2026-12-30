@@ -102,6 +102,6 @@
 
 Начать можно вдвоём. Пока один собирает первую версию с ИИ, второй проверяет её на конкретном примере. Если вас трое, третий может показать результат тому, для кого вы его делаете.
 
-Если трудно начать, возьмите [короткий пример анкеты](https://vibesmena.ru/guides/anketa-vajbkodera-primery/) или выберите [идею с планом на двоих](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/).
+Если трудно начать, соберите текст в [конструкторе анкеты до 240 знаков](https://vibesmena.ru/guides/konstruktor-ankety/), посмотрите [4 роли без программирования](https://vibesmena.ru/guides/pet-proekt-bez-koda-s-ii/), возьмите [короткий пример анкеты](https://vibesmena.ru/guides/anketa-vajbkodera-primery/) или выберите [идею с планом на двоих](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/).
 
 Уже знаете, что хотите попробовать вдвоём? Опишите первую задачу в [@VibechangeBot](https://t.me/VibechangeBot?start=md_partner). Для публикации анкеты и знакомств нужна подписка на [канал Вайбсмены](https://t.me/vibesmena). Все остальные материалы собраны в [библиотеке гайдов](https://vibesmena.ru/guides/).

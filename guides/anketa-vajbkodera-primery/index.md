@@ -85,6 +85,8 @@
 
 ## Читайте дальше
 
+- [Конструктор анкеты до 240 знаков](https://vibesmena.ru/guides/konstruktor-ankety/)
+- [Пет-проект с ИИ без программирования: 4 роли](https://vibesmena.ru/guides/pet-proekt-bez-koda-s-ii/)
 - [Поиск команды и первый час вдвоём · PDF, 2 страницы](https://vibesmena.ru/guides/naparnik/komanda-dlya-pet-proekta.pdf)
 - [12 идей пет-проектов с ИИ на выходные](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/)
 - [Где найти напарника для вайбкодинга](https://vibesmena.ru/guides/naparnik/)

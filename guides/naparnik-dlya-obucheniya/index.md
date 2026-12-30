@@ -82,6 +82,8 @@ assert split_bill(600, 3) == 200
 
 ## Читайте дальше
 
+- [Конструктор анкеты до 240 знаков](https://vibesmena.ru/guides/konstruktor-ankety/)
+- [Пет-проект с ИИ без программирования](https://vibesmena.ru/guides/pet-proekt-bez-koda-s-ii/)
 - [Вайбкодинг с нуля за 7 дней: пошаговый план для новичка](https://vibesmena.ru/guides/vajbkoding-s-nulya-plan-7-dnej/)
 - [10 примеров анкет для поиска напарника](https://vibesmena.ru/guides/anketa-vajbkodera-primery/)
 - [12 идей пет-проектов с ИИ на выходные](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/)
