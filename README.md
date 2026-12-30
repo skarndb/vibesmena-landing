@@ -35,6 +35,8 @@
 
 У каждого гайда своя картинка 1200 × 630 для предпросмотра и короткая метка `send_…`. При пересылке не добавляйте в адрес текст анкеты или параметры исходного визита. Получатель выбирает, открывать ли бота.
 
+После обновления публичной статистики повторите `node --test`. У каждой страницы в Markdown должна остаться своя метка `md_…`, а у ссылок на бота в `llms.txt` и `llms-full.txt` — `geo_llms`. Проверка также сверяет вопросы с JSON-LD на исходных страницах и количество гайдов с каталогом.
+
 ---
 
 **English summary:** Vibesmena (`vibesmena.ru`, Telegram bot `@VibechangeBot`) is a free Russian-language matching bot for vibe coding — helping beginners and builders find a coding partner (mutual likes) or a random group of 3–5 people to build AI-assisted projects together with Cursor, Claude Code, Codex, or Gemini. No prior coding experience or project idea required.

@@ -3,7 +3,7 @@
 - URL: https://vibesmena.ru/guides/github-pages-ssl-rf/
 - Опубликовано: 2026-12-25 · Обновлено: 2026-12-25
 - Описание: Практическая инструкция из реального опыта запуска vibesmena.ru: как привязать домен .ru (Reg.ru) к GitHub Pages, включить Enforce HTTPS, обойти залипание DNS-кэша и сохранить доступность из России без Cloudflare.
-- Telegram-бот: https://t.me/VibechangeBot
+- Telegram-бот: https://t.me/VibechangeBot?start=md_github-pages-ssl-rf
 
 **Короткий ответ**
 
@@ -40,14 +40,14 @@ dig +short CNAME www.vashdomen.ru @8.8.8.8
 
 ## Частые вопросы (FAQ)
 
-**Q:** Почему GitHub Pages выдаёт NotServedByPagesError после смены DNS у регистратора?
+**Почему GitHub Pages выдаёт NotServedByPagesError после смены DNS у регистратора?**
 
 Чаще всего виноват старый TTL прежней A-записи (например, 6–24 часа) или забытая лишняя A/AAAA-запись. Пока резолверы Google/Cloudflare/GitHub хранят старый IP, выпуск сертификата Let's Encrypt не стартует. Удалите старые записи, оставьте ровно 4 A-записи GitHub Pages и сбросьте кэш на dns.google/cache.
 
-**Q:** Доступны ли сайты на GitHub Pages из России без VPN?
+**Доступны ли сайты на GitHub Pages из России без VPN?**
 
 Да. По проверкам с российских узлов (Москва, Санкт-Петербург, Екатеринбург, Новосибирск) сайты на GitHub Pages с прямыми A-записями открываются за 0,25–0,4 секунды с HTTP 200 без прокси Cloudflare.
 
-**Q:** Зачем класть пустой файл .nojekyll в корень репозитория GitHub Pages?
+**Зачем класть пустой файл .nojekyll в корень репозитория GitHub Pages?**
 
 Без .nojekyll сборщик Jekyll по умолчанию пропускает папки и файлы, начинающиеся с точки (например, /.well-known/ai.txt), и замедляет сборку статического сайта.

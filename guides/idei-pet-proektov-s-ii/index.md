@@ -7,7 +7,9 @@
 
 Что сделать вдвоём? Например, голосовалку для киновечера, игру на один палец или бота для встреч.
 
-[Найти напарника в Telegram](https://t.me/VibechangeBot?start=md_ideas). Бесплатно. Для публикации анкеты и знакомств нужна подписка на [канал Вайбсмены](https://t.me/vibesmena).
+[Найти напарника в Telegram](https://t.me/VibechangeBot?start=md_ideas)
+
+Бесплатно. Для публикации анкеты и знакомств нужна подписка на [канал Вайбсмены](https://t.me/vibesmena).
 
 На [странице с идеями](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/) можно выбрать чат в Telegram и предложить другу конкретную идею. Текст и ссылку на бота можно изменить перед отправкой.
 
@@ -168,3 +170,4 @@
 - [10 примеров анкет для поиска напарника](https://vibesmena.ru/guides/anketa-vajbkodera-primery/)
 - [Как выбрать объём первой версии](https://vibesmena.ru/guides/mvp-vecher/)
 - [Как работать с ИИ в паре](https://vibesmena.ru/guides/parnyj-vajbkoding/)
+- [Все материалы](https://vibesmena.ru/guides/)
