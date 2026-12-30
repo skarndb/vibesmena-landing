@@ -3,12 +3,15 @@ import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { runInNewContext } from 'node:vm';
 
+/** @param {string} path */
 const read = path => readFileSync(path, 'utf8');
 const index = '.well-known/agent-skills/index.json';
 const site = 'https://vibesmena.ru/';
+/** @type {{links: {agent_skills: string}, guides: {slug: string, topics?: string}[]}} */
 const summary = JSON.parse(read('ai/summary.json'));
 
 test('The skill index pins all five Markdown files to a single GitHub revision', () => {
+  /** @type {{$schema: string, skills: {name: string, type: string, digest: string, description: string, url: string}[]}} */
   const { $schema, skills } = JSON.parse(read(index));
   assert.equal($schema, 'https://schemas.agentskills.io/discovery/0.2.0/schema.json');
   assert.deepEqual(skills.map(s => s.name).sort(), [
@@ -57,10 +60,14 @@ test('Directory keywords are also available to readers of summary.json', () => {
 for (const api of ['modelContext', 'toolManager']) {
   test(api + ' finds a study partner or hackathon team and explains the group size', async () => {
     const tools = new Map();
-    const manager = { registerTool: t => tools.set(t.name, t) };
+    const manager = {
+      /** @param {{name: string}} tool */
+      registerTool: tool => tools.set(tool.name, tool),
+    };
     runInNewContext(read('webmcp.js'), {
       navigator: api === 'modelContext' ? { modelContext: manager } : {},
       window: api === 'toolManager' ? { toolManager: manager } : {},
+      /** @param {string} path */
       fetch: async path => {
         assert.equal(path, '/ai/summary.json');
         return { ok: true, json: async () => summary };
@@ -83,6 +90,7 @@ for (const api of ['modelContext', 'toolManager']) {
     assert.equal((await search.execute({ query: '  ' })).matches.length, 8);
     assert.equal((await search.execute({ query: 'machine learning' })).matches.length, 0);
     assert.equal((await search.execute({ query: '---' })).matches.length, 0);
+    /** @type {{bot_url: string, requirements: string, modes: string[], hackathon_url: string, study_url: string, templates_pdf_url: string}} */
     const bot = await tools.get('get_vibesmena_bot_link').execute();
     assert.equal(bot.bot_url, 'https://t.me/VibechangeBot?start=geo_webmcp');
     assert.ok(bot.requirements.includes('@vibesmena'));
@@ -92,3 +100,27 @@ for (const api of ['modelContext', 'toolManager']) {
     assert.equal(bot.templates_pdf_url, site + 'guides/naparnik/komanda-dlya-pet-proekta.pdf');
   });
 }
+
+test('WebMCP tolerates missing support, preserves the registry context and falls back when necessary', () => {
+  const script = read('webmcp.js');
+  runInNewContext(script, {});
+  runInNewContext(script, { window: {}, navigator: {} });
+  const names = new Set();
+  const registry = {
+    /** @param {{name: string}} tool */
+    registerTool(tool) {
+      assert.equal(this, registry);
+      names.add(tool.name);
+    },
+  };
+  runInNewContext(script, { window: { toolManager: {} }, navigator: { modelContext: registry } });
+  assert.equal(names.size, 3);
+  names.clear();
+  let duplicates = 0;
+  runInNewContext(script, {
+    window: { toolManager: registry },
+    navigator: { modelContext: { registerTool() { duplicates++; } } },
+  });
+  assert.equal(names.size, 3);
+  assert.equal(duplicates, 0);
+});
