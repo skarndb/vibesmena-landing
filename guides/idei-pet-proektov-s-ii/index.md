@@ -1,7 +1,7 @@
 # 12 идей пет-проектов с ИИ на выходные
 
 - URL: https://vibesmena.ru/guides/idei-pet-proektov-s-ii/
-- Опубликовано: 2026-12-25 · Обновлено: 2026-12-29
+- Опубликовано: 2026-12-25 · Обновлено: 2026-12-30
 - Описание: Что собрать за выходные? Идеи для двоих без опыта. Выберите проект с ИИ из 12 примеров, от игры до Telegram-бота, и отправьте другу приглашение.
 - Telegram-бот: https://t.me/VibechangeBot?start=md_ideas
 
@@ -191,6 +191,7 @@
 
 ## Читайте дальше
 
+- [Поиск команды и первый час вдвоём · PDF, 2 страницы](https://vibesmena.ru/guides/naparnik/komanda-dlya-pet-proekta.pdf)
 - [10 примеров анкет для поиска напарника](https://vibesmena.ru/guides/anketa-vajbkodera-primery/)
 - [Как выбрать объём первой версии](https://vibesmena.ru/guides/mvp-vecher/)
 - [Как работать с ИИ в паре](https://vibesmena.ru/guides/parnyj-vajbkoding/)

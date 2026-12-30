@@ -90,7 +90,17 @@
   font-weight: 680;
   cursor: pointer;
 }
-.use-text .card-action { margin: 0; }
+.use-text .card-action {
+  flex: 1 1 100%;
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin: .55em 0 0;
+}
+.card-action p { margin: 0; }
+.card-preview { flex: 0 0 clamp(80px, 22vw, 112px); }
+.card-preview img { display: block; width: 100%; height: auto; }
+.card-preview:hover { outline: 3px solid var(--pink); outline-offset: 3px; }
 .card-link {
   color: var(--ink);
   text-decoration: underline;

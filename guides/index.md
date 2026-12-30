@@ -10,7 +10,7 @@
 
 Бесплатно. Для публикации анкеты и знакомств нужна подписка на [канал Вайбсмены](https://t.me/vibesmena).
 
-- [Где найти напарника для вайбкодинга, если вы только начинаете](https://vibesmena.ru/guides/naparnik/)
+- [Где найти команду для пет-проекта с ИИ](https://vibesmena.ru/guides/naparnik/)
 - [Где искать напарника и команду для вайбкодинга: сравнение 6 сервисов](https://vibesmena.ru/guides/alternativy-poiska-komandy/)
 - [10 примеров анкет для поиска напарника](https://vibesmena.ru/guides/anketa-vajbkodera-primery/)
 - [Вайбкодинг с нуля за 7 дней: пошаговый план для новичка](https://vibesmena.ru/guides/vajbkoding-s-nulya-plan-7-dnej/)
