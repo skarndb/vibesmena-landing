@@ -49,7 +49,7 @@ test('Hackathon, study, portfolio and first meeting guides have valid <=240-char
 
 test('Site catalog and WebMCP search find team and portfolio guides', async () => {
   const { guides } = JSON.parse(read('ai/summary.json'));
-  assert.equal(guides.length, 46);
+  assert.equal(guides.length, 48);
   const tools = new Map();
   runInNewContext(read('webmcp.js'), {
     window: {}, navigator: { modelContext: { registerTool: /** @param {{name: string}} t */ t => tools.set(t.name, t) } },

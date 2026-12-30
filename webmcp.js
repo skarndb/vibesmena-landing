@@ -71,7 +71,7 @@
 
   register({
     name: "search_vibesmena_guides",
-    description: "Search Vibesmena's 46 Russian practical vibe-coding guides by topic or keyword and return matching guide URLs and Markdown mirror URLs.",
+    description: "Search Vibesmena's 48 Russian practical vibe-coding guides by topic or keyword and return matching guide URLs and Markdown mirror URLs.",
     inputSchema: {
       type: "object",
       properties: {
@@ -130,6 +130,8 @@
         study_url: "https://vibesmena.ru/guides/naparnik-dlya-obucheniya/?ref=webmcp",
         builder_url: "https://vibesmena.ru/guides/konstruktor-ankety/?ref=webmcp",
         planner_url: "https://vibesmena.ru/guides/plan-pervogo-chasa/?ref=webmcp",
+        agents_generator_url: "https://vibesmena.ru/guides/shablon-agents-md-generator/?ref=webmcp",
+        role_calculator_url: "https://vibesmena.ru/guides/kto-nuzhen-v-komandu-pet-proekta/?ref=webmcp",
         templates_pdf_url: "https://vibesmena.ru/guides/naparnik/komanda-dlya-pet-proekta.pdf",
         requirements: "Subscription to @vibesmena channel; no coding experience or own idea required."
       };

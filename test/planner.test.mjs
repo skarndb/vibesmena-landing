@@ -158,7 +158,7 @@ test('Static Markdown templates are downloadable with distinct bot/site tags, an
   }
 
   const { guides } = JSON.parse(read('ai/summary.json'));
-  assert.equal(guides.length, 46);
+  assert.equal(guides.length, 48);
   const tools = new Map();
   runInNewContext(read('webmcp.js'), {
     window: {},

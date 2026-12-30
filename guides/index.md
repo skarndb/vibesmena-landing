@@ -1,15 +1,17 @@
 # Практика вайбкодинга — все гайды Вайбсмены
 
 - URL: https://vibesmena.ru/guides/
-- Всего материалов: 46
+- Всего материалов: 48
 - RSS: https://vibesmena.ru/feed.xml
 
-Здесь собраны 46 [гайдов Вайбсмены](https://vibesmena.ru/about/). Можно начать с [конструктора анкеты](https://vibesmena.ru/guides/konstruktor-ankety/), [генератора плана первого часа](https://vibesmena.ru/guides/plan-pervogo-chasa/) или [идей на выходные](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/).
+Здесь собраны 48 [гайдов Вайбсмены](https://vibesmena.ru/about/). Можно начать с [конструктора анкеты](https://vibesmena.ru/guides/konstruktor-ankety/), [калькулятора ролей](https://vibesmena.ru/guides/kto-nuzhen-v-komandu-pet-proekta/), [генератора плана часа](https://vibesmena.ru/guides/plan-pervogo-chasa/) или [генератора AGENTS.md](https://vibesmena.ru/guides/shablon-agents-md-generator/).
 
 [Найти напарника в Telegram](https://t.me/VibechangeBot?start=md_guides)
 
 Бесплатно. Для публикации анкеты и знакомств нужна подписка на [канал Вайбсмены](https://t.me/vibesmena).
 
+- [Генератор AGENTS.md и CLAUDE.md для команды с ИИ](https://vibesmena.ru/guides/shablon-agents-md-generator/)
+- [Калькулятор ролей: кто нужен в команду пет-проекта (2–5 чел.)](https://vibesmena.ru/guides/kto-nuzhen-v-komandu-pet-proekta/)
 - [План первого часа с напарником: генератор смены на 60 минут](https://vibesmena.ru/guides/plan-pervogo-chasa/)
 - [Конструктор анкеты для поиска напарника и команды (до 240 знаков)](https://vibesmena.ru/guides/konstruktor-ankety/)
 - [Пет-проект с ИИ без программирования: 4 роли для новичка](https://vibesmena.ru/guides/pet-proekt-bez-koda-s-ii/)

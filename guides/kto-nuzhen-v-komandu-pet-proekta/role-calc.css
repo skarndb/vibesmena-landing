@@ -1,0 +1,211 @@
+.role-calc {
+  margin: 1.8em 0 2.2em;
+  padding: 1.35em 1.25em;
+  border: 2px solid var(--ink);
+  border-radius: 18px;
+  background: #fffdf8;
+}
+.role-calc h2 {
+  margin: 0 0 .35em;
+  font-size: 1.45em;
+}
+.rc-note {
+  margin: 0 0 1.2em;
+  font-size: .9em;
+  opacity: .85;
+}
+.rc-group {
+  margin: 0 0 1.15em;
+}
+.rc-label {
+  display: block;
+  margin: 0 0 .5em;
+  font-weight: 720;
+  font-size: .96em;
+}
+.rc-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45em;
+}
+.rc-options label {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+.rc-options input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+.rc-options span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .42em .8em;
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  background: white;
+  font-size: .9em;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.rc-options input:checked + span {
+  background: var(--purple);
+  border-color: var(--purple);
+  color: white;
+}
+.rc-options input:focus-visible + span {
+  outline: 3px solid var(--pink);
+  outline-offset: 2px;
+}
+.rc-checks {
+  display: grid;
+  gap: .45em;
+}
+.rc-checks label {
+  display: flex;
+  align-items: flex-start;
+  gap: .55em;
+  padding: .55em .75em;
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  background: white;
+  cursor: pointer;
+  font-size: .92em;
+  line-height: 1.35;
+}
+.rc-checks input {
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  accent-color: var(--purple);
+  flex: none;
+}
+.rc-result {
+  margin-top: 1.3em;
+  padding-top: 1.1em;
+  border-top: 2px solid var(--ink);
+}
+.rc-summary {
+  padding: .85em 1em;
+  border-radius: 12px;
+  background: #f3ecff;
+  margin: 0 0 1em;
+  font-size: .95em;
+  line-height: 1.45;
+}
+.rc-result-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .4em 1em;
+  margin-bottom: .45em;
+}
+.rc-count {
+  font-size: .88em;
+  font-weight: 720;
+  font-variant-numeric: tabular-nums;
+  padding: .15em .55em;
+  border-radius: 999px;
+  background: var(--lime);
+  color: var(--ink);
+}
+.rc-count[data-over="true"] {
+  background: var(--pink);
+}
+.rc-invite-box {
+  background: #f3ecff;
+  color: var(--ink);
+  border: none;
+  padding: .9em 1.05em;
+  margin: 0 0 .75em;
+  border-radius: 0 1.25em 1.25em 1.25em;
+  user-select: all;
+}
+.rc-invite-box output {
+  display: block;
+  font-size: 1em;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.rc-md-wrap {
+  margin: 0 0 .8em;
+  padding: .85em 1em;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  background: #f8f5ff;
+  color: var(--ink);
+  overflow-x: auto;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.rc-md-wrap output {
+  display: block;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .84em;
+  line-height: 1.45;
+}
+.rc-status {
+  margin: 0 0 .7em;
+  font-size: .88em;
+  min-height: 1.2em;
+}
+.rc-status:empty {
+  display: none;
+}
+.rc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55em .85em;
+  margin-bottom: .9em;
+}
+.rc-actions .after-copy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: .62em 1em;
+  border-radius: 10px;
+  background: var(--lime);
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+.rc-actions .after-copy:hover,
+.rc-actions .after-copy:focus-visible {
+  background: var(--pink);
+}
+.rc-secondary {
+  min-height: 46px;
+  padding: .55em .9em;
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: .9em;
+  font-weight: 650;
+  cursor: pointer;
+}
+.rc-secondary:hover,
+.rc-secondary:focus-visible {
+  background: #f3ecff;
+}
+.rc-consent {
+  margin: .3em 0 0;
+  font-size: .82em;
+}
+@media (max-width: 580px) {
+  .role-calc { padding: 1.05em .95em; }
+  .rc-actions > * { width: 100%; box-sizing: border-box; text-align: center; }
+}
+@media print {
+  .role-calc { display: none !important; }
+}

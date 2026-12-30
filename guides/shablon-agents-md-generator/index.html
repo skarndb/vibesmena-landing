@@ -1,0 +1,282 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Генератор AGENTS.md и CLAUDE.md для команды с ИИ — Вайбсмена</title>
+<meta name="description" content="Соберите готовый файл AGENTS.md или CLAUDE.md для совместного пет-проекта в Cursor, Claude Code, Codex и Gemini: команды проверки, непересекающиеся файлы и защита от утечки секретов.">
+<meta name="author" content="Вайбсмена">
+<link rel="canonical" href="https://vibesmena.ru/guides/shablon-agents-md-generator/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Вайбсмена">
+<meta property="og:title" content="Генератор AGENTS.md и CLAUDE.md для команды">
+<meta property="og:description" content="Соберите готовый файл AGENTS.md или CLAUDE.md для совместного пет-проекта в Cursor, Claude Code, Codex и Gemini: команды проверки, непересекающиеся файлы и защита от утечки секретов.">
+<meta property="og:url" content="https://vibesmena.ru/guides/shablon-agents-md-generator/">
+<meta property="og:image" content="https://vibesmena.ru/guides/shablon-agents-md-generator/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Генератор AGENTS.md и CLAUDE.md для команды — Вайбсмена">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Генератор AGENTS.md и CLAUDE.md для команды",
+  "description": "Соберите готовый файл AGENTS.md или CLAUDE.md для совместного пет-проекта в Cursor, Claude Code, Codex и Gemini: команды проверки, непересекающиеся файлы и защита от утечки секретов.",
+  "mainEntityOfPage": "https://vibesmena.ru/guides/shablon-agents-md-generator/",
+  "image": "https://vibesmena.ru/guides/shablon-agents-md-generator/share.jpg",
+  "inLanguage": "ru",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "author": { "@type": "Organization", "name": "Вайбсмена", "url": "https://vibesmena.ru/" },
+  "publisher": { "@type": "Organization", "name": "Вайбсмена", "url": "https://vibesmena.ru/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://vibesmena.ru/" },
+    { "@type": "ListItem", "position": 2, "name": "Практика вайбкодинга", "item": "https://vibesmena.ru/guides/" },
+    { "@type": "ListItem", "position": 3, "name": "Генератор AGENTS.md и CLAUDE.md", "item": "https://vibesmena.ru/guides/shablon-agents-md-generator/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Чем AGENTS.md отличается от CLAUDE.md в командном проекте?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AGENTS.md читают Codex, Cursor, Windsurf и часть CLI-агентов, а CLAUDE.md — Claude Code. Чтобы не поддерживать два разных документа, удобно держать все правила в AGENTS.md, а в CLAUDE.md оставить одну строку импорта @AGENTS.md."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Отправляет ли генератор AGENTS.md название моего проекта на сервер?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Нет. Текст и скачиваемый файл AGENTS.md или CLAUDE.md собираются полностью в вашем браузере, никуда не отправляются, не сохраняются и не попадают в пересылаемую ссылку."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Зачем прописывать зоны файлов в AGENTS.md для пары или тройки?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ИИ-агенты часто правят соседние файлы ради попутного рефакторинга. Явный список папок для каждого участника сокращает конфликты слияния и упрощает проверку git diff."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли скачать шаблон без бота и без JavaScript?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да. Ниже есть статический файл AGENTS-team.md, который скачивается без скриптов. Если же ищете напарника или мини-команду из 3–5 человек, в @VibechangeBot участие бесплатное при подписке на канал @vibesmena."
+      }
+    }
+  ]
+}
+</script>
+<link rel="alternate" type="text/markdown" href="index.md">
+<link rel="alternate" type="application/rss+xml" title="Вайбсмена — гайды по вайбкодингу" href="https://vibesmena.ru/feed.xml">
+<link rel="stylesheet" href="../naparnik/guide.css">
+<link rel="stylesheet" href="../practice.css">
+<link rel="stylesheet" href="../invite.css">
+<link rel="stylesheet" href="agents-gen.css">
+<script src="../copy.js" defer></script>
+<script src="/attribution.js" defer></script>
+<script src="/guides/share.js" defer></script>
+<script src="agents-gen.js" defer></script>
+<script src="/webmcp.js" defer></script>
+</head>
+<body class="workshop"><header><div class="cover">
+<a class="brand" href="../../"><img src="../../mark-128.webp" width="48" height="48" alt="Логотип Вайбсмены">Вайбсмена</a>
+<div class="title"><time datetime="2026-12-30">30 декабря 2026</time>
+<h1>Генератор AGENTS.md <span>и CLAUDE.md</span></h1></div>
+<img class="trio" srcset="../../trio-640.webp 640w, ../../trio-800.webp 800w" sizes="(max-width: 700px) 140px, 42vw" src="../../trio-800.webp" width="800" height="800" alt="Иллюстрация команды вайбкодеров проекта Вайбсмена">
+</div></header>
+<main class="practice" id="start">
+<article>
+<p class="intro">Когда двое или трое работают с разными ИИ-агентами в одном репозитории, короткий файл правил в корне спасает от конфликтов, сломанных тестов и утечек `.env`. Выберите стек и состав команды — получите готовый `AGENTS.md` или `CLAUDE.md`.</p>
+<div class="find-partner">
+  <a class="cta" href="https://t.me/VibechangeBot">Найти напарника для работы с ИИ</a>
+  <p>Бесплатно: напарник 1-на-1 или мини-команда из 3–5 человек. Для публикации анкеты и знакомств нужна подписка на <a href="https://t.me/vibesmena">канал Вайбсмены</a>.</p>
+</div>
+<nav class="jump" aria-label="Разделы гайда">
+  <a href="#agents-gen">Генератор файла</a>
+  <a href="#stacks">Команды по стекам</a>
+  <a href="#bios">3 примера анкет</a>
+  <a href="#faq">Вопросы</a>
+</nav>
+
+<aside class="agents-gen" id="agents-gen" hidden aria-label="Интерактивный генератор AGENTS.md и CLAUDE.md">
+  <h2>Соберите AGENTS.md / CLAUDE.md за 20 секунд</h2>
+  <p class="ag-note">Файл собирается только в вашем браузере: ничего не отправляется на сервер и не попадает в пересылаемую ссылку.</p>
+
+  <div class="ag-group" role="radiogroup" aria-labelledby="ag-target-label">
+    <p class="ag-label" id="ag-target-label">1. Для какого инструмента</p>
+    <div class="ag-options">
+      <label><input type="radio" name="ag_target" value="agents" checked><span>AGENTS.md (Codex / Cursor / Gemini)</span></label>
+      <label><input type="radio" name="ag_target" value="claude"><span>CLAUDE.md (Claude Code)</span></label>
+      <label><input type="radio" name="ag_target" value="both"><span>Единый AGENTS.md + @AGENTS.md</span></label>
+    </div>
+  </div>
+
+  <div class="ag-group" role="radiogroup" aria-labelledby="ag-stack-label">
+    <p class="ag-label" id="ag-stack-label">2. Стек пет-проекта</p>
+    <div class="ag-options">
+      <label><input type="radio" name="ag_stack" value="web" checked><span>HTML / CSS / JS</span></label>
+      <label><input type="radio" name="ag_stack" value="node"><span>Node.js / TypeScript</span></label>
+      <label><input type="radio" name="ag_stack" value="python"><span>Python</span></label>
+      <label><input type="radio" name="ag_stack" value="bot"><span>Telegram-бот</span></label>
+    </div>
+  </div>
+
+  <div class="ag-group" role="radiogroup" aria-labelledby="ag-team-label">
+    <p class="ag-label" id="ag-team-label">3. Сколько человек в репозитории</p>
+    <div class="ag-options">
+      <label><input type="radio" name="ag_team" value="pair" checked><span>Вдвоём (2 зоны файлов)</span></label>
+      <label><input type="radio" name="ag_team" value="trio"><span>Втроём (3 зоны файлов)</span></label>
+    </div>
+  </div>
+
+  <div class="ag-group">
+    <p class="ag-label">4. Защитные правила</p>
+    <div class="ag-checks">
+      <label><input type="checkbox" id="ag-secrets" checked><span>Запретить токены, <code>.env</code>, боевые базы и личные данные в репозитории</span></label>
+      <label><input type="checkbox" id="ag-diff" checked><span>Править только свою зону файлов и читать весь <code>git diff</code> перед коммитом</span></label>
+      <label><input type="checkbox" id="ag-mobile" checked><span>Проверять ширину 320 px и пустой ввод перед сдачей</span></label>
+    </div>
+  </div>
+
+  <div class="ag-group">
+    <label class="ag-label" for="ag-project">5. Название проекта (необязательно)</label>
+    <input id="ag-project" class="ag-input" type="text" maxlength="50" autocomplete="off" placeholder="Например: Голосовалка на выходные">
+    <div class="ag-chips" aria-label="Быстрые примеры названий">
+      <button type="button" class="chip" data-project="Голосовалка на выходные">Голосовалка</button>
+      <button type="button" class="chip" data-project="Бот напоминаний">Бот напоминаний</button>
+      <button type="button" class="chip" data-project="Чек-лист для команды">Чек-лист команды</button>
+    </div>
+  </div>
+
+  <div class="ag-result">
+    <div class="ag-result-head">
+      <strong>Готовый файл правил</strong>
+      <span class="ag-filename" id="ag-filename">AGENTS.md</span>
+    </div>
+    <pre class="ag-md-wrap"><output id="ag-output"></output></pre>
+    <p class="ag-status" id="ag-status" role="status"></p>
+    <div class="ag-actions">
+      <button type="button" class="copy" id="ag-copy">Скопировать файл</button>
+      <button type="button" class="ag-secondary" id="ag-download">Скачать AGENTS.md</button>
+      <button type="button" class="ag-secondary" id="ag-reset">Сбросить</button>
+      <a class="after-copy" href="https://t.me/VibechangeBot">Открыть @VibechangeBot</a>
+    </div>
+    <p class="ag-consent">Участие бесплатное. Для публикации анкеты и знакомств нужна подписка на <a href="https://t.me/vibesmena">канал Вайбсмены</a>.</p>
+  </div>
+</aside>
+
+<h2 id="stacks">Что записать в AGENTS.md под разные стеки</h2>
+<p>Хороший файл правил помещается на один экран и отвечает на три вопроса: как проверить код, какие папки не трогать без согласия и что запрещено коммитить.</p>
+<div class="table-wrap">
+<table class="compare" aria-label="Команды проверки и зоны файлов для AGENTS.md по стекам">
+  <thead>
+    <tr><th scope="col">Стек</th><th scope="col">Команды проверки</th><th scope="col">Непересекающиеся зоны (пара)</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>HTML / CSS / JS</strong></td><td><code>node --check src/*.js</code>, <code>node --test</code></td><td><code>index.html</code> + <code>src/app.js</code> / <code>styles/</code> + <code>test/</code> + <code>README.md</code></td></tr>
+    <tr><td><strong>Node.js / TS</strong></td><td><code>npm run typecheck</code>, <code>npm test</code></td><td><code>src/service.ts</code> + <code>src/cli.ts</code> / <code>test/*.test.mjs</code> + <code>README.md</code></td></tr>
+    <tr><td><strong>Python</strong></td><td><code>python3 -m py_compile</code>, <code>pytest -q</code></td><td><code>src/main.py</code> / <code>tests/test_main.py</code> + <code>README.md</code></td></tr>
+    <tr><td><strong>Telegram-бот</strong></td><td><code>npm run typecheck</code>, <code>npm test</code> (имитация API)</td><td><code>src/bot.ts</code> + <code>src/store.ts</code> / <code>test/bot.test.mjs</code> + <code>README.md</code></td></tr>
+  </tbody>
+</table>
+</div>
+<p><a class="more" href="AGENTS-team.md" download>Скачать универсальный шаблон AGENTS-team.md</a></p>
+<p>Подробный разбор структуры и антипаттернов читайте в гайде <a href="../agents-md/">«Правила проекта для ИИ-агента (AGENTS.md)»</a>.</p>
+
+<h2 id="bios">Три анкеты для поиска команды с общим AGENTS.md</h2>
+<p>Каждый текст укладывается в 240 знаков и сразу задаёт аккуратный рабочий ритм. В Telegram вы сами выбираете чат и решаете, отправлять ли приглашение.</p>
+
+<section class="proposal" id="agents-pair" aria-labelledby="agents-pair-label">
+  <h3 id="agents-pair-label"><span>1</span> Пара с чёткими границами файлов</h3>
+  <p>Подходит для совместного веб-инструмента на выходные без конфликтов слияния.</p>
+  <strong class="draft-title">Пример анкеты</strong>
+  <blockquote><p class="bio">Собираю с ИИ небольшой веб-инструмент на выходные по правилам AGENTS.md: непересекающиеся файлы и проверка git diff. Возьму логику, ищу напарника на экран и тесты. Суббота с 12 МСК.</p></blockquote>
+  <p class="copy-status" role="status"></p>
+  <nav class="idea-start" aria-label="Поиск напарника">
+    <a class="after-copy" href="https://t.me/VibechangeBot">Найти напарника в Telegram</a>
+    <span>Бесплатно. Для публикации анкеты и знакомств нужна подписка на <a href="https://t.me/vibesmena">канал Вайбсмены</a>.</span>
+  </nav>
+  <div class="use-text">
+    <button hidden type="button" class="copy" aria-label="Скопировать анкету «Пара с чёткими границами файлов»">Скопировать анкету</button>
+    <a class="send-idea" rel="nofollow noreferrer" href="https://t.me/share/url?url=https%3A%2F%2Ft.me%2FVibechangeBot%3Fstart%3Di_idea_agents-pair&amp;text=%D0%9F%D0%BE%D0%BF%D1%80%D0%BE%D0%B1%D1%83%D0%B5%D0%BC+%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C+%D0%BF%D0%B5%D1%82-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82+%D1%81+%D0%98%D0%98+%D0%B2%D0%B4%D0%B2%D0%BE%D1%91%D0%BC+%D0%BF%D0%BE+%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BE%D0%BC%D1%83+AGENTS.md+%D0%B1%D0%B5%D0%B7+%D0%BA%D0%BE%D0%BD%D1%84%D0%BB%D0%B8%D0%BA%D1%82%D0%BE%D0%B2+%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D0%BA%3F+%D0%9D%D0%B0%D0%BF%D0%B0%D1%80%D0%BD%D0%B8%D0%BA%D0%B0+%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE+%D0%BD%D0%B0%D0%B9%D1%82%D0%B8+%D0%B2+%D0%92%D0%B0%D0%B9%D0%B1%D1%81%D0%BC%D0%B5%D0%BD%D0%B5." aria-label="Позвать друга в Telegram. Пара по AGENTS.md">Позвать друга</a>
+  </div>
+</section>
+
+<section class="proposal" id="agents-cursor" aria-labelledby="agents-cursor-label">
+  <h3 id="agents-cursor-label"><span>2</span> Мини-команда в Cursor и Claude Code</h3>
+  <p>Подходит тем, кто работает разными ИИ-редакторами в одном репозитории.</p>
+  <strong class="draft-title">Пример анкеты</strong>
+  <blockquote><p class="bio">Работаю в Cursor и Claude Code, хочу настроить общий AGENTS.md для мини-команды из 3–5 человек. Возьму структуру тестов и проверки, ищу напарников на прототип и интерфейс. Будни после 19 МСК.</p></blockquote>
+  <p class="copy-status" role="status"></p>
+  <nav class="idea-start" aria-label="Поиск напарника">
+    <a class="after-copy" href="https://t.me/VibechangeBot">Найти команду в Telegram</a>
+    <span>Бесплатно. Для публикации анкеты и знакомств нужна подписка на <a href="https://t.me/vibesmena">канал Вайбсмены</a>.</span>
+  </nav>
+  <div class="use-text">
+    <button hidden type="button" class="copy" aria-label="Скопировать анкету «Мини-команда в Cursor и Claude Code»">Скопировать анкету</button>
+    <a class="send-idea" rel="nofollow noreferrer" href="https://t.me/share/url?url=https%3A%2F%2Ft.me%2FVibechangeBot%3Fstart%3Di_idea_agents-cursor&amp;text=%D0%A1%D0%BE%D0%B1%D0%B5%D1%80%D1%91%D0%BC+%D0%BC%D0%B8%D0%BD%D0%B8-%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%83+%D1%81+%D0%B5%D0%B4%D0%B8%D0%BD%D1%8B%D0%BC+AGENTS.md+%2F+CLAUDE.md%2C+%D1%87%D1%82%D0%BE%D0%B1%D1%8B+%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%8B+%D0%BD%D0%B5+%D0%BB%D0%BE%D0%BC%D0%B0%D0%BB%D0%B8+%D1%87%D1%83%D0%B6%D0%B8%D0%B5+%D1%84%D0%B0%D0%B9%D0%BB%D1%8B%3F+%D0%A3%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2+%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE+%D0%BD%D0%B0%D0%B9%D1%82%D0%B8+%D0%B2+%D0%92%D0%B0%D0%B9%D0%B1%D1%81%D0%BC%D0%B5%D0%BD%D0%B5." aria-label="Позвать друга в Telegram. Команда в Cursor и Claude Code">Позвать друга</a>
+  </div>
+</section>
+
+<section class="proposal" id="agents-bot" aria-labelledby="agents-bot-label">
+  <h3 id="agents-bot-label"><span>3</span> Учебный Telegram-бот на вымышленных данных</h3>
+  <p>Подходит для аккуратного бота с локальной проверкой и без утечек секретов.</p>
+  <strong class="draft-title">Пример анкеты</strong>
+  <blockquote><p class="bio">Делаю учебный Telegram-бот с ИИ на вымышленных анкетах без боевых токенов в репозитории. Возьму тесты и README, ищу напарника на обработчики команд. Воскресенье вечером МСК.</p></blockquote>
+  <p class="copy-status" role="status"></p>
+  <nav class="idea-start" aria-label="Поиск напарника">
+    <a class="after-copy" href="https://t.me/VibechangeBot">Найти напарника в Telegram</a>
+    <span>Бесплатно. Для публикации анкеты и знакомств нужна подписка на <a href="https://t.me/vibesmena">канал Вайбсмены</a>.</span>
+  </nav>
+  <div class="use-text">
+    <button hidden type="button" class="copy" aria-label="Скопировать анкету «Учебный Telegram-бот»">Скопировать анкету</button>
+    <a class="send-idea" rel="nofollow noreferrer" href="https://t.me/share/url?url=https%3A%2F%2Ft.me%2FVibechangeBot%3Fstart%3Di_idea_agents-bot&amp;text=%D0%A1%D0%BE%D0%B1%D0%B5%D1%80%D1%91%D0%BC+%D1%81+%D0%98%D0%98+%D1%83%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9+Telegram-%D0%B1%D0%BE%D1%82+%D0%BF%D0%BE+%D0%B0%D0%BA%D0%BA%D1%83%D1%80%D0%B0%D1%82%D0%BD%D0%BE%D0%BC%D1%83+AGENTS.md+%D1%81+%D1%82%D0%B5%D1%81%D1%82%D0%B0%D0%BC%D0%B8+%D0%BD%D0%B0+%D0%B2%D1%8B%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D1%85+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85%3F+%D0%9D%D0%B0%D0%BF%D0%B0%D1%80%D0%BD%D0%B8%D0%BA%D0%B0+%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE+%D0%BD%D0%B0%D0%B9%D1%82%D0%B8+%D0%B2+%D0%92%D0%B0%D0%B9%D0%B1%D1%81%D0%BC%D0%B5%D0%BD%D0%B5." aria-label="Позвать друга в Telegram. Учебный Telegram-бот">Позвать друга</a>
+  </div>
+</section>
+
+<h2 id="faq">Частые вопросы</h2>
+<div class="faq-list">
+  <details>
+    <summary>Чем AGENTS.md отличается от CLAUDE.md в командном проекте?</summary>
+    <p>AGENTS.md читают Codex, Cursor, Windsurf и часть CLI-агентов, а CLAUDE.md — Claude Code. Чтобы не поддерживать два разных документа, удобно держать все правила в AGENTS.md, а в CLAUDE.md оставить одну строку импорта @AGENTS.md.</p>
+  </details>
+  <details>
+    <summary>Отправляет ли генератор AGENTS.md название моего проекта на сервер?</summary>
+    <p>Нет. Текст и скачиваемый файл AGENTS.md или CLAUDE.md собираются полностью в вашем браузере, никуда не отправляются, не сохраняются и не попадают в пересылаемую ссылку.</p>
+  </details>
+  <details>
+    <summary>Зачем прописывать зоны файлов в AGENTS.md для пары или тройки?</summary>
+    <p>ИИ-агенты часто правят соседние файлы ради попутного рефакторинга. Явный список папок для каждого участника сокращает конфликты слияния и упрощает проверку git diff.</p>
+  </details>
+  <details>
+    <summary>Можно ли скачать шаблон без бота и без JavaScript?</summary>
+    <p>Да. Ниже есть статический файл AGENTS-team.md, который скачивается без скриптов. Если же ищете напарника или мини-команду из 3–5 человек, в @VibechangeBot участие бесплатное при подписке на канал @vibesmena.</p>
+  </details>
+</div>
+
+<p><a class="send-guide" rel="nofollow noreferrer" href="https://t.me/share/url?url=https%3A%2F%2Fvibesmena.ru%2Fguides%2Fshablon-agents-md-generator%2F%3Fref%3Dsend_agentsgen&amp;text=%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80+AGENTS.md+%D0%B8+CLAUDE.md+%D0%B4%D0%BB%D1%8F+%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%8B+%D1%81+%D0%98%D0%98%3A+%D1%81%D1%82%D0%B5%D0%BA%2C+%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%8B+%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B8%2C+%D0%BD%D0%B5%D0%BF%D0%B5%D1%80%D0%B5%D1%81%D0%B5%D0%BA%D0%B0%D1%8E%D1%89%D0%B8%D0%B5%D1%81%D1%8F+%D1%84%D0%B0%D0%B9%D0%BB%D1%8B+%D0%B8+%D0%BB%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5+%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5+%D1%84%D0%B0%D0%B9%D0%BB%D0%B0.">Переслать генератор AGENTS.md в Telegram</a></p>
+</article>
+<h2>Читайте дальше</h2>
+<a class="more" href="../agents-md/">Правила проекта для ИИ-агента (AGENTS.md)</a>
+<a class="more" href="../plan-pervogo-chasa/">План первого часа с напарником (генератор на 60 минут)</a>
+<a class="more" href="../kto-nuzhen-v-komandu-pet-proekta/">Калькулятор ролей: кто нужен в команду пет-проекта</a>
+<a class="more" href="../razdelenie-zadach/">Разделение проекта на двоих и троих без конфликтов</a>
+</main>
+<footer><a href="../../">Вайбсмена</a><a href="../">Все гайды</a><a href="#start">Наверх ↑</a></footer>
+</body></html>

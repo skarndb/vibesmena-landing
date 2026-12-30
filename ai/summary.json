@@ -63,7 +63,7 @@
     "tools": [
       {
         "name": "search_vibesmena_guides",
-        "description": "Search Vibesmena's 46 Russian practical vibe-coding guides by topic or keyword."
+        "description": "Search Vibesmena's 48 Russian practical vibe-coding guides by topic or keyword."
       },
       {
         "name": "get_vibesmena_stats",
@@ -223,6 +223,14 @@
       "markdown_url": "https://vibesmena.ru/guides/kontrakt-json/index.md"
     },
     {
+      "slug": "kto-nuzhen-v-komandu-pet-proekta",
+      "title": "Калькулятор ролей для пет-проекта",
+      "description": "Отметьте, какие задачи вы уже берёте на себя, и узнайте, кого не хватает в команде пет-проекта с ИИ. Таблица ролей в Markdown и готовая анкета до 240 знаков.",
+      "url": "https://vibesmena.ru/guides/kto-nuzhen-v-komandu-pet-proekta/",
+      "markdown_url": "https://vibesmena.ru/guides/kto-nuzhen-v-komandu-pet-proekta/index.md",
+      "topics": "кто нужен в команду калькулятор ролей состав команды пет проект 2 5 человек распределение задач не хватает разработчика дизайнера тестировщика role calculator team roles gap"
+    },
+    {
       "slug": "master-prompt",
       "title": "Мастер-промпт для плана проекта с ИИ",
       "description": "Зафиксируйте границы, допущения, этапы и главный риск до написания кода. Готовый шаблон запроса останавливает ИИ-агента до согласования плана.",
@@ -375,6 +383,14 @@
       "description": "Правило одного владельца на файл и согласование границ до параллельной работы в отдельных ветках.",
       "url": "https://vibesmena.ru/guides/razdelenie-zadach/",
       "markdown_url": "https://vibesmena.ru/guides/razdelenie-zadach/index.md"
+    },
+    {
+      "slug": "shablon-agents-md-generator",
+      "title": "Генератор AGENTS.md и CLAUDE.md",
+      "description": "Соберите готовый файл AGENTS.md или CLAUDE.md для совместного пет-проекта в Cursor, Claude Code, Codex и Gemini: команды проверки, непересекающиеся файлы и защита от утечки секретов.",
+      "url": "https://vibesmena.ru/guides/shablon-agents-md-generator/",
+      "markdown_url": "https://vibesmena.ru/guides/shablon-agents-md-generator/index.md",
+      "topics": "генератор agents.md claude.md шаблон правил инструкции для ии агента cursor codex gemini команда файлы скачать agents md generator template claude md"
     },
     {
       "slug": "tajmer-v-fone",

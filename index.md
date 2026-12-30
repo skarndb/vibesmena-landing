@@ -74,7 +74,7 @@
 
 ## Гайды по вайбкодингу
 
-В библиотеке 46 практических гайдов. Соберите анкету в [конструкторе до 240 знаков](https://vibesmena.ru/guides/konstruktor-ankety/), подготовьте [план первого часа на 60 минут](https://vibesmena.ru/guides/plan-pervogo-chasa/), выберите [идею для хакатона с ИИ](https://vibesmena.ru/guides/idei-dlya-hakatona-s-ii/) или посмотрите [роли без программирования](https://vibesmena.ru/guides/pet-proekt-bez-koda-s-ii/).
+В библиотеке 48 практических гайдов. Соберите анкету в [конструкторе до 240 знаков](https://vibesmena.ru/guides/konstruktor-ankety/), проверьте недостающие роли в [калькуляторе команды](https://vibesmena.ru/guides/kto-nuzhen-v-komandu-pet-proekta/), составьте [план первого часа](https://vibesmena.ru/guides/plan-pervogo-chasa/) или скачайте готовый [генератор AGENTS.md](https://vibesmena.ru/guides/shablon-agents-md-generator/).
 
 - [Где найти напарника для вайбкодинга, если вы только начинаете](https://vibesmena.ru/guides/naparnik/)
 - [Где искать напарника и команду для вайбкодинга: сравнение 6 сервисов](https://vibesmena.ru/guides/alternativy-poiska-komandy/)
@@ -84,7 +84,7 @@
 - [12 идей пет-проектов с ИИ на выходные](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/)
 - [Правила проекта для ИИ-агента (AGENTS.md)](https://vibesmena.ru/guides/agents-md/)
 - [GitHub Pages + домен .ru и HTTPS в РФ без Cloudflare](https://vibesmena.ru/guides/github-pages-ssl-rf/)
- [Все гайды (46)](https://vibesmena.ru/guides/)
+ [Все гайды (48)](https://vibesmena.ru/guides/)
 
 ## Условия участия
 
