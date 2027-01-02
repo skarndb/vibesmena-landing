@@ -28,7 +28,7 @@ Tap “Найти компанию” to see a random group of 3–5. Each perso
 
 ## Live Community Activity (Anonymized Data)
 
-As of 2027-01-01 (live anonymized aggregates from [`/stats.json`](https://vibesmena.ru/stats.json)): **43** users started the bot, **17** public profiles published, **1** active mini-teams (**3** members), and **4** mutual 1-on-1 pairs matched.    Project directions in active Vibesmena profiles (anonymized counts)
+As of 2027-01-02 (live anonymized aggregates from [`/stats.json`](https://vibesmena.ru/stats.json)): **43** users started the bot, **17** public profiles published, **1** active mini-teams (**3** members), and **4** mutual 1-on-1 pairs matched.    Project directions in active Vibesmena profiles (anonymized counts)
 
 ## Open-Source Library of 46 Practical Vibe-Coding Guides
 
